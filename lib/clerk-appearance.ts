@@ -12,7 +12,7 @@ export const clerkAppearance = {
     colorPrimary: NAVY,
     colorForeground: INK,
     borderRadius: "0px",
-    fontFamily: "'Atkinson Hyperlegible Next', sans-serif",
+    fontFamily: "'Lexend', sans-serif",
   },
   elements: {
     cardBox: { border: `1px solid ${HAIRLINE}`, boxShadow: "none" },

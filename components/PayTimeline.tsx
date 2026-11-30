@@ -66,7 +66,7 @@ const HAIRLINE = "#D6D0C2";
 const INK = "#1C2B33";
 const STEEL = "#656C71";
 const MONO = "'IBM Plex Mono', monospace";
-const SANS = "'Atkinson Hyperlegible Next', sans-serif";
+const SANS = "'Lexend', sans-serif";
 
 export function PayTimeline({
   payTimeline,

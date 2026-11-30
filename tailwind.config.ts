@@ -40,7 +40,7 @@ const config: Config = {
       },
       fontFamily: {
         display: ["'Big Shoulders Display'", "sans-serif"],
-        sans: ["'Atkinson Hyperlegible Next'", "sans-serif"],
+        sans: ["'Lexend'", "sans-serif"],
       },
       borderRadius: {
         DEFAULT: "0px", // sharp corners per the design system — no rounded SaaS-card look
