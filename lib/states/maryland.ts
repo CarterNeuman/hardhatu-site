@@ -97,7 +97,7 @@ export const MARYLAND: StateGuide = {
     "These trades employ roughly 110,000-115,000 people in Maryland, with construction laborers, electricians and carpenters the three largest.",
     "Maryland's Home Improvement Commission (MHIC) licenses the business side of most residential remodeling and repair trades statewide; it's a business license, not an individual worker exam, and it doesn't cover new-home construction or commercial work.",
     "Electricians, HVAC technicians and plumbers each have a real individual journeyman-to-master ladder through their own state board; elevator mechanics have a single state-certified tier.",
-    "Solar installer is by far the fastest-growing trade on this page, projected to grow 40% — no other trade comes close.",
+    "Solar installer is by far the fastest-growing trade on this page, projected to grow 40%; no other trade comes close.",
     "No trade on this page is projected to shrink in Maryland over this period.",
     "Most of these jobs pay hourly with overtime on top, and many tradespeople later start their own business. That can pay well, but most new businesses don't last 10 years.",
   ],

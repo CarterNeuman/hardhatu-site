@@ -12,7 +12,7 @@ const DE_PLUMBING_HVACR: SourceRef = { label: "Delaware Board of Plumbing, Heati
 const DE_FIRE_MARSHAL: SourceRef = { label: "Delaware Office of the State Fire Marshal, fire protection systems licensing", url: "https://statefiremarshal.delaware.gov/plan-review-and-inspections/fire-protection-systems-licensing-requirements-quality-assurance-forms/fire-suppression-systems-sprinklers-standpipes" };
 const DE_ELEVATOR: SourceRef = { label: "Delaware Board of Elevator Mechanics (24 Del. C. ch. 61)", url: "https://dpr.delaware.gov/boards/elevator-mechanics/elevator-mechanic" };
 const DE_NO_LICENSE: SourceRef = { label: "Delaware Division of Professional Regulation, board list (no board covers this trade)", url: "https://dpr.delaware.gov/boards/" };
-const DE_BUSINESS: SourceRef = { label: "Delaware Division of Revenue, contractor business license", url: "https://revenue.delaware.gov/business-tax/contractors/" };
+const DE_BUSINESS: SourceRef = { label: "Delaware Division of Revenue, contractor business license (resident and non-resident contractors)", url: "https://revenue.delaware.gov/business-tax-forms/contractors-resident-and-non-resident/" };
 const DE_SEED: SourceRef = { label: "Delaware SEED Scholarship (14 Del. C. ch. 34, subch. XIV)", url: "https://delcode.delaware.gov/title14/c034/sc14/index.html" };
 const DE_APPRENTICESHIP: SourceRef = { label: "Delaware Dept. of Labor, Apprenticeship and Training", url: "https://labor.delaware.gov/divisions/employment-training/apprenticeship-and-training" };
 

@@ -9,8 +9,8 @@ const S = "Idaho";
 
 const ID_ELECTRICAL: SourceRef = { label: "Idaho Division of Occupational and Professional Licenses (DOPL), electrical licensing", url: "https://dopl.idaho.gov/ele/" };
 const ID_PLUMBING: SourceRef = { label: "Idaho DOPL, Plumbing Board licensing", url: "https://dopl.idaho.gov/plb/" };
-const ID_HVAC: SourceRef = { label: "Idaho DOPL, HVAC licensing (apprentice, journeyman, contractor)", url: "https://www.servicetitan.com/licensing/hvac/idaho" };
-const ID_ELEVATOR: SourceRef = { label: "Idaho Division of Building Safety, Elevator Safety Program", url: "https://skillplum.com/license-requirements/elevator-technology/idaho" };
+const ID_HVAC: SourceRef = { label: "Idaho DOPL, HVAC Board licensing (apprentice, journeyman, contractor)", url: "https://dopl.idaho.gov/hvac/" };
+const ID_ELEVATOR: SourceRef = { label: "Idaho DOPL, Elevator Program", url: "https://dopl.idaho.gov/elev/" };
 const ID_SPRINKLER: SourceRef = { label: "Idaho Dept. of Insurance, State Fire Marshal: Fire Protection Sprinkler Fitters License (voluntary) and Sprinkler Contractor License (mandatory)", url: "https://doi.idaho.gov/?p=1469" };
 const ID_CONTRACTOR: SourceRef = { label: "Idaho Contractor Registration Act, administered by DOPL", url: "https://dopl.idaho.gov/con/con-faq/" };
 const ID_NO_LICENSE: SourceRef = { label: "Harbor Compliance, 50-State Construction Licensing Compliance Guide: Idaho", url: "https://harborcompliance.com/information/idaho-construction-license" };
@@ -42,9 +42,9 @@ export const IDAHO: StateGuide = {
     "Plumbers and HVAC technicians follow a journeyman-then-contractor ladder with no separate master tier; electricians go further, adding a Master Electrician tier before the Electrical Contractor business license.",
     "Idaho has no statewide license for general contractors, carpenters, roofers or most other trades on this page; instead, any contractor or subcontractor taking on a job of $2,000 or more must register with the Idaho Contractors Board.",
   ],
-  costMarker: { label: "Idaho Advanced Opportunities", value: "$4,625", note: "every Idaho public-school student in grades 7-12 gets this much to spend on dual-credit college courses, overload courses, exams and workforce training, which can include trade certifications, often making a dual-credit trades course nearly free" },
+  costMarker: { label: "Idaho Advanced Opportunities", value: "$4,125", note: "every Idaho public-school student in grades 7-12 gets this much to spend on dual-credit college courses, overload courses, exams and workforce training, which can include trade certifications, often making a dual-credit trades course nearly free" },
   licensingOverview:
-    "Idaho licenses electricians, plumbers and HVAC technicians statewide through the Division of Occupational and Professional Licenses (DOPL), and all three require registration or a license at every level, starting with the apprentice. Electricians progress from Apprentice to Journeyman to Master, with a separate Electrical Contractor business license; plumbers progress from Apprentice to Journeyman, and a Plumbing Contractor license is available to an individual journeyman with enough experience rather than requiring a separate master tier; HVAC technicians follow the same shape, with Apprentice, Journeyman and Contractor levels (plus parallel specialty tracks for narrower HVAC work). Elevator work is licensed statewide too, through the Division of Building Safety's Elevator Safety Program, which issues Elevator Mechanic, Elevator Contractor and Elevator Inspector licenses. Fire sprinkler work is different: Idaho requires a Fire Protection Sprinkler Contractor License for the business, issued by the Dept. of Insurance's State Fire Marshal, but the individual Fitter's license is voluntary, not mandatory, for the person actually doing the installation. Idaho has no statewide license for general contractors, carpenters, roofers, masons or most other trades on this page; instead, the Idaho Contractor Registration Act requires any contractor or subcontractor working on a job of $2,000 or more to register with the Idaho Contractors Board, with no competency exam and no state surety bond required.",
+    "Idaho licenses electricians, plumbers and HVAC technicians statewide through the Division of Occupational and Professional Licenses (DOPL), and all three require registration or a license at every level, starting with the apprentice. Electricians progress from Apprentice to Journeyman to Master, with a separate Electrical Contractor business license; plumbers progress from Apprentice to Journeyman, and a Plumbing Contractor license is available to an individual journeyman with enough experience rather than requiring a separate master tier; HVAC technicians follow the same shape, with Apprentice, Journeyman and Contractor levels (plus parallel specialty tracks for narrower HVAC work). Elevator work is licensed statewide too, through DOPL's Elevator Program, which certifies elevator mechanics by equipment type (traction and roped hydraulic elevators, hydraulic elevators, moving walks and escalators, and platform, material and dumbwaiter lifts). Fire sprinkler work is different: Idaho requires a Fire Protection Sprinkler Contractor License for the business, issued by the Dept. of Insurance's State Fire Marshal, but the individual Fitter's license is voluntary, not mandatory, for the person actually doing the installation. Idaho has no statewide license for general contractors, carpenters, roofers, masons or most other trades on this page; instead, the Idaho Contractor Registration Act requires any contractor or subcontractor working on a job of $2,000 or more to register with the Idaho Contractors Board, with no competency exam and no state surety bond required.",
   overtimeNote:
     "Most of these jobs pay by the hour, and federal law requires time-and-a-half for hourly workers past 40 hours in a week. Overtime is common across these trades, and the pay figures on this page leave it out, so many workers earn more than shown. How much depends on the employer, the season and the project.",
   overtimeSource: { label: "U.S. Department of Labor, overtime pay under the Fair Labor Standards Act", url: "https://www.dol.gov/agencies/whd/overtime" },
@@ -173,9 +173,9 @@ export const IDAHO: StateGuide = {
     t("elevator-technician", {
       stateLicense: "worker-certification",
       licenseSummary:
-        "Idaho licenses elevator mechanics statewide through the Division of Building Safety's Elevator Safety Program, with separate Elevator Mechanic, Elevator Contractor and Elevator Inspector licenses. Idaho publishes no state-specific job count for elevator technicians.",
+        "Idaho licenses elevator mechanics statewide through DOPL's Elevator Program, which certifies mechanics by equipment type rather than issuing one blanket license. Idaho publishes no state-specific job count for elevator technicians.",
       licenseSteps: [
-        { title: "Elevator Mechanic License", detail: "State-administered exam and documented training and experience through the Division of Building Safety." },
+        { title: "Elevator Mechanic Certification", detail: "A certification fee and documented training and experience per equipment category (traction/roped hydraulic elevator, hydraulic elevator, moving walk/escalator, or platform/material lift/dumbwaiter), administered by DOPL." },
       ],
       licenseAgency: ID_ELEVATOR,
       training: [national("International Union of Elevator Constructors (IUEC) apprenticeship", "neiep-elevator-apprenticeship", "Elevator constructor apprenticeships.")],
@@ -302,7 +302,7 @@ export const IDAHO: StateGuide = {
   highSchool: [
     {
       title: "Advanced Opportunities",
-      detail: "Every Idaho public-school student in grades 7-12 gets $4,625 to spend on dual-credit college courses, overload courses, exams and workforce training, which can include trade certifications; most dual-credit courses cost just $75 per credit, so this allotment covers many of them outright.",
+      detail: "Every Idaho public-school student in grades 7-12 gets $4,125 to spend on dual-credit college courses, overload courses, exams and workforce training, which can include trade certifications; most dual-credit courses cost just $75 per credit, so this allotment covers many of them outright.",
       source: ID_ADVANCED_OPPS,
     },
   ],

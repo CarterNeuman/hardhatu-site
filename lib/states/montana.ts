@@ -9,7 +9,6 @@ const S = "Montana";
 
 const MT_ELECTRICAL: SourceRef = { label: "Montana State Electrical Board, electrician and electrical contractor licensing", url: "https://boards.bsd.dli.mt.gov/electrical/" };
 const MT_PLUMBING: SourceRef = { label: "Montana Board of Plumbers, journeyman and master plumber licensing", url: "https://boards.bsd.dli.mt.gov/plumbers/" };
-const MT_HVAC: SourceRef = { label: "Montana Board of HVACR Contractors, business-level contractor licensing", url: "https://www.contractorlicenserequirements.com/montana/hvac-license-requirements/" };
 const MT_ELEVATOR: SourceRef = { label: "Montana Elevator Contractors, Mechanics, and Inspectors Licensing Program", url: "https://boards.bsd.dli.mt.gov/elevator-contractors/license-information" };
 const MT_FIRE_PROTECTION: SourceRef = { label: "Montana Fire Protection License Program (business entity license plus individual endorsement)", url: "https://boards.bsd.dli.mt.gov/fire-protection/license-information/" };
 const MT_CCL: SourceRef = { label: "Montana Construction Contractor License (CCL) Program, Dept. of Labor and Industry", url: "https://boards.bsd.dli.mt.gov/construction-contractor/" };
@@ -49,14 +48,14 @@ export const MONTANA: StateGuide = {
     "A field guide to 25 construction trades in Montana: what they pay here, which ones need a license, and the real, local ways in. Built for school counselors, CTE teachers, parents and students.",
   quickTakeaways: [
     "These trades employ roughly 28,500 people in Montana, with laborers and carpenters the two largest trades, each over 5,800 people.",
-    "Electricians and plumbers are the two trades licensed statewide with a full journeyman-and-master ladder, through the State Electrical Board and the Board of Plumbers. HVAC technicians have no individual state license at all; a business needs a Montana HVACR contractor license only if it has employees.",
+    "Electricians and plumbers are the two trades licensed statewide with a full journeyman-and-master ladder, through the State Electrical Board and the Board of Plumbers. HVAC technicians have no individual state license at all; a business needs the same Montana Construction Contractor License as other trades only if it has employees.",
     "Elevator mechanics are licensed statewide too, through a single Elevator Mechanic's License (or a narrower Limited Mechanic's License) from the state's elevator licensing program.",
     "Electrician is projected to grow 19%, a strong pace for a trade this size; among trades with real Montana-specific data, flooring installer grows fastest at 24%, though it's one of the smallest trades on this page.",
     "Most other trades, including carpentry, roofing and masonry, have no trade license at all; the business itself needs a Montana Construction Contractor License instead, a workers'-comp-and-insurance check rather than a skills test, which replaced the state's old basic contractor registration system on January 1, 2026.",
   ],
   costMarker: { label: "Montana University System's One-Two-Free", value: "$0", note: "Montana high school juniors and seniors can take their first two dual-enrollment college courses, up to six credits, completely free through the Montana University System; after that, students pay half price, and those with financial need can apply for a hardship scholarship to cover the rest" },
   licensingOverview:
-    "Montana licenses electricians and plumbers statewide with a genuine journeyman-and-master ladder: the State Electrical Board issues Residential, Journeyman and Master Electrician licenses plus Limited and Unlimited Electrical Contractor business licenses (an unlimited contractor needs a licensed master as its responsible electrician; a limited contractor needs at least a journeyman), and the Board of Plumbers issues Journeyman and Master Plumber licenses, with a journeyman required to work under a master's supervision. HVAC technicians have no individual state license at all; Montana's Board of HVACR Contractors licenses only the business, and only once it has employees, with no exam of any kind, just a registration. Elevator mechanics are licensed statewide too, through a single Elevator Mechanic's License (or a narrower Limited Mechanic's License for smaller jobs), plus separate Elevator Contractor and Elevator Inspector licenses. Fire sprinkler work needs a Montana Fire Protection business entity license plus an individual endorsement for the person doing the work, overseen by the State Fire Marshal's office. Montana has no general statewide contractor's license for any other trade; instead, most construction businesses with employees need a Montana Construction Contractor License, which replaced the state's older, more basic contractor registration system on January 1, 2026, and checks for workers' compensation and unemployment insurance coverage rather than testing any trade skill. A business with no employees can instead file a simpler Independent Contractor Exemption Certificate.",
+    "Montana licenses electricians and plumbers statewide with a genuine journeyman-and-master ladder: the State Electrical Board issues Residential, Journeyman and Master Electrician licenses plus Limited and Unlimited Electrical Contractor business licenses (an unlimited contractor needs a licensed master as its responsible electrician; a limited contractor needs at least a journeyman), and the Board of Plumbers issues Journeyman and Master Plumber licenses, with a journeyman required to work under a master's supervision. HVAC technicians have no individual state license at all; a business only needs the same Montana Construction Contractor License as other trades once it has employees, with no exam of any kind, just a registration. Elevator mechanics are licensed statewide too, through a single Elevator Mechanic's License (or a narrower Limited Mechanic's License for smaller jobs), plus separate Elevator Contractor and Elevator Inspector licenses. Fire sprinkler work needs a Montana Fire Protection business entity license plus an individual endorsement for the person doing the work, overseen by the State Fire Marshal's office. Montana has no general statewide contractor's license for any other trade; instead, most construction businesses with employees need a Montana Construction Contractor License, which replaced the state's older, more basic contractor registration system on January 1, 2026, and checks for workers' compensation and unemployment insurance coverage rather than testing any trade skill. A business with no employees can instead file a simpler Independent Contractor Exemption Certificate.",
   overtimeNote:
     "Most of these jobs pay by the hour, and federal law requires time-and-a-half for hourly workers past 40 hours in a week. Overtime is common across these trades, and the pay figures on this page leave it out, so many workers earn more than shown. How much depends on the employer, the season and the project.",
   overtimeSource: { label: "U.S. Department of Labor, overtime pay under the Fair Labor Standards Act", url: "https://www.dol.gov/agencies/whd/overtime" },
@@ -125,12 +124,12 @@ export const MONTANA: StateGuide = {
       outlook: ol([1310, 1520, 16, 140]),
       stateLicense: "contractor",
       licenseSummary:
-        "Montana has no individual state license for HVAC technicians; a technician handling refrigerants still needs the federal EPA Section 608 certification. A business only needs a Montana HVACR contractor license once it has employees, and that license has no exam of any kind, just a registration and proof of insurance.",
+        "Montana has no individual state license for HVAC technicians; a technician handling refrigerants still needs the federal EPA Section 608 certification. A business only needs the same Montana Construction Contractor License as other trades once it has employees, and that license has no exam of any kind, just a registration and proof of insurance.",
       licenseSteps: [
         { title: "No individual state license", detail: "Montana does not license HVAC technicians individually; EPA Section 608 certification for handling refrigerants is a federal requirement, not a state license." },
       ],
-      licenseAgency: MT_HVAC,
-      businessNote: "A business with employees needs a Montana HVACR contractor license, which checks insurance rather than skills; a business with no employees can instead file a simpler Independent Contractor Exemption Certificate.",
+      licenseAgency: MT_CCL,
+      businessNote: "A business with employees needs the same Montana Construction Contractor License as other trades, which checks insurance rather than skills; a business with no employees can instead file a simpler Independent Contractor Exemption Certificate.",
       training: [LEARN_ON_JOB("HVAC contractors")],
     }),
     t("carpenter", {
@@ -326,7 +325,6 @@ export const MONTANA: StateGuide = {
     { label: "Montana long-term occupational projections, 2024-2034 (Projections Central, via O*NET)", url: "https://www.onetonline.org/link/localtrends/47-2061.00?st=MT" },
     MT_ELECTRICAL,
     MT_PLUMBING,
-    MT_HVAC,
     MT_ELEVATOR,
     MT_FIRE_PROTECTION,
     MT_CCL,

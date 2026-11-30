@@ -77,7 +77,7 @@ export const PENNSYLVANIA: StateGuide = {
     "Pennsylvania has no state licensing board for electricians, plumbers or HVAC technicians at all. Licensing, where it exists, is set by individual cities, most visibly Philadelphia and Pittsburgh.",
     "The closest thing to a statewide rule is the Home Improvement Consumer Protection Act (HICPA), a consumer-protection registration with no skills test, covering only residential repair and remodeling work.",
     "There's no statewide general contractor license, and elevator oversight runs through equipment certification rather than an individual mechanic license.",
-    "Solar installer is the standout growth story on this page: a projected 27% increase, more than triple the next-fastest trade, though from a small base.",
+    "Solar installer is the standout growth story on this page: a projected 27% increase, nearly triple the next-fastest trade, though from a small base.",
     "Most of these jobs pay hourly with overtime on top, and many tradespeople later start their own business. That can pay well, but most new businesses don't last 10 years.",
   ],
   costMarker: { label: "HICPA registration", value: "$50", note: "The fee to register as a home-improvement contractor under Pennsylvania's Home Improvement Consumer Protection Act" },

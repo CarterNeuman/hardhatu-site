@@ -91,7 +91,7 @@ export const VIRGINIA: StateGuide = {
   intro:
     "A field guide to 25 construction trades in Virginia: what they pay here, which ones need a state license, and the real, local ways in. Built for school counselors, CTE teachers, parents and students.",
   quickTakeaways: [
-    "These trades employ roughly 158,000 people in Virginia, and the state projects roughly 11,800 openings a year across them through 2034.",
+    "These trades employ roughly 168,000 people in Virginia, and the state projects roughly 15,900 openings a year across them through 2034.",
     "Virginia's DPOR Board for Contractors licenses individual electricians, plumbers and HVAC/gas workers, plus elevator mechanics, separately from the Class A, B or C contractor license a business needs once a job crosses $1,000.",
     "Virginia FastForward pays two-thirds the cost of an eligible short-term credential class at a community college, with the final third paid only after you finish and earn the credential.",
     "Students as young as 16, in 11th or 12th grade, can join a Youth Registered Apprenticeship and earn a graduation credit for logging paid, on-the-job training hours.",
@@ -141,11 +141,11 @@ export const VIRGINIA: StateGuide = {
       outlook: ol([25480, 27820, 9, 2560]),
       stateLicense: "journeyman-and-master",
       licenseSummary:
-        "Virginia licenses electricians statewide through DPOR's Board for Contractors under 18VAC50-30-39. A journeyman license trades off education against experience: a high school graduate with no formal training needs 8 years of practical experience, while 240 hours of vocational training cuts that to 4 years, and an associate degree to 2 years. A master license needs either 1 year as a journeyman, 3 years holding a residential electrician license, or 9 years of practical experience. Since April 1, 2025, DPOR also offers a lighter-weight Residential Plumbing and Residential HVAC Mechanic license for residential-only work.",
+        "Virginia licenses electricians statewide through DPOR's Board for Contractors under 18VAC50-30-39. A journeyman license trades off education against experience: a high school graduate with no formal training needs 8 years of practical experience, while 240 hours of vocational training cuts that to 4 years, and an associate degree to 2 years. A master license needs either 1 year as a journeyman or 9 years of practical experience (the residential-license route to a master license applies only to the HVAC and plumbing trades, not electricians). Since April 1, 2025, DPOR also offers a lighter-weight Residential Plumbing and Residential HVAC Mechanic license for residential-only work, but there is no residential electrician license.",
       licenseSteps: [
         { title: "Registered electrician's helper", detail: "Work under a licensed journeyman or master while you train." },
         { title: "Journeyman electrician", detail: "8 years of practical experience with no formal training, down to 1 year with a related bachelor's degree, plus the board exam." },
-        { title: "Master electrician", detail: "1 year as a journeyman, 3 years holding a residential license, or 9 years of practical experience, plus the master exam." },
+        { title: "Master electrician", detail: "1 year as a journeyman, or 9 years of practical experience, plus the master exam." },
         { title: "Electrical contractor", detail: "A business classification under DPOR's Board for Contractors, on top of the individual license." },
       ],
       licenseAgency: VAC_39,

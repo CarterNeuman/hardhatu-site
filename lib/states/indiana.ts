@@ -163,7 +163,7 @@ export const INDIANA: StateGuide = {
       outlook: ol([12410, 13070, 5, 1100]),
       stateLicense: "worker-certification",
       licenseSummary:
-        "Indiana requires plumbers to hold a license from the Plumbing Commission: an apprentice plumber (16+) registers in an approved apprenticeship, then becomes a journeyman plumber after 4 years of apprenticeship training or trade experience plus an exam. A separate Plumbing Contractor license covers anyone running a plumbing business. There's no reciprocity for out-of-state applicants. This outlook figure is a combined BLS category covering plumbers, pipefitters and steamfitters together, so it isn't just plumbers.",
+        "Indiana requires plumbers to hold a license from the Plumbing Commission: an apprentice plumber (17+) registers in an approved apprenticeship, then becomes a journeyman plumber (18+) after 4 years of apprenticeship training or trade experience plus an exam. A separate Plumbing Contractor license covers anyone running a plumbing business. Out-of-state applicants are reviewed case by case and recognized only where Indiana has a reciprocity agreement with that state. This outlook figure is a combined BLS category covering plumbers, pipefitters and steamfitters together, so it isn't just plumbers.",
       licenseSteps: [
         { title: "Apprentice plumber", detail: "At least 17, enrolled in an approved apprenticeship program." },
         { title: "Journeyman plumber", detail: "4 years of apprenticeship training or trade experience, then an exam." },

@@ -68,7 +68,7 @@ export const WISCONSIN: StateGuide = {
   intro:
     "A field guide to 25 construction trades in Wisconsin: what they pay here, which ones need a state license, and the real, local ways in. Built for school counselors, CTE teachers, parents and students.",
   quickTakeaways: [
-    "These trades employ roughly 109,000 people in Wisconsin, with construction laborers and carpenters by far the two largest.",
+    "These trades employ roughly 123,000 people in Wisconsin, with construction laborers and carpenters by far the two largest.",
     "The Department of Safety and Professional Services (DSPS) individually licenses electricians, plumbers, elevator mechanics and fire sprinkler fitters, each through its own credential ladder.",
     "HVAC is licensed differently: a single HVAC Qualifier credential plus a business-level registration, not a journeyman/master ladder.",
     "There's no statewide general contractor license for commercial work. The state's only general-contractor-type credential, the Dwelling Contractor Qualifier, covers only one- and two-family homes.",
@@ -141,7 +141,7 @@ export const WISCONSIN: StateGuide = {
     t("welder", {
       outlook: ol([17660, 18700, 6, 1860]),
       stateLicense: "none",
-      licenseSummary: "Wisconsin has no state welding license. Employers hire on welding tests and certifications, most often from the American Welding Society (AWS). It's an unusually large trade here, the second-biggest on this page.",
+      licenseSummary: "Wisconsin has no state welding license. Employers hire on welding tests and certifications, most often from the American Welding Society (AWS). It's an unusually large trade here, the third-biggest on this page, after laborers and carpenters.",
       licenseAgency: DSPS_DWELLING,
       training: [MATC, NWTC],
     }),

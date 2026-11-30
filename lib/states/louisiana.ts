@@ -92,7 +92,7 @@ export const LOUISIANA: StateGuide = {
   ],
   costMarker: { label: "Jump Start construction scholarship", value: "$1,000", note: "For Jump Start graduates heading into LCTCS or ABC training" },
   licensingOverview:
-    "Louisiana licenses plumbers statewide through the State Plumbing Board, and contractors through the State Licensing Board for Contractors: commercial work at $50,000, electrical, mechanical (HVAC) and plumbing work at $10,000, new homes at $75,000, and home improvement registration on jobs from $7,500 to $75,000. Electricians have no statewide journeyman license; parishes and cities issue those. The Office of State Fire Marshal licenses elevator mechanics and fire sprinkler companies. A 2026 law (Act 908) abolishes the State Plumbing Board and folds plumber licensing into the State Licensing Board for Contractors starting January 1, 2027; existing licenses carry over automatically.",
+    "Louisiana licenses plumbers statewide through the State Plumbing Board, and contractors through the State Licensing Board for Contractors: commercial work at $50,000, electrical, mechanical (HVAC) and plumbing work at $10,000, new homes and home improvement jobs on existing residential structures at $50,000, and home improvement registration on jobs from $7,500 up to that $50,000 residential threshold. Electricians have no statewide journeyman license; parishes and cities issue those. The Office of State Fire Marshal licenses elevator mechanics and fire sprinkler companies. A 2026 law (Act 908) abolishes the State Plumbing Board and folds plumber licensing into the State Licensing Board for Contractors starting January 1, 2027; existing licenses carry over automatically.",
   overtimeNote:
     "Most of these jobs pay by the hour, and federal law requires time-and-a-half for hourly workers past 40 hours in a week. Overtime is common across these trades, and the pay figures on this page leave it out, so many workers earn more than shown. How much depends on the employer, the season and the project.",
   overtimeSource: { label: "U.S. Department of Labor, overtime pay under the Fair Labor Standards Act", url: "https://www.dol.gov/agencies/whd/overtime" },
@@ -176,7 +176,7 @@ export const LOUISIANA: StateGuide = {
       stateLicense: "none",
       licenseSummary: noTradeLicense("carpenters"),
       training: [ABC_BAYOU, LCTCS, national("Carpenters union (UBC) training", "ubc-carpenter-apprenticeship", "Union carpentry apprenticeships.")],
-      businessNote: "Building new homes worth $75,000 or more takes a Louisiana residential license.",
+      businessNote: "Building new homes, or doing home improvement work on an existing home, worth $50,000 or more takes a Louisiana residential license.",
     }),
     t("plumber", {
       outlook: ol([10050, 10640, 6, 900]),

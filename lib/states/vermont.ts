@@ -11,7 +11,7 @@ const VT_ELECTRICAL: SourceRef = { label: "Vermont Dept. of Fire Safety, electri
 const VT_PLUMBING: SourceRef = { label: "Vermont Dept. of Fire Safety, plumbing licensing ledger (26 V.S.A. Ch. 39)", url: "https://firesafety.vermont.gov/node/852" };
 const VT_ELEVATOR: SourceRef = { label: "Vermont Dept. of Fire Safety, Elevator Safety Review Board", url: "https://firesafety.vermont.gov/node/142" };
 const VT_SPRINKLER_DESIGN: SourceRef = { label: "Vermont Dept. of Fire Safety, fire sprinkler system design certification", url: "https://firesafety.vermont.gov/node/260" };
-const VT_SOLAR_EXEMPTION: SourceRef = { label: "Vermont electrician licensing exemption for solar and small wind installers (26 V.S.A. §910(7))", url: "https://legislature.vermont.gov/statutes/section/26/015/00910" };
+const VT_SOLAR_EXEMPTION: SourceRef = { label: "Vermont electrician licensing exemption for solar and net-metered wind installers (26 V.S.A. §910(7))", url: "https://legislature.vermont.gov/statutes/section/26/015/00910" };
 const VT_RESIDENTIAL_REGISTRY: SourceRef = { label: "Vermont Secretary of State, Residential Contractor Registry FAQ", url: "https://sos.vermont.gov/residential-contractors/residential-contractor-faqs" };
 const VT_CTE_FUND: SourceRef = { label: "Vermont Community Loan Fund tapped to administer a $15 million career and technical education construction program", url: "https://vermontbiz.com/node/224739" };
 const VT_APPRENTICESHIP: SourceRef = { label: "Vermont Registered Apprenticeship, Dept. of Labor", url: "https://labor.vermont.gov/apprenticeship-program-resources" };
@@ -57,13 +57,13 @@ export const VERMONT: StateGuide = {
   quickTakeaways: [
     "Vermont licenses electricians and plumbers on real journeyman-and-master ladders through the Dept. of Fire Safety, and splits HVAC licensing in two: a Heating System Specialist credential under the plumbing license for furnaces and boilers, and a Refrigeration and Air Conditioning Specialist credential under the electrician license for AC and refrigeration.",
     "Vermont has no general contractor license, but almost any residential contractor taking on jobs of $10,000 or more must register with the Secretary of State's Residential Contractor Registry, a registration rather than a license.",
-    "A genuinely distinctive finding: Vermont law explicitly exempts solar panel and racking installation, and small wind turbine erection, from needing an electrician license, up to the point of connecting to pre-existing wiring.",
+    "A genuinely distinctive finding: Vermont law explicitly exempts solar panel and racking installation, and erection of net-metered wind turbines, from needing an electrician license, up to the point of connecting to field-fabricated wiring.",
     "Fire sprinkler work is only certified at the system-design level (NICET III or a Vermont-licensed engineer); there's no individual fitter license, so installers typically work under a certified designer's plans.",
     "Electricians (10%) and solar installers (21%) show the strongest projected growth; millwrights are the only trade with a clear projected decline.",
   ],
   costMarker: { label: "Vermont's CTE construction fund", value: "$15M", note: "A state revolving-loan fund set aside to expand career and technical education construction programs" },
   licensingOverview:
-    "Vermont licenses construction trades through the Dept. of Fire Safety, which runs genuine journeyman-and-master ladders for electricians and plumbers. HVAC work splits across both licenses: heating equipment (furnaces, boilers) falls under a Heating System Specialist credential tied to the plumbing license, while refrigeration and air-conditioning work falls under a Refrigeration and Air Conditioning Specialist credential tied to the electrician license. Elevator mechanics are individually licensed as a single credential, not a ladder. Fire sprinkler systems are certified only at the design level (NICET III, or a Vermont-licensed engineer), with no standalone individual fitter license. Solar panel and small wind installation has an explicit statutory carve-out from the electrician license, up to the point of connecting to a building's existing wiring. No other trade on this page has a Vermont state license, and there's no general contractor license, though most residential contractors taking jobs of $10,000 or more must register (not be licensed) with the Secretary of State.",
+    "Vermont licenses construction trades through the Dept. of Fire Safety, which runs genuine journeyman-and-master ladders for electricians and plumbers. HVAC work splits across both licenses: heating equipment (furnaces, boilers) falls under a Heating System Specialist credential tied to the plumbing license, while refrigeration and air-conditioning work carries a separate Refrigeration and Air Conditioning Specialist code that the agency's own licensing ledger doesn't clearly assign to either board, so treat that half of the split as the best available reading rather than a confirmed fact. Elevator mechanics are individually licensed as a single credential, not a ladder. Fire sprinkler systems are certified only at the design level (NICET III, or a Vermont-licensed engineer), with no standalone individual fitter license. Solar panel and racking installation, and erection of net-metered wind turbines, has an explicit statutory carve-out from the electrician license, up to the point of connecting to field-fabricated wiring. No other trade on this page has a Vermont state license, and there's no general contractor license, though most residential contractors taking jobs of $10,000 or more must register (not be licensed) with the Secretary of State.",
   overtimeNote:
     "Most of these jobs pay by the hour, and federal law requires time-and-a-half for hourly workers past 40 hours in a week. Overtime is common across these trades, and the pay figures on this page leave it out, so many workers earn more than shown. How much depends on the employer, the season and the project.",
   overtimeSource: { label: "U.S. Department of Labor, overtime pay under the Fair Labor Standards Act", url: "https://www.dol.gov/agencies/whd/overtime" },
@@ -186,7 +186,7 @@ export const VERMONT: StateGuide = {
     t("elevator-technician", {
       stateLicense: "worker-certification",
       licenseSummary:
-        "Vermont licenses elevator work by classification, through the Dept. of Fire Safety's Elevator Safety Review Board — separate Mechanic, Lift Mechanic and Inspector licenses — rather than a tiered apprentice/journeyman/master ladder.",
+        "Vermont licenses elevator work by classification, through the Dept. of Fire Safety's Elevator Safety Review Board, with separate Mechanic, Lift Mechanic and Inspector licenses, rather than a tiered apprentice/journeyman/master ladder.",
       licenseSteps: [
         { title: "Elevator Mechanic, Lift Mechanic or Inspector (by classification)", detail: "Qualifying training and documented experience in the chosen classification, then a license application through the Elevator Safety Review Board." },
       ],
@@ -269,7 +269,7 @@ export const VERMONT: StateGuide = {
       outlook: ol([80, 90, 21, 10]),
       stateLicense: "none",
       licenseSummary:
-        "Vermont law explicitly exempts solar panel and racking installation, and small wind turbine erection, from needing an electrician license, up to the point of connecting to a building's existing wiring — a genuine carve-out, not just an informal practice. It's the fastest-growing trade with Vermont-specific projections on this page.",
+        "Vermont law explicitly exempts solar panel and racking installation, and erection of net-metered wind turbines, from needing an electrician license, up to the point of connecting to field-fabricated wiring, a genuine carve-out, not just an informal practice. It's the fastest-growing trade with Vermont-specific projections on this page.",
       licenseAgency: VT_SOLAR_EXEMPTION,
       training: [LEARN_ON_JOB("Solar installation contractors")],
     }),

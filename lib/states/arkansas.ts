@@ -143,11 +143,11 @@ export const ARKANSAS: StateGuide = {
       outlook: ol([9430, 10860, 15, 1010]),
       stateLicense: "journeyman-and-master",
       licenseSummary:
-        "Arkansas licenses electricians statewide through the Board of Electrical Examiners. Apprentices register with the board, a journeyman license takes 8,000 hours (about four years) of supervised work plus an exam, and a master license takes about 2,000 more hours as a journeyman. Licensed electricians take 8 hours of continuing education each code cycle.",
+        "Arkansas licenses electricians statewide through the Board of Electrical Examiners. Apprentices register with the board, a journeyman license takes 8,000 hours (about four years) of supervised work plus an exam, and a master license needs about 2 years (around 4,000 hours) as a licensed journeyman, as part of 6 years of total construction experience. Licensed electricians take 8 hours of continuing education each code cycle.",
       licenseSteps: [
         { title: "Registered apprentice", detail: "Register with the board and work under a licensed journeyman or master. Youth apprenticeships start at 16." },
         { title: "Journeyman electrician", detail: "8,000 hours of supervised work, usually through a registered apprenticeship, plus the state exam." },
-        { title: "Master electrician", detail: "About 2,000 more hours as a licensed journeyman, plus the master exam." },
+        { title: "Master electrician", detail: "About 2 years as a licensed journeyman, as part of 6 years of total construction experience, plus the master exam." },
         { title: "Residential licenses (optional)", detail: "Arkansas also has residential journeyman and residential master licenses for home wiring only." },
       ],
       licenseAgency: ELECTRICAL,

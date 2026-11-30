@@ -72,7 +72,7 @@ export const MAINE: StateGuide = {
     "Maine has no general contractor license and no contractor registration law. The Home Construction Contracts Act requires a written contract with specific disclosures on jobs over $3,000, but it's a consumer-protection law, not a license.",
     "Both electricians and plumbers have a genuine journeyman-and-master ladder, which is less common among the other New England states built so far.",
     "Fire sprinkler work is licensed at the business level only, built around one state-certified Responsible Managing Supervisor per contractor, not an individual worker-held license.",
-    "Flooring installers (8%) and painters, welders and plumbers (all around 1%) show modest growth; concrete finishers, masons and millwrights are the trades with the sharpest projected declines.",
+    "Flooring installers (8%) and electricians (4%) show the strongest growth; millwrights (-13%), masons and roofers (both -9%) have the sharpest projected declines.",
   ],
   costMarker: { label: "Maine Free College", value: "$0", note: "Made permanent in 2026: full tuition at any of Maine's seven community colleges, including construction, welding and electrical trade programs" },
   licensingOverview:
@@ -321,7 +321,7 @@ export const MAINE: StateGuide = {
   highSchool: [
     {
       title: "Maine Community College System Career & Technical Education",
-      detail: "Programs at Maine's seven community colleges — welding, residential electrician, heat pump installation, EV technician and high-pressure boiler operation among them — many including a paid apprenticeship component through the Harold Alfond Center for Workforce Development.",
+      detail: "Programs at Maine's seven community colleges, including welding, residential electrician, heat pump installation, EV technician and high-pressure boiler operation, many including a paid apprenticeship component through the Harold Alfond Center for Workforce Development.",
       source: { label: "MCCS Harold Alfond Center for Workforce Development, Construction", url: "https://alfondcenter.mccs.me.edu/construction" },
     },
   ],

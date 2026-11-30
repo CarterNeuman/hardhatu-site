@@ -67,7 +67,7 @@ export const MICHIGAN: StateGuide = {
   intro:
     "A field guide to 25 construction trades in Michigan: what they pay here, which ones need a state license, and the real, local ways in. Built for school counselors, CTE teachers, parents and students.",
   quickTakeaways: [
-    "These trades employ roughly 160,000 people in Michigan, with construction laborers, carpenters and electricians the three largest.",
+    "These trades employ roughly 180,000 people in Michigan, with construction laborers, carpenters and electricians the three largest.",
     "Michigan's licensing is built around three hubs: electricians and plumbers each have a full apprentice-journeyman-master ladder, and a separate Mechanical Contractor license covers HVAC, piping and fire suppression.",
     "Several other trades, including carpentry, masonry, roofing and tile work, only need a license for paid repair or alteration work on existing homes, through a narrower Maintenance and Alteration credential.",
     "There's no statewide commercial general contractor license. Commercial construction is regulated city by city, if at all.",

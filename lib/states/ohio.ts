@@ -72,7 +72,7 @@ export const OHIO: StateGuide = {
   intro:
     "A field guide to 25 construction trades in Ohio: what they pay here, which ones need a state license, and the real, local ways in. Built for school counselors, CTE teachers, parents and students.",
   quickTakeaways: [
-    "These trades employ roughly 195,000-200,000 people in Ohio, with construction laborers and electricians by far the two largest.",
+    "These trades employ roughly 200,000-205,000 people in Ohio, with construction laborers and electricians by far the two largest.",
     "The Ohio Construction Industry Licensing Board (OCILB) licenses exactly five trades statewide: electrical, plumbing, HVAC, refrigeration and hydronics contractors, and only at the business level, for commercial work.",
     "Elevator mechanics and fire sprinkler fitters are each licensed under their own separate statutes, not through OCILB.",
     "There's no statewide general contractor license, and a city can layer its own licensing on top of the state system, especially for plumbing.",

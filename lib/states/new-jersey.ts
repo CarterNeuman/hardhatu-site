@@ -98,7 +98,7 @@ export const NEW_JERSEY: StateGuide = {
     "These trades employ roughly 120,000 people in New Jersey, with construction laborers, electricians and carpenters the three largest.",
     "New Jersey has no general statewide contractor's license. Only electricians, plumbers, HVACR technicians and elevator mechanics have their own individual state license board.",
     "A Home Improvement Contractor (HIC) registration covers the business side of most residential remodeling trades statewide, explicitly naming things like flooring, insulation and siding in its own rules.",
-    "Solar installer is by far the fastest-growing trade on this page, projected to grow 45% — folded entirely into the electrical contractor license, since New Jersey has no separate solar license.",
+    "Solar installer is by far the fastest-growing trade on this page, projected to grow 45%, folded entirely into the electrical contractor license, since New Jersey has no separate solar license.",
     "New Jersey is one of the few states on this site with a genuine individual license for crane operators: any crane rated 10 tons or more needs a state Crane Operator License on top of national NCCCO certification.",
     "No trade on this page is projected to shrink in New Jersey over this period.",
   ],

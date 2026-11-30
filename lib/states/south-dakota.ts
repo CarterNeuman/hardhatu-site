@@ -72,7 +72,7 @@ export const SOUTH_DAKOTA: StateGuide = {
   intro:
     "A field guide to 25 construction trades in South Dakota: what they pay here, which ones need a state license, and the real, local ways in. Built for school counselors, CTE teachers, parents and students.",
   quickTakeaways: [
-    "These trades employ roughly 24,900 people in South Dakota, with about 2,600 openings a year projected through 2034.",
+    "These trades employ roughly 27,300 people in South Dakota, with about 2,600 openings a year projected through 2034.",
     "South Dakota licenses almost nothing at the state level: only electricians and plumbers need an individual state license. Nearly every other trade, including HVAC, roofing and general contracting, has no state trade license at all.",
     "Instead, almost anyone doing construction work needs a Contractor's Excise Tax License, a 2% tax on construction gross receipts rather than a skills test.",
     "Carpenters are by far the largest trade here, about 1.5 times the size of welders, the next-biggest trade.",

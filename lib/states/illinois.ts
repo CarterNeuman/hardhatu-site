@@ -67,7 +67,7 @@ export const ILLINOIS: StateGuide = {
   intro:
     "A field guide to 25 construction trades in Illinois: what they pay here, which ones need a state license, and the real, local ways in. Built for school counselors, CTE teachers, parents and students.",
   quickTakeaways: [
-    "These trades employ roughly 172,000 people in Illinois, anchored by the Chicago metro, one of the largest markets on this site so far.",
+    "These trades employ roughly 193,000 people in Illinois, anchored by the Chicago metro, one of the largest markets on this site so far.",
     "Illinois licenses only a short list of trades statewide: plumbers (through the Dept. of Public Health, not a labor board), roofing contractors, elevator mechanics and fire sprinkler fitters.",
     "Electricians have no statewide license at all; it's purely a city-by-city system, and Chicago's Supervising Electrician/Electrical Contractor licenses are the most developed example.",
     "There's no statewide general contractor license. Most trades on this page, including carpentry, masonry and HVAC, have no state license either.",

@@ -1172,13 +1172,13 @@ export const FLORIDA: StateGuide = {
     {
       title: "Gold Seal Vocational Scholars",
       detail:
-        "A Bright Futures scholarship for students headed to a technical program. It requires 3 career and technical credits in one program, a 3.0 weighted GPA in core courses and a 3.5 unweighted GPA in those career courses, plus 30 volunteer hours, 100 paid work hours, or a mix.",
+        "A Bright Futures scholarship for students headed to a technical program. It requires 3 career and technical credits in one program, a 3.0 weighted GPA in core courses and a 3.5 unweighted GPA in those career courses, plus 30 volunteer hours, 100 paid work hours, or a mix. It also needs a minimum ACT, SAT or P.E.R.T. score, a bar some students miss even with the GPA in hand.",
       source: { label: "Florida Lottery, Bright Futures requirements", url: "https://floridalottery.com/education/bright-futures" },
     },
     {
       title: "Gold Seal CAPE Scholars",
       detail:
-        "Students who earn industry certifications in high school can qualify by earning at least 5 college credit hours through them. There is no GPA requirement, and the award can pay toward a career certificate or degree program.",
+        "Students who earn industry certifications in high school can qualify by earning at least 5 college credit hours through them, plus the same 30 volunteer hours, 100 paid work hours, or mix that Gold Seal Vocational Scholars needs. There is no GPA or test-score requirement, and the award can pay toward a career certificate or degree program.",
       source: { label: "Florida Lottery, Bright Futures requirements", url: "https://floridalottery.com/education/bright-futures" },
     },
     {
