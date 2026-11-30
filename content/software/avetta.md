@@ -34,7 +34,9 @@ commonUses:
   - A safety manager gets an automatic reminder before a required
     insurance certificate expires, instead of a client finding out
     after the fact
-tutorialVideos: []
+tutorialVideos:
+  - title: "Avetta Tutorial for Beginners | Contractor Risk Management Platform Demo"
+    url: "https://www.youtube.com/watch?v=fok88BApP3M"
 pricingModel: >
   Contractors typically pay an annual registration fee; hiring clients
   pay a separate subscription to use the network.

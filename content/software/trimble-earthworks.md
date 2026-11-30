@@ -30,7 +30,9 @@ commonUses:
     guidance instead of checking grade stakes by hand
   - A heavy civil estimator compares earthwork actually moved against
     the design surface to see how a job is tracking against the bid
-tutorialVideos: []
+tutorialVideos:
+  - title: "Introduction to Trimble Earthworks"
+    url: "https://www.youtube.com/watch?v=NUYKWuQcTIM"
 pricingModel: >
   Sold as part of a Trimble machine control hardware/software package;
   contact a Trimble dealer for current pricing.

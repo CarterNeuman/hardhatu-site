@@ -30,7 +30,9 @@ commonUses:
     once and tracks which ones have actually opened the drawings
   - A preconstruction team levels five incoming masonry bids side by
     side to spot which one left out a scope item the others included
-tutorialVideos: []
+tutorialVideos:
+  - title: "BuildingConnected Tutorial for Beginners | Preconstruction Software Demo"
+    url: "https://www.youtube.com/watch?v=vwbeIJ3JnRg"
 pricingModel: >
   Free for subcontractors; general contractors pay a subscription,
   often bundled with other Autodesk Construction Cloud products.

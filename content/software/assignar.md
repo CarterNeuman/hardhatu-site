@@ -32,7 +32,9 @@ commonUses:
   - A general superintendent gets flagged that a worker scheduled for
     a confined-space task doesn't have the required certification on
     file
-tutorialVideos: []
+tutorialVideos:
+  - title: "Assignar: Construction Operations Software Overview for North American Subcontractors"
+    url: "https://www.youtube.com/watch?v=Et8JCOk8qh0"
 pricingModel: >
   Subscription-based, typically priced per user; contact Assignar for
   current pricing.

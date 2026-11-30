@@ -33,7 +33,9 @@ commonUses:
   - An engineer resizes a single overloaded beam and the model
     automatically re-checks every connected member rather than
     requiring a full manual recalculation
-tutorialVideos: []
+tutorialVideos:
+  - title: "Basics of Model Creation in RISA-3D for Telecom Structures"
+    url: "https://www.youtube.com/watch?v=eBd4l5IBHrs"
 pricingModel: >
   Licensed software, sold per seat or by subscription; contact RISA
   for current pricing.

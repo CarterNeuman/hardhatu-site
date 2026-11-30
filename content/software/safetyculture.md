@@ -29,7 +29,9 @@ commonUses:
     checklist and photographs a missing guardrail on the spot
   - A safety manager searches past inspections to see whether the same
     housekeeping issue keeps recurring on one particular site
-tutorialVideos: []
+tutorialVideos:
+  - title: "SafetyCulture Newbie Tutorial | Operations Management Software Demo"
+    url: "https://www.youtube.com/watch?v=0x-KZuSXFSE"
 pricingModel: >
   Free for a single user with basic features; paid tiers add
   team features, templates, and reporting.

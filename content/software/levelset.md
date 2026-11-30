@@ -31,7 +31,9 @@ commonUses:
   - A subcontractor sends a preliminary notice on a new job the same
     week work starts, to preserve lien rights in case payment problems
     come up later
-tutorialVideos: []
+tutorialVideos:
+  - title: "Introduction to Levelset Platform | Levelset 101 Course"
+    url: "https://www.youtube.com/watch?v=XCYnU6kNc88"
 pricingModel: >
   Subscription-based, with a free tier for basic lien waiver and notice
   documents and paid tiers for deadline tracking across many projects.

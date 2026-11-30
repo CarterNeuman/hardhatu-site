@@ -26,7 +26,9 @@ keyFeatures:
     report reaches the awarding agency
   - Electronic submission and recordkeeping across every public project
     a contractor works on at once
-tutorialVideos: []
+tutorialVideos:
+  - title: "LCPtracker Tutorial: Getting Started"
+    url: "https://www.youtube.com/watch?v=gRJtblBlGLg"
 commonUses:
   - A payroll specialist runs a weekly certified payroll report and
     gets flagged before submission that one worker's rate doesn't match

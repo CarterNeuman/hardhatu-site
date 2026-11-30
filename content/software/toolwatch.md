@@ -31,7 +31,9 @@ commonUses:
     clear who has it if it doesn't come back
   - An equipment manager runs a company-wide report on which tools
     are overdue for return across every active project
-tutorialVideos: []
+tutorialVideos:
+  - title: "ToolWatch Enterprise Demo"
+    url: "https://www.youtube.com/watch?v=d38V808xXiA"
 pricingModel: >
   Subscription-based, typically priced per user or by company size;
   contact AlignOps for current pricing.

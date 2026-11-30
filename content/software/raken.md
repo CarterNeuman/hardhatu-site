@@ -30,7 +30,9 @@ commonUses:
     and a few jobsite photos from their phone before leaving the site
   - An owner's rep reviews a week of daily reports and photos remotely
     instead of requesting a written weekly progress summary
-tutorialVideos: []
+tutorialVideos:
+  - title: "What Is Raken? Construction Software Walkthrough"
+    url: "https://www.youtube.com/watch?v=AKU-P_-6mvU"
 pricingModel: >
   Subscription-based, typically priced per user per month.
 website: "https://www.rakenapp.com"

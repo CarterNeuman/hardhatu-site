@@ -27,7 +27,9 @@ commonUses:
     instead of a manual ground survey
   - A general superintendent compares this month's aerial map of the
     site against last month's to show progress at an owner meeting
-tutorialVideos: []
+tutorialVideos:
+  - title: "DroneDeploy 101, Part 1: Start Your Reality Capture Program"
+    url: "https://www.youtube.com/watch?v=EYIJbfKQfBA"
 pricingModel: >
   Subscription-based, priced per user or per site/acreage flown.
 website: "https://www.dronedeploy.com"

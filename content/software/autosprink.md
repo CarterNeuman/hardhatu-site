@@ -29,7 +29,9 @@ commonUses:
     highest, most remote head
   - A sprinkler fitter uses a fabrication drawing generated from the
     design model to prefabricate pipe sections before installation
-tutorialVideos: []
+tutorialVideos:
+  - title: "AutoSPRINK Basics"
+    url: "https://www.youtube.com/watch?v=Nh695IxQbVA"
 pricingModel: >
   Licensed software, sold per seat; contact the vendor (M.E.P. CAD) for
   current pricing.

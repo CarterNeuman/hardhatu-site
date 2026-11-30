@@ -32,7 +32,11 @@ commonUses:
   - A mechanical contractor's estimating team prices a plumbing bid's
     piping scope using FastPIPE's fitting and valve database instead of
     pricing each component by hand
-tutorialVideos: []
+tutorialVideos:
+  - title: "FastPIPE 18 Quick Start Intro Training Video"
+    url: "https://www.youtube.com/watch?v=iyUcRXqA_aw"
+  - title: "FastDUCT 18 Quick Start Intro Training Video"
+    url: "https://www.youtube.com/watch?v=5gSfAHV7PfE"
 pricingModel: >
   Licensed software, sold per seat, often as a combined FastPIPE and
   FastDUCT bundle; contact the vendor for current pricing.

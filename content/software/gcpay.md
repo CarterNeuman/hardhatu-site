@@ -31,7 +31,9 @@ commonUses:
     waiver documents
   - A GC's project accountant approves a batch of subcontractor pay
     applications and has the numbers sync straight into Viewpoint Vista
-tutorialVideos: []
+tutorialVideos:
+  - title: "Korsmo Construction: GCPay Training Video for Subcontractors"
+    url: "https://www.youtube.com/watch?v=D-hH-YGYaXY"
 pricingModel: >
   Subscription-based for general contractors, typically priced per
   project volume; subcontractors generally use it at no cost to submit.

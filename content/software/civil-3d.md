@@ -31,7 +31,9 @@ commonUses:
     automatic cut-and-fill volume estimate before construction starts
   - A surveyor exports a finished site design's point data directly to
     a GPS machine control system running on a dozer or excavator
-tutorialVideos: []
+tutorialVideos:
+  - title: "Civil 3D Course for Beginners, Part 1 of 3"
+    url: "https://www.youtube.com/watch?v=_9ZDcB2tR1E"
 pricingModel: >
   Subscription-based through Autodesk, sold standalone or bundled into
   the AEC Collection with Revit, AutoCAD, and Navisworks.
