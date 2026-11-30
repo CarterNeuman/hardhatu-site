@@ -31,7 +31,9 @@ commonUses:
     hours
   - A fleet manager gets notified the moment a piece of equipment
     leaves a jobsite's geofenced boundary overnight
-tutorialVideos: []
+tutorialVideos:
+  - title: "How to Use Samsara - Beginners Guide 2022"
+    url: "https://www.youtube.com/watch?v=_SS_ihLKZ_I"
 pricingModel: >
   Subscription-based per vehicle/asset, plus the cost of the GPS
   hardware installed on each piece of equipment.
