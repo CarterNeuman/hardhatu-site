@@ -7,7 +7,10 @@ whatItIs: >
   Trimble's enterprise resource planning system for construction
   contractors, part of the larger Trimble Construction One suite and
   aimed at bigger companies than a standalone accounting tool like
-  QuickBooks.
+  QuickBooks. Trimble is retiring the on-premises version of Vista by
+  the end of 2026 and moving existing customers to a cloud-hosted
+  model, so a company starting fresh on Vista today starts on the
+  cloud version.
 whatItDoes: >
   Vista handles real-time job costing with work-in-progress reporting
   down to the individual invoice, integrated payroll that manages
@@ -36,8 +39,8 @@ tutorialVideos:
 pricingModel: >
   Enterprise pricing quoted directly by Trimble rather than published,
   based on company size and which modules are licensed.
-website: "https://www.trimble.com/en/products/viewpoint-vista"
-lastReviewed: "2026-09"
+website: "https://www.trimble.com/en/products/viewpoint/vista"
+lastReviewed: "2026-11"
 relatedIds:
   - career-construction-accountant
   - career-operations-manager

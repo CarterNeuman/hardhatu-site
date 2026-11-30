@@ -36,7 +36,7 @@ tutorialVideos:
 pricingModel: >
   Sold as part of a Trimble machine control hardware/software package;
   contact a Trimble dealer for current pricing.
-website: "https://construction.trimble.com"
+website: "https://civilconstruction.trimble.com/products/machine-control-and-guidance/trimble-earthworks"
 lastReviewed: "2026-11"
 relatedIds:
   - career-equipment-operator

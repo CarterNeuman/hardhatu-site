@@ -221,7 +221,7 @@ relatedIds:
   - exam-cpr-first-aid
   - lesson-a-day-as-a-laborer
   - concept-hierarchy-of-controls
-  - software-safetyculture
+  - software-mitti
 recommendedIds:
   - concept-job-hazard-analysis
   - concept-toolbox-talk

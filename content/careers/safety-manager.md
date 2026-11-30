@@ -165,7 +165,6 @@ relatedIds:
   - career-sprinkler-fitter
   - concept-icra
   - software-avetta
-  - software-safetyculture
 recommendedIds:
   - career-superintendent
   - career-quality-control-manager

@@ -97,7 +97,7 @@ relatedIds:
   - software-hammertech
   - phase-construction
   - software-avetta
-  - software-safetyculture
+  - software-mitti
 recommendedIds:
   - career-safety-manager
   - career-assistant-superintendent

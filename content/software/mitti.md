@@ -43,6 +43,8 @@ website: "https://mitti.com/"
 lastReviewed: "2026-09"
 relatedIds:
   - career-safety-manager
+  - career-safety-coordinator
+  - lesson-jobsite-safety-in-practice
   - concept-job-hazard-analysis
   - concept-personal-protective-equipment
   - concept-osha
