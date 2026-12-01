@@ -184,7 +184,7 @@ export default function CounselorsPage() {
         </h2>
         <ol className="mt-4 grid gap-4 sm:grid-cols-3">
           {[
-            { n: "1", t: "In a one-on-one", d: "Look up the student's CTAE pathway below and send them the matching career and state guide pages.", href: "#pathways", l: "Pathway map" },
+            { n: "1", t: "In a one-on-one", d: "Look up the student's CTE pathway below and send them the matching career and state guide pages.", href: "#pathways", l: "Pathway map" },
             { n: "2", t: "With a whole class", d: "Run the 45-minute session. Students leave with a career match, pay in your state and a next step.", href: "#session", l: "Class session" },
             { n: "3", t: "On the wall or the fridge", d: "Print the career-center poster and the parent handout.", href: "#printables", l: "Printables" },
           ].map((w) => (
