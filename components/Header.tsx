@@ -107,11 +107,7 @@ export function Header({
   const myState = useMyState();
   const pickedGuide = stateGuides.find((g) => g.code === myState.chosen);
   const guessedGuide = pickedGuide ? undefined : stateGuides.find((g) => g.code === myState.detected);
-  const recommendedState = pickedGuide
-    ? { ...pickedGuide, note: "Your state" }
-    : guessedGuide
-      ? { ...guessedGuide, note: "Based on where you're browsing from" }
-      : undefined;
+  const recommendedState = pickedGuide ?? guessedGuide;
   const columns = buildColumns({ careerGroups, careerCount, conceptCount, generalGuide, stateGuides, recommendedState });
 
   return (
@@ -264,7 +260,7 @@ function buildColumns({
   conceptCount: number;
   generalGuide?: NavGuide;
   stateGuides: NavStateGuide[];
-  recommendedState?: NavStateGuide & { note: string };
+  recommendedState?: NavStateGuide;
 }): ExploreCol[] {
   return [
     {
@@ -293,13 +289,14 @@ function buildColumns({
       title: "By state",
       icon: "state",
       links: [
-        // All 50 guides are live, so the menu links the index rather than
-        // listing every state, plus a shortcut to the visitor's own guide
-        // (their pick, or the IP guess, worded as such).
-        ...(recommendedState
-          ? [{ href: `/states/${recommendedState.slug}`, label: `${recommendedState.name} field guide`, note: recommendedState.note }]
-          : []),
         { href: "/states", label: "All state guides", note: "Pay, licensing and training in all 50 states" },
+        // All 50 guides are live, so beyond the index this just links a
+        // shortcut to the visitor's own guide (their pick, or the IP
+        // guess) -- no note, so a guess-only recommendation doesn't call
+        // out that we're reading their location.
+        ...(recommendedState
+          ? [{ href: `/states/${recommendedState.slug}`, label: `${recommendedState.name} field guide` }]
+          : []),
         { href: "/student-loan-roi", label: "Trade pay in every state", note: "Part of College vs. Trades" },
       ],
     },

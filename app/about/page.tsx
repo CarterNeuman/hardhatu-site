@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "About",
@@ -49,6 +50,49 @@ export default function AboutPage() {
             Prep, the Action Plan, and more, just asks you to sign in with a free account, so
             your quiz results and progress are saved and waiting for you next time.
           </p>
+        </section>
+
+        <section>
+          <h2 className="font-display text-2xl font-bold text-ink">Who built this</h2>
+          <div className="mt-5 flex flex-col gap-5 sm:flex-row sm:items-start">
+            <div className="flex shrink-0 flex-col items-center text-center sm:w-32">
+              <Image
+                src="/images/carter-neuman.jpg"
+                alt="Carter Neuman, founder of BreakGroundU"
+                width={112}
+                height={112}
+                className="h-28 w-28 rounded-full object-cover ring-4 ring-paper shadow-md"
+              />
+              <p className="mt-3 font-display text-lg font-bold text-ink">Carter Neuman</p>
+              <p className="text-sm text-steel">Founder, BreakGroundU</p>
+            </div>
+            <div>
+              <p>
+                I didn&apos;t grow up planning to work in construction. I fell into it more by
+                luck than by any clear plan, and it&apos;s turned out to be one of the better
+                accidents of my life. I&apos;ve been working in construction for over two years
+                now, and the thing that&apos;s stuck with me the most is that there&apos;s
+                always more to learn. Construction isn&apos;t something you ever fully master,
+                there&apos;s always another system, another code, another way a job can go
+                sideways, and I think that&apos;s actually part of what makes it worth doing.
+              </p>
+              <p className="mt-3">
+                I&apos;ve always loved teaching and learning, and the more time I spent in this
+                industry, the more I noticed how little good, honest information exists for
+                someone just starting out. Most of what&apos;s out there either oversells
+                construction or undersells it. I wanted to build something different: a place
+                that actually helps people figure out if a trade is right for them, what it
+                pays, what it takes to get licensed, and what the job is really like, without
+                spin in either direction.
+              </p>
+              <p className="mt-3">
+                I&apos;m confident these jobs aren&apos;t going anywhere. Buildings always need
+                to go up, and someone always has to know how. My goal with BreakGroundU
+                isn&apos;t to make construction look good. It&apos;s to give people the real
+                picture so they can make a good decision for themselves.
+              </p>
+            </div>
+          </div>
         </section>
 
         <section>
