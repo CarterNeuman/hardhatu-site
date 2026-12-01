@@ -1,6 +1,13 @@
 import { redirect } from "next/navigation";
 import { currentUser } from "@clerk/nextjs/server";
-import { getActiveUserCount, getCompletionCounts, getQuizResultCounts } from "@/lib/db";
+import {
+  getActiveUserCount,
+  getCompletionCounts,
+  getQuizResultCounts,
+  getEventCounts,
+  getEventTotal,
+  getStateGuessAccuracy,
+} from "@/lib/db";
 
 // Internal-only dashboard, not linked from anywhere on the site. Gated to
 // a single admin email (ADMIN_EMAIL in .env.local / Vercel env vars), not
@@ -25,13 +32,31 @@ export default async function AdminAnalyticsPage() {
     redirect("/");
   }
 
-  const [activeUsers, completions, quizCounts] = await Promise.all([
+  const [
+    activeUsers,
+    completions,
+    quizCounts,
+    quizStarted,
+    programClicks,
+    jobClicksByTrade,
+    stateGuideViews,
+    schoolTagVisits,
+    guessAccuracy,
+  ] = await Promise.all([
     getActiveUserCount(),
     getCompletionCounts(),
     getQuizResultCounts(),
+    getEventTotal("quiz_started"),
+    getEventCounts("program_click", "contentId"),
+    getEventCounts("live_job_click", "category"),
+    getEventCounts("state_guide_view", "state"),
+    getEventCounts("school_tag_visit", "source"),
+    getStateGuessAccuracy(),
   ]);
 
   const totalQuizAttempts = quizCounts.reduce((sum, row) => sum + row.count, 0);
+  const guessAccuracyPct =
+    guessAccuracy.total > 0 ? Math.round((guessAccuracy.matched / guessAccuracy.total) * 100) : null;
 
   return (
     <div className="mx-auto max-w-4xl px-6 py-12">
@@ -109,6 +134,146 @@ export default async function AdminAnalyticsPage() {
             )}
           </tbody>
         </table>
+        <p className="mt-3 text-sm text-steel">
+          {quizStarted} quiz attempt{quizStarted === 1 ? "" : "s"} started in total (signed in or not) vs.{" "}
+          {totalQuizAttempts} completed and saved above. These aren't a clean before/after of the exact same
+          pool (completions here only count signed-in savers), so treat the gap as directional, not exact.
+        </p>
+      </section>
+
+      <section className="mt-10">
+        <h2 className="font-display text-2xl font-bold text-ink">Program click-throughs</h2>
+        <p className="mt-1 text-sm text-steel">
+          Outbound clicks to a program's own website, by program id. This is the "how many did you send
+          me" number for a program/referral conversation.
+        </p>
+        <table className="mt-4 w-full border border-hairline text-left text-sm">
+          <thead>
+            <tr className="border-b border-hairline bg-paper">
+              <th className="px-3 py-2 font-semibold text-ink">Program</th>
+              <th className="px-3 py-2 font-semibold text-ink">Clicks</th>
+            </tr>
+          </thead>
+          <tbody>
+            {programClicks.map((row) => (
+              <tr key={String(row.key)} className="border-b border-hairline">
+                <td className="px-3 py-2 text-ink">{row.key}</td>
+                <td className="px-3 py-2 font-semibold text-navy">{row.count}</td>
+              </tr>
+            ))}
+            {programClicks.length === 0 && (
+              <tr>
+                <td className="px-3 py-3 text-steel" colSpan={2}>
+                  No program clicks logged yet.
+                </td>
+              </tr>
+            )}
+          </tbody>
+        </table>
+      </section>
+
+      <section className="mt-10">
+        <h2 className="font-display text-2xl font-bold text-ink">Live job search clicks, by trade</h2>
+        <p className="mt-1 text-sm text-steel">
+          Outbound clicks on a live job listing shown in the Action Plan, grouped by the trade searched.
+        </p>
+        <table className="mt-4 w-full border border-hairline text-left text-sm">
+          <thead>
+            <tr className="border-b border-hairline bg-paper">
+              <th className="px-3 py-2 font-semibold text-ink">Trade</th>
+              <th className="px-3 py-2 font-semibold text-ink">Clicks</th>
+            </tr>
+          </thead>
+          <tbody>
+            {jobClicksByTrade.map((row) => (
+              <tr key={String(row.key)} className="border-b border-hairline">
+                <td className="px-3 py-2 text-ink">{row.key}</td>
+                <td className="px-3 py-2 font-semibold text-navy">{row.count}</td>
+              </tr>
+            ))}
+            {jobClicksByTrade.length === 0 && (
+              <tr>
+                <td className="px-3 py-3 text-steel" colSpan={2}>
+                  No live job clicks logged yet.
+                </td>
+              </tr>
+            )}
+          </tbody>
+        </table>
+      </section>
+
+      <section className="mt-10">
+        <h2 className="font-display text-2xl font-bold text-ink">State guide views</h2>
+        <p className="mt-1 text-sm text-steel">
+          Which state field guides are actually getting read, most-viewed first. Useful both for a
+          district/sponsor pitch and for deciding which state to court next.
+        </p>
+        <table className="mt-4 w-full border border-hairline text-left text-sm">
+          <thead>
+            <tr className="border-b border-hairline bg-paper">
+              <th className="px-3 py-2 font-semibold text-ink">State</th>
+              <th className="px-3 py-2 font-semibold text-ink">Views</th>
+            </tr>
+          </thead>
+          <tbody>
+            {stateGuideViews.map((row) => (
+              <tr key={String(row.key)} className="border-b border-hairline">
+                <td className="px-3 py-2 text-ink">{row.key}</td>
+                <td className="px-3 py-2 font-semibold text-navy">{row.count}</td>
+              </tr>
+            ))}
+            {stateGuideViews.length === 0 && (
+              <tr>
+                <td className="px-3 py-3 text-steel" colSpan={2}>
+                  No state guide views logged yet.
+                </td>
+              </tr>
+            )}
+          </tbody>
+        </table>
+      </section>
+
+      <section className="mt-10">
+        <h2 className="font-display text-2xl font-bold text-ink">Tagged school/counselor visits</h2>
+        <p className="mt-1 text-sm text-steel">
+          Visits that arrived via a link built with the School Link tool (/counselors), grouped by school.
+        </p>
+        <table className="mt-4 w-full border border-hairline text-left text-sm">
+          <thead>
+            <tr className="border-b border-hairline bg-paper">
+              <th className="px-3 py-2 font-semibold text-ink">School</th>
+              <th className="px-3 py-2 font-semibold text-ink">Visits</th>
+            </tr>
+          </thead>
+          <tbody>
+            {schoolTagVisits.map((row) => (
+              <tr key={String(row.key)} className="border-b border-hairline">
+                <td className="px-3 py-2 text-ink">{row.key}</td>
+                <td className="px-3 py-2 font-semibold text-navy">{row.count}</td>
+              </tr>
+            ))}
+            {schoolTagVisits.length === 0 && (
+              <tr>
+                <td className="px-3 py-3 text-steel" colSpan={2}>
+                  No tagged school visits logged yet.
+                </td>
+              </tr>
+            )}
+          </tbody>
+        </table>
+      </section>
+
+      <section className="mt-10 border border-hairline bg-amber-soft px-6 py-5">
+        <p className="text-sm font-semibold uppercase tracking-wide text-steel">
+          How accurate is the IP-based state guess?
+        </p>
+        <p className="mt-1 font-display text-4xl font-bold text-ink">
+          {guessAccuracyPct === null ? "No data yet" : `${guessAccuracyPct}%`}
+        </p>
+        <p className="mt-1 text-sm text-steel">
+          Share of visitors who picked a state that matched Vercel's own guess, out of {guessAccuracy.total}{" "}
+          pick{guessAccuracy.total === 1 ? "" : "s"} where a guess existed first.
+        </p>
       </section>
     </div>
   );

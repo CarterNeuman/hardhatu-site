@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { Analytics } from "@vercel/analytics/react";
+import { UtmTracker } from "@/components/UtmTracker";
 import { ClerkProvider } from "@clerk/nextjs";
 import { clerkAppearance } from "@/lib/clerk-appearance";
 import "./globals.css";
@@ -119,6 +120,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
               MobileTabBar) so the end of the footer never sits under it. */}
           <div aria-hidden="true" className="h-20 lg:hidden print:hidden" />
         </ClerkProvider>
+        <UtmTracker />
         <Analytics />
         {gaMeasurementId && (
           <>

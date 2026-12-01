@@ -8,6 +8,7 @@ import { payAtExperience } from "@/lib/roi-model";
 import { TradeExplorer, type TradeView } from "@/components/TradeExplorer";
 import { StateGuidePrintMenu } from "@/components/StateGuidePrintMenu";
 import { StateGuidePrint } from "@/components/StateGuidePrint";
+import { ViewTracker } from "@/components/ViewTracker";
 import { getAllContent, getBySlug, getRelated, getProgramsForCareer, getJobHuntGuides, urlFor } from "@/lib/content";
 import type { AnyContent, Career } from "@/lib/types";
 
@@ -143,6 +144,7 @@ export default async function StateGuidePage({ params }: { params: Promise<{ slu
 
   return (
     <>
+    <ViewTracker event="state_guide_view" params={{ state: g.code }} />
     <div className="bgu-guide-screen mx-auto max-w-5xl px-6 py-10">
       <nav className="mb-4 text-sm text-steel print:hidden" aria-label="Breadcrumb">
         <Link href="/resources" className="hover:underline">

@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { CHOSEN_STATE_COOKIE, DETECTED_STATE_COOKIE, STATE_COOKIE_MAX_AGE } from "@/lib/state-cookies";
+import { trackEvent } from "@/lib/analytics";
 
 // The visitor's state, read in the browser so every page can stay static
 // (reading cookies on the server would make each page render per request).
@@ -54,8 +55,12 @@ export function chooseState(code: string, validCodes: string[], source: string) 
   window.dispatchEvent(new Event(EVENT));
 
   // How good is the IP guess for our visitors? Count picks against it.
-  const gtag = (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag;
-  gtag?.("event", "state_chosen", {
+  // Routed through the shared trackEvent (lib/analytics.ts) rather than
+  // calling gtag directly, so this also lands in our own database --
+  // GA4 alone would lose this after its 2-month retention window, and
+  // "how accurate was the guess" is exactly the kind of number worth
+  // keeping past that.
+  trackEvent("state_chosen", {
     state: upper,
     source,
     guess: previous.detected ?? "none",

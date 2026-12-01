@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { trackEvent } from "@/lib/analytics";
 import Link from "next/link";
 import { useUser } from "@clerk/nextjs";
 import { SignInDialogButton } from "@/components/SignInDialog";
@@ -445,6 +446,13 @@ export function CareerMatchQuiz({
   // just pulled out of pick() so pick() can run it after the exit
   // animation finishes instead of immediately on click.
   function applyAnswer(option: QuizOption) {
+    // Fires once, on the first answer of a given attempt -- the funnel
+    // counterpart to quiz_results (saved on completion): without this,
+    // there was no way to tell how many people started the quiz versus
+    // how many finished it.
+    if (step === 0) {
+      trackEvent("quiz_started", { category: category ?? "general" });
+    }
     const nextCategoryScores = { ...categoryScores };
     for (const category of option.pointsToCategories) {
       nextCategoryScores[category] = (nextCategoryScores[category] ?? 0) + 1;

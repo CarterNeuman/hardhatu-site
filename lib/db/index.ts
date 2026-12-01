@@ -1,7 +1,7 @@
 import { neon } from "@neondatabase/serverless";
 import { drizzle } from "drizzle-orm/neon-http";
 import { eq, and, like, desc, sql as dsql } from "drizzle-orm";
-import { userProgress, quizResults, actionPlans } from "@/lib/db/schema";
+import { userProgress, quizResults, actionPlans, analyticsEvents } from "@/lib/db/schema";
 
 // Neon's HTTP driver (not a persistent TCP connection) -- the right choice
 // for Vercel's serverless functions, which are short-lived and would
@@ -218,4 +218,88 @@ export async function deleteActionPlan(userId: string, category: string, careerI
   return db
     .delete(actionPlans)
     .where(and(eq(actionPlans.userId, userId), eq(actionPlans.category, category), eq(actionPlans.careerId, careerId)));
+}
+
+// --- Generic event log (see analyticsEvents in lib/db/schema.ts) ---
+
+export type LogEventFields = {
+  contentId?: string;
+  contentType?: string;
+  category?: string;
+  state?: string;
+  source?: string;
+  userId?: string;
+  meta?: unknown;
+};
+
+// Insert-only, best-effort: a logging failure (bad DATABASE_URL, a
+// transient Neon blip) must never surface as a user-facing error, since
+// this is called from POST /api/track, which every page's click/view
+// tracking hits. Swallow and log server-side instead of throwing.
+export async function logEvent(event: string, fields: LogEventFields = {}) {
+  try {
+    await db.insert(analyticsEvents).values({
+      event,
+      contentId: fields.contentId,
+      contentType: fields.contentType,
+      category: fields.category,
+      state: fields.state,
+      source: fields.source,
+      userId: fields.userId,
+      meta: fields.meta ?? null,
+    });
+  } catch (err) {
+    console.error("[analytics] failed to log event", event, err);
+  }
+}
+
+// Count of a given event, grouped by one dimension column, most-frequent
+// first -- the one shape every "top N" panel on /admin/analytics needs
+// (top programs by click, top states by guide view, top schools by
+// tagged visit, ...). `dimension` must be one of the indexed columns,
+// never free text, so this never becomes an arbitrary-SQL hole.
+export async function getEventCounts(
+  event: string,
+  dimension: "contentId" | "contentType" | "category" | "state" | "source",
+  limit = 25
+) {
+  const col = analyticsEvents[dimension];
+  return db
+    .select({ key: col, count: dsql<number>`count(*)`.mapWith(Number) })
+    .from(analyticsEvents)
+    .where(and(eq(analyticsEvents.event, event), dsql`${col} is not null`))
+    .groupBy(col)
+    .orderBy(dsql`count(*) desc`)
+    .limit(limit);
+}
+
+// Total times a given event has ever fired. Used for simple funnel
+// ratios (e.g. quiz_started vs. the existing quiz_results completion
+// count) -- see getQuizResultCounts above for the completion side.
+export async function getEventTotal(event: string) {
+  const rows = await db
+    .select({ count: dsql<number>`count(*)`.mapWith(Number) })
+    .from(analyticsEvents)
+    .where(eq(analyticsEvents.event, event));
+  return rows[0]?.count ?? 0;
+}
+
+// Of all state_chosen events that carried a `guess` in their meta (i.e.
+// the visitor had an IP-based guess before they picked), what share
+// matched what they actually picked -- the real-world accuracy number
+// for Vercel's geolocation, mentioned as worth watching in
+// claude/state-location-personalization-plan.md.
+export async function getStateGuessAccuracy() {
+  const rows = await db
+    .select({
+      matched: dsql<number>`count(*) filter (where ${analyticsEvents.meta}->>'matched_guess' = 'true')`.mapWith(
+        Number
+      ),
+      total: dsql<number>`count(*) filter (where ${analyticsEvents.meta} ? 'guess' and ${analyticsEvents.meta}->>'guess' is not null)`.mapWith(
+        Number
+      ),
+    })
+    .from(analyticsEvents)
+    .where(eq(analyticsEvents.event, "state_chosen"));
+  return rows[0] ?? { matched: 0, total: 0 };
 }

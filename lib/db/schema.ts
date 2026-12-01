@@ -1,4 +1,4 @@
-import { pgTable, serial, text, integer, timestamp, unique } from "drizzle-orm/pg-core";
+import { pgTable, serial, text, integer, timestamp, unique, jsonb } from "drizzle-orm/pg-core";
 
 // The one table Phase 2 needs: a row per (user, piece of content) marking
 // it done. Deliberately generic rather than one table per content type --
@@ -107,3 +107,40 @@ export const actionPlans = pgTable(
 );
 
 export type ActionPlanRow = typeof actionPlans.$inferSelect;
+
+// A generic event log, deliberately shaped to never need a migration for
+// a new kind of event: every call site picks its own `event` name and
+// passes whatever dimensions matter (contentId/contentType/category/
+// state/source), with the full original payload also kept in `meta` so
+// nothing is ever lost even if a dimension wasn't anticipated when this
+// was written. Fed by POST /api/track, which lib/analytics.ts's
+// trackEvent() calls alongside the GA4 event every call site already
+// fires -- see that file for why both exist (GA4's own data retention is
+// capped at 2 months; this table is the durable, first-party copy a
+// partner/county report can actually be built from later).
+//
+// Deliberately NOT a firehose of every page view for every anonymous
+// visitor -- GA4/Vercel Analytics already do that well and cheaply. This
+// table is for the specific, bounded-cardinality things worth keeping
+// forever: outbound clicks, which state guide got viewed, which tagged
+// school link brought someone in, and quiz funnel steps. Never stores an
+// IP address, user agent, or any free-text visitor input.
+export const analyticsEvents = pgTable("analytics_events", {
+  id: serial("id").primaryKey(),
+  event: text("event").notNull(), // "program_click" | "live_job_click" | "state_guide_view" | "school_tag_visit" | "quiz_started" | "state_chosen" | ...
+  contentId: text("content_id"),
+  contentType: text("content_type"),
+  category: text("category"),
+  state: text("state"),
+  source: text("source"),
+  // Clerk's user id, only when the event was fired by a signed-in
+  // request -- null for anonymous events, which is most of them.
+  userId: text("user_id"),
+  // The full original params object the call site passed, so an odd
+  // shape or a future dimension nobody thought to add a column for is
+  // still queryable (Postgres jsonb, not a flat string).
+  meta: jsonb("meta"),
+  createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+});
+
+export type AnalyticsEventRow = typeof analyticsEvents.$inferSelect;
