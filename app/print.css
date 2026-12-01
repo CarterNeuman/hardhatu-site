@@ -90,6 +90,63 @@
   thead { display: table-header-group; } /* repeat column headings on each page */
   tr, img, figure { break-inside: avoid; }
 
+  /* Ordinary pages printed as they are: line content up with the masthead
+     (no centered max-width column or side padding), turn dark screen
+     panels into plain bordered boxes, keep cards whole, and drop controls
+     that do nothing on paper. Designed sheets (poster, Blueprint calendar)
+     mark themselves data-print-keep-color and are left alone. */
+  main .mx-auto {
+    max-width: none !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+  /* The page's outer column: no screen padding above or below, so a
+     one-page sheet (the Blueprint calendar) can't spill a blank page. */
+  main > :first-child,
+  main [class*="max-w-"].mx-auto {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+  main :where([class*="bg-ink"], [class*="bg-navy"], [class*="bg-[#1B5E3B]"], [class*="bg-[#1b5e3b]"], [class*="bg-clay"]):not([data-print-keep-color], [data-print-keep-color] *) {
+    background: #ffffff !important;
+    color: #000000 !important;
+    border: 0.5pt solid #d6d0c2 !important;
+  }
+  main :where([class*="text-paper"], [class*="text-white"]):not([data-print-keep-color], [data-print-keep-color] *) {
+    color: #000000 !important;
+  }
+  /* Light accent text that only read on dark panels. */
+  main :where([class*="text-amber-soft"], [class*="text-[#F2C200]"], [class*="text-[#f2c200]"]):not([data-print-keep-color], [data-print-keep-color] *) {
+    color: #8c6217 !important;
+  }
+  main :where([class*="bg-paper"], [class*="bg-amber-soft"]):not([data-print-keep-color], [data-print-keep-color] *) {
+    background: transparent !important;
+  }
+  main :where(.rounded-lg, .rounded-xl, .rounded-2xl, .rounded-md) { border-radius: 0 !important; }
+  main :where(li, article, figure, blockquote) { break-inside: avoid; }
+  /* Hero photos: a short banner on paper, not most of page 1. */
+  main [class*="aspect-"]:has(> img) {
+    aspect-ratio: auto !important;
+    height: 2.4in !important;
+  }
+  main img { break-inside: avoid; max-height: 4in; }
+  main button:not([data-print-show]),
+  main input[type="search"],
+  main input[type="range"] {
+    display: none !important;
+  }
+  /* A chosen setting (state, age) prints as plain text, not a control. */
+  main select {
+    appearance: none;
+    border: 0 !important;
+    padding: 0 !important;
+    background: none !important;
+    font-weight: 600;
+    color: #000 !important;
+  }
+
   /* Utilities for print layouts. */
   .print-keep { break-inside: avoid; }
   .print-new-page { break-before: page; }
@@ -229,4 +286,20 @@
     column-gap: 0.3in;
   }
   .bgu-guide-print .pg-sources > li { break-inside: avoid; margin-bottom: 0.02in; }
+}
+
+/* ---- Lesson worksheet and answer key (components/PrintableLesson.tsx) ---- */
+@media print {
+  .print-sheet {
+    font-size: 10pt;
+    line-height: 1.5;
+  }
+  .print-sheet .print-question {
+    border: 0.5pt solid #d6d0c2;
+    border-left: 2pt solid rgba(140, 98, 23, 0.55);
+  }
+  .print-sheet .print-key li + li {
+    padding-top: 0.12in;
+    border-top: 0.5pt solid #e4dfd3;
+  }
 }

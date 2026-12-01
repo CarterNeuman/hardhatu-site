@@ -23,9 +23,14 @@ export function PrintableLesson({ lesson }: { lesson: Lesson }) {
       <div className="print-lesson">
         <PrintMasthead kicker="Lesson" title={lesson.title} meta={[`${lesson.minutes} min read`]} />
         {questions.length > 0 && (
-          <p className="mt-4 text-sm">
-            Name ______________________________ &nbsp;&nbsp; Date ______________ &nbsp;&nbsp; Class ____________
-          </p>
+          <div className="print-fields mt-1 grid grid-cols-[3fr_1.4fr_1.4fr] gap-5 text-[9pt]">
+            {["Name", "Date", "Class"].map((f) => (
+              <p key={f} className="flex items-end gap-2">
+                <span className="text-steel">{f}</span>
+                <span className="mb-[2px] h-px flex-1 bg-black/60" />
+              </p>
+            ))}
+          </div>
         )}
 
         {lesson.sections.map((section, i) => {
@@ -35,7 +40,7 @@ export function PrintableLesson({ lesson }: { lesson: Lesson }) {
             <div key={i} className="mt-4">
               <Prose text={section.content} />
               {q && (
-                <div className="mt-4 border border-black px-4 py-3" style={{ breakInside: "avoid" }}>
+                <div className="print-question mt-4 px-4 py-3" style={{ breakInside: "avoid" }}>
                   <p className="font-semibold">
                     {num}. {q.question}
                   </p>
@@ -55,7 +60,7 @@ export function PrintableLesson({ lesson }: { lesson: Lesson }) {
           );
         })}
 
-        <p className="mt-8 text-xs">From breakgroundu.com &middot; Free to print and share for classroom use.</p>
+        <p className="mt-8 text-[7.5pt] text-steel">From breakgroundu.com &middot; Free to print and share for classroom use.</p>
       </div>
 
       {questions.length > 0 && (
@@ -65,7 +70,7 @@ export function PrintableLesson({ lesson }: { lesson: Lesson }) {
             title={lesson.title}
             meta={[`${questions.length} question${questions.length === 1 ? "" : "s"}`, "For the teacher, not the student copy"]}
           />
-          <ol className="mt-6 space-y-5">
+          <ol className="mt-4 space-y-4">
             {questions.map((q, i) => (
               <li key={i} style={{ breakInside: "avoid" }}>
                 <p className="font-semibold">
@@ -78,7 +83,7 @@ export function PrintableLesson({ lesson }: { lesson: Lesson }) {
               </li>
             ))}
           </ol>
-          <p className="mt-8 text-xs">From breakgroundu.com</p>
+          <p className="mt-8 text-[7.5pt] text-steel">From breakgroundu.com</p>
         </div>
       )}
     </div>

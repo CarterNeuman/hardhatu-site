@@ -73,7 +73,7 @@ export function StateGuideLinks({
   options.sort(byName);
 
   return (
-    <div className="mt-8 rounded-md bg-[#1B5E3B] p-1 text-white">
+    <div className="mt-8 rounded-md bg-[#1B5E3B] p-1 text-white print:hidden">
       <div className="rounded border-2 border-white/80 px-4 py-3.5">
         <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-white/80">Local field guide</p>
         <p className="mt-1.5 text-sm leading-snug">{body}</p>
