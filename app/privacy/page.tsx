@@ -88,6 +88,11 @@ export default function PrivacyPage() {
               the dates you open the site while signed in (only the date, not which pages you
               view). We use this to count how many people come back.
             </li>
+            <li>
+              <span className="font-semibold">The state you pick</span>, if you choose one anywhere on the site while signed in
+              (for example after the career quiz or on a state guide), so it follows you to other devices. It&apos;s the state you
+              chose, not your location.
+            </li>
           </ul>
           <p className="mt-3">
             None of this is shared outside BreakGroundU tied to your identity. We do review this
@@ -199,8 +204,9 @@ export default function PrivacyPage() {
             (Vercel); it&apos;s only used to suggest a state guide. <code className="text-sm">bgu_state_chosen</code>{" "}
             holds a state you pick yourself (for example after the career quiz), and the site uses
             it to show that state&apos;s pay and guides. Only the state is stored: never your IP
-            address, city or anything more precise, and it isn&apos;t tied to your account or used
-            for advertising. You can change your state anywhere a state picker appears, or delete
+            address, city or anything more precise, and it&apos;s never used for advertising. The
+            guess is never tied to your account; a state you pick while signed in is also saved to
+            your account (see above). You can change your state anywhere a state picker appears, or delete
             these cookies in your browser&apos;s settings.
           </p>
         </section>
@@ -263,14 +269,14 @@ export default function PrivacyPage() {
         <section>
           <h2 className="font-display text-2xl font-bold text-ink">Your choices and rights</h2>
           <p className="mt-3">
-            We keep your account, progress, quiz-result, Action Plan and visit-date data for as long as your
+            We keep your account, progress, quiz-result, Action Plan, visit-date and chosen-state data for as long as your
             account exists. You can delete a saved Action Plan yourself at any time. To get a copy
             of the data tied to your account, correct it, or delete your account entirely, email{" "}
             <a href={`mailto:${CONTACT_EMAIL}`} className={linkClass}>
               {CONTACT_EMAIL}
             </a>{" "}
             from the address on your account. For a deletion, we'll remove your stored progress,
-            quiz results, plans and visit dates, remove your email from the mailing list, and delete your
+            quiz results, plans, visit dates and chosen state, remove your email from the mailing list, and delete your
             account. We aim to respond within 30 days, and we won't treat you differently for
             asking.
           </p>

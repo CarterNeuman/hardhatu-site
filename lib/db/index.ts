@@ -8,6 +8,7 @@ import {
   analyticsEvents,
   accountSignups,
   accountVisits,
+  accountStates,
 } from "@/lib/db/schema";
 
 // Neon's HTTP driver (not a persistent TCP connection) -- the right choice
@@ -342,8 +343,23 @@ export async function deleteAllDataForUser(userId: string) {
   await db.delete(quizResults).where(eq(quizResults.userId, userId));
   await db.delete(actionPlans).where(eq(actionPlans.userId, userId));
   await db.delete(accountVisits).where(eq(accountVisits.userId, userId));
+  await db.delete(accountStates).where(eq(accountStates.userId, userId));
   await db.delete(accountSignups).where(eq(accountSignups.userId, userId));
   // analytics_events keeps the event (it's aggregate click data) but drops
   // the link to the deleted account.
   await db.update(analyticsEvents).set({ userId: null }).where(eq(analyticsEvents.userId, userId));
+}
+
+// --- The account's chosen state (see accountStates in lib/db/schema.ts) ---
+
+export async function getAccountState(userId: string) {
+  const rows = await db.select().from(accountStates).where(eq(accountStates.userId, userId)).limit(1);
+  return rows[0]?.state ?? null;
+}
+
+export async function setAccountState(userId: string, state: string) {
+  await db
+    .insert(accountStates)
+    .values({ userId, state })
+    .onConflictDoUpdate({ target: accountStates.userId, set: { state, updatedAt: new Date() } });
 }

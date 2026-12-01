@@ -184,3 +184,16 @@ export const accountVisits = pgTable(
 );
 
 export type AccountVisitRow = typeof accountVisits.$inferSelect;
+
+// The state an account last picked (any state picker on the site), so a
+// signed-in visitor's pick follows them to a new browser and the analytics
+// dashboard can show where accounts say they are. It's whatever the person
+// chose, not a verified location. One row per account; written by
+// POST /api/my-state, which lib/my-state.ts's chooseState() calls.
+export const accountStates = pgTable("account_states", {
+  userId: text("user_id").primaryKey(),
+  state: text("state").notNull(), // two-letter code, e.g. "GA"
+  updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
+});
+
+export type AccountStateRow = typeof accountStates.$inferSelect;

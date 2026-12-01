@@ -50,9 +50,10 @@ export function chooseState(code: string, validCodes: string[], source: string) 
   if (!validCodes.includes(upper)) return;
   const previous = readMyState();
   if (previous.chosen === upper) return;
-  const secure = window.location.protocol === "https:" ? "; Secure" : "";
-  document.cookie = `${CHOSEN_STATE_COOKIE}=${upper}; Max-Age=${STATE_COOKIE_MAX_AGE}; Path=/; SameSite=Lax${secure}`;
-  window.dispatchEvent(new Event(EVENT));
+  writeChosenCookie(upper);
+  // Signed in? Save it to the account too, so it follows them to another
+  // browser (the server ignores this for anonymous visitors).
+  saveToAccount(upper);
 
   // How good is the IP guess for our visitors? Count picks against it.
   // Routed through the shared trackEvent (lib/analytics.ts) rather than
@@ -67,4 +68,40 @@ export function chooseState(code: string, validCodes: string[], source: string) 
     matched_guess: previous.detected === upper,
     changed_from: previous.chosen ?? "none",
   });
+}
+
+function writeChosenCookie(code: string) {
+  const secure = window.location.protocol === "https:" ? "; Secure" : "";
+  document.cookie = `${CHOSEN_STATE_COOKIE}=${code}; Max-Age=${STATE_COOKIE_MAX_AGE}; Path=/; SameSite=Lax${secure}`;
+  window.dispatchEvent(new Event(EVENT));
+}
+
+function saveToAccount(code: string) {
+  fetch("/api/my-state", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ state: code }),
+    keepalive: true,
+  }).catch(() => {});
+}
+
+// Once per signed-in visit (components/VisitPing.tsx): line this browser
+// up with the account.
+//  - The browser has no pick but the account does: use the account's, so
+//    a pick made on another device fills in here too.
+//  - The browser has a pick the account doesn't (picked before signing
+//    in): save it to the account.
+//  - Both differ: leave this browser's pick alone; the account keeps the
+//    latest pick made anywhere.
+export async function syncStateWithAccount() {
+  try {
+    const res = await fetch("/api/my-state", { cache: "no-store" });
+    if (!res.ok) return;
+    const { state } = (await res.json()) as { state: string | null };
+    const mine = readMyState().chosen;
+    if (!mine && state && /^[A-Z]{2}$/.test(state)) writeChosenCookie(state);
+    else if (mine && !state) saveToAccount(mine);
+  } catch {
+    // Best effort only.
+  }
 }
