@@ -82,6 +82,12 @@ export default function PrivacyPage() {
               state or ZIP code), the hours per week and timeline you picked, any certifications
               you said you already hold, and which plan steps you've checked off.
             </li>
+            <li>
+              <span className="font-semibold">When you signed up and the days you visit</span>:
+              the date your account was created, whether you signed up with Google or email, and
+              the dates you open the site while signed in (only the date, not which pages you
+              view). We use this to count how many people come back.
+            </li>
           </ul>
           <p className="mt-3">
             None of this is shared outside BreakGroundU tied to your identity. We do review this
@@ -257,14 +263,14 @@ export default function PrivacyPage() {
         <section>
           <h2 className="font-display text-2xl font-bold text-ink">Your choices and rights</h2>
           <p className="mt-3">
-            We keep your account, progress, quiz-result and Action Plan data for as long as your
+            We keep your account, progress, quiz-result, Action Plan and visit-date data for as long as your
             account exists. You can delete a saved Action Plan yourself at any time. To get a copy
             of the data tied to your account, correct it, or delete your account entirely, email{" "}
             <a href={`mailto:${CONTACT_EMAIL}`} className={linkClass}>
               {CONTACT_EMAIL}
             </a>{" "}
             from the address on your account. For a deletion, we'll remove your stored progress,
-            quiz results and plans, remove your email from the mailing list, and delete your
+            quiz results, plans and visit dates, remove your email from the mailing list, and delete your
             account. We aim to respond within 30 days, and we won't treat you differently for
             asking.
           </p>

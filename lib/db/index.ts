@@ -1,7 +1,14 @@
 import { neon } from "@neondatabase/serverless";
 import { drizzle } from "drizzle-orm/neon-http";
 import { eq, and, like, desc, sql as dsql } from "drizzle-orm";
-import { userProgress, quizResults, actionPlans, analyticsEvents } from "@/lib/db/schema";
+import {
+  userProgress,
+  quizResults,
+  actionPlans,
+  analyticsEvents,
+  accountSignups,
+  accountVisits,
+} from "@/lib/db/schema";
 
 // Neon's HTTP driver (not a persistent TCP connection) -- the right choice
 // for Vercel's serverless functions, which are short-lived and would
@@ -302,4 +309,41 @@ export async function getStateGuessAccuracy() {
     .from(analyticsEvents)
     .where(eq(analyticsEvents.event, "state_chosen"));
   return rows[0] ?? { matched: 0, total: 0 };
+}
+
+// --- Account signups and return visits (see accountSignups/accountVisits
+// in lib/db/schema.ts) ---
+
+// Called by the Clerk webhook on "user.created". Idempotent: Clerk can
+// retry a webhook, and a retry must not fail or duplicate.
+export async function recordSignup(userId: string, signupMethod: string | null, createdAt?: Date) {
+  await db
+    .insert(accountSignups)
+    .values({ userId, signupMethod, ...(createdAt ? { createdAt } : {}) })
+    .onConflictDoNothing();
+}
+
+// Called by POST /api/visit. One row per account per (Eastern) day; a
+// second visit the same day is a no-op. Best-effort, like logEvent: a
+// failure here must never surface to the visitor.
+export async function recordVisit(userId: string) {
+  try {
+    await db.insert(accountVisits).values({ userId }).onConflictDoNothing();
+  } catch (err) {
+    console.error("[visits] failed to record visit", err);
+  }
+}
+
+// Called by the Clerk webhook on "user.deleted": removes everything the
+// site stored for that account, which is what the Privacy Policy promises
+// on deletion.
+export async function deleteAllDataForUser(userId: string) {
+  await db.delete(userProgress).where(eq(userProgress.userId, userId));
+  await db.delete(quizResults).where(eq(quizResults.userId, userId));
+  await db.delete(actionPlans).where(eq(actionPlans.userId, userId));
+  await db.delete(accountVisits).where(eq(accountVisits.userId, userId));
+  await db.delete(accountSignups).where(eq(accountSignups.userId, userId));
+  // analytics_events keeps the event (it's aggregate click data) but drops
+  // the link to the deleted account.
+  await db.update(analyticsEvents).set({ userId: null }).where(eq(analyticsEvents.userId, userId));
 }

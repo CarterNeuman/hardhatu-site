@@ -1,4 +1,5 @@
-import { pgTable, serial, text, integer, timestamp, unique, jsonb } from "drizzle-orm/pg-core";
+import { pgTable, serial, text, integer, timestamp, unique, jsonb, date } from "drizzle-orm/pg-core";
+import { sql } from "drizzle-orm";
 
 // The one table Phase 2 needs: a row per (user, piece of content) marking
 // it done. Deliberately generic rather than one table per content type --
@@ -144,3 +145,42 @@ export const analyticsEvents = pgTable("analytics_events", {
 });
 
 export type AnalyticsEventRow = typeof analyticsEvents.$inferSelect;
+
+// One row per account, written by the Clerk webhook (app/api/webhooks/
+// clerk/route.ts) on "user.created" and removed on "user.deleted". Exists
+// so the analytics dashboard can count signups over time without asking
+// Clerk: Neon otherwise only knows accounts that saved something.
+// Deliberately holds no email, name or profile data (standing rule:
+// analytics never hold names or emails) -- Clerk stays the source of
+// truth for who someone is. Tracked from 2026-12-01; older accounts have
+// no row here.
+export const accountSignups = pgTable("account_signups", {
+  userId: text("user_id").primaryKey(),
+  // "google" | "email" (or another OAuth provider's name, if one is ever
+  // added in Clerk).
+  signupMethod: text("signup_method"),
+  createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+});
+
+export type AccountSignupRow = typeof accountSignups.$inferSelect;
+
+// One row per signed-in account per day it opened the site -- only the
+// date, never which pages. This is what answers "do people come back":
+// an account with rows on two or more days returned. Written by POST
+// /api/visit, which components/VisitPing.tsx calls at most once a day per
+// browser. The day is Eastern time, so "a day" matches the site owner's.
+export const accountVisits = pgTable(
+  "account_visits",
+  {
+    id: serial("id").primaryKey(),
+    userId: text("user_id").notNull(),
+    visitDate: date("visit_date")
+      .notNull()
+      .default(sql`(now() at time zone 'America/New_York')::date`),
+  },
+  (table) => ({
+    userDayUnique: unique("account_visits_user_day_unique").on(table.userId, table.visitDate),
+  })
+);
+
+export type AccountVisitRow = typeof accountVisits.$inferSelect;

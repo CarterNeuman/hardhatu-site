@@ -2,10 +2,15 @@ import { Webhook } from "svix";
 import { headers } from "next/headers";
 import { NextResponse } from "next/server";
 import { subscribeToButtondown } from "@/lib/buttondown";
+import { recordSignup, deleteAllDataForUser } from "@/lib/db";
 
-// Clerk calls this route whenever an event happens in your Clerk app. Only
-// "user.created" is handled -- every new account signup also gets added to
-// the Buttondown mailing list (see lib/buttondown.ts).
+// Clerk calls this route whenever an event happens in your Clerk app.
+// Handled events:
+// - "user.created": records the signup (date + Google-vs-email only, no
+//   email) in account_signups for the analytics dashboard, and, if
+//   AUTO_SUBSCRIBE_NEW_ACCOUNTS=1, adds the email to Buttondown.
+// - "user.deleted": removes everything the site stored for that account.
+// Both must be ticked on the endpoint in Clerk (Configure -> Webhooks).
 //
 // Setup needed in Clerk's dashboard (Configure -> Webhooks): add an
 // endpoint pointing at <your-domain>/api/webhooks/clerk, subscribed to the
@@ -24,6 +29,9 @@ import { subscribeToButtondown } from "@/lib/buttondown";
 type ClerkUserCreatedEvent = {
   type: string;
   data: {
+    id?: string;
+    created_at?: number;
+    external_accounts?: { provider?: string }[];
     email_addresses?: { id: string; email_address: string }[];
     primary_email_address_id?: string | null;
   };
@@ -62,6 +70,29 @@ export async function POST(request: Request) {
   } catch (err) {
     console.error("[clerk-webhook] signature verification failed", err);
     return NextResponse.json({ ok: false, error: "Invalid signature." }, { status: 400 });
+  }
+
+  if (event.type === "user.created" && event.data.id) {
+    const provider = event.data.external_accounts?.[0]?.provider;
+    const method = provider ? provider.replace(/^oauth_/, "") : "email";
+    const createdAt = typeof event.data.created_at === "number" ? new Date(event.data.created_at) : undefined;
+    try {
+      await recordSignup(event.data.id, method, createdAt);
+    } catch (err) {
+      // Logged, not returned as an error: a failed analytics row shouldn't
+      // make Clerk retry and double-subscribe the email below.
+      console.error("[clerk-webhook] failed to record signup", err);
+    }
+  }
+
+  if (event.type === "user.deleted" && event.data.id) {
+    try {
+      await deleteAllDataForUser(event.data.id);
+    } catch (err) {
+      console.error("[clerk-webhook] failed to delete user data", err);
+      // 500 so Clerk retries: a deletion must actually happen.
+      return NextResponse.json({ ok: false, error: "Delete failed." }, { status: 500 });
+    }
   }
 
   if (event.type === "user.created") {

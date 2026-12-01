@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { Analytics } from "@vercel/analytics/react";
 import { UtmTracker } from "@/components/UtmTracker";
+import { VisitPing } from "@/components/VisitPing";
 import { ClerkProvider } from "@clerk/nextjs";
 import { clerkAppearance } from "@/lib/clerk-appearance";
 import "./globals.css";
@@ -119,6 +120,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           {/* Room for the phone/tablet bottom tab bar (components/Header.tsx,
               MobileTabBar) so the end of the footer never sits under it. */}
           <div aria-hidden="true" className="h-20 lg:hidden print:hidden" />
+          {/* Counts return visits by signed-in accounts (date only). */}
+          <VisitPing />
         </ClerkProvider>
         <UtmTracker />
         <Analytics />
