@@ -273,6 +273,7 @@ export const ALASKA: StateGuide = {
         { title: "Fire protection contractor (business)", detail: "Running a fire sprinkler business needs a CBPL Construction Contractor registration and at least one employee holding the fire-system permit class that matches the work." },
       ],
       licenseAgency: AK_FIRE,
+      businessNote: "Running a fire sprinkler business needs a CBPL Construction Contractor registration and at least one employee holding the fire-system permit class that matches the work.",
       training: [UA_669],
       payNote: "Alaska's BLS projection groups sprinkler fitters with plumbers and pipefitters, so there's no separate sprinkler-fitter-only figure.",
     }),

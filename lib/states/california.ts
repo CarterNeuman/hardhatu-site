@@ -280,6 +280,7 @@ export const CALIFORNIA: StateGuide = {
         { title: "C-16 contractor (optional, business)", detail: "Running your own fire protection business needs a separate CSLB C-16 classification." },
       ],
       licenseAgency: CA_SPRINKLER,
+      businessNote: "Running a fire protection business needs a CSLB C-16 Fire Protection Contractor license, and its fitters on commercial and multi-family jobs still need their own State Fire Marshal certification cards.",
       training: [UA_669],
       payNote: "California's BLS projection groups sprinkler fitters with plumbers and pipefitters, so there's no separate sprinkler-fitter-only figure.",
     }),

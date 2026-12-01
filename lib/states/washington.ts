@@ -284,6 +284,7 @@ export const WASHINGTON: StateGuide = {
         { title: "Fire protection contractor (business)", detail: "Running a fire sprinkler business needs both baseline L&I contractor registration and a Fire Protection Bureau business license at the level matching the work (Level 1 and 2 for most new construction, Level U for underground mains, Specialized I&T for inspection and testing)." },
       ],
       licenseAgency: WA_SFM_SPRINKLER,
+      businessNote: "Running a fire sprinkler business needs both L&I contractor registration and a State Patrol Fire Protection Bureau business license at the level matching the work.",
       training: [UA_669],
       payNote: "Washington's BLS projection groups sprinkler fitters with plumbers and pipefitters, so there's no separate sprinkler-fitter-only figure.",
     }),

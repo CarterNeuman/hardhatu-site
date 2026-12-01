@@ -126,6 +126,10 @@ export const ARIZONA: StateGuide = {
       outlook: ol([11000, 12650, 15, 1070]),
       stateLicense: "contractor",
       licenseSummary: "Arizona has no individual plumber license; plumbing businesses need ROC's CR-37 classification (or CR-77/CR-78 when the work includes solar water heating).",
+      licenseSteps: [
+        { title: "No individual state license", detail: "Arizona does not license plumbers individually. Most plumbers learn through an apprenticeship or on the job, and the business they work for holds ROC's CR-37 classification." },
+        { title: "Plumbing contractor (optional, business)", detail: "Running your own plumbing business needs ROC's CR-37 classification (C-37 commercial or R-37 residential), or CR-77/CR-78 when the work includes solar water heating." },
+      ],
       licenseAgency: azClass("CR-37", "Plumbing, Including Solar"),
       businessNote: "A plumbing business needs ROC's CR-37 classification; boilers, steamfitting and process piping fall under the separate CR-74 classification rather than CR-37 itself.",
       training: [national("UA Plumbers and Pipefitters apprenticeship", "ua-plumber-pipefitter-apprenticeship", "Plumbing and pipefitting apprenticeships through Phoenix and Tucson UA locals.")],
