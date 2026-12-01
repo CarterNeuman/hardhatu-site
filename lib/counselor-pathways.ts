@@ -1,12 +1,14 @@
-// Georgia CTAE Architecture & Construction pathways, mapped to the pages a
-// counselor would send a student in that pathway to. Pathway names are the
-// state's own (GAfutures / GaDOE Architecture & Construction cluster).
+// High school Architecture & Construction CTE pathways, mapped to the pages a
+// counselor would send a student in that pathway to. Pathway names follow
+// Georgia's cluster (GAfutures / GaDOE CTAE), which matches the trades most
+// states teach; the counselor page says so. The state-guide links aren't
+// tied to Georgia: they point at whichever state the counselor picks.
 // Every slug here is checked against real content on the counselor page, so a
 // renamed page drops out of the map instead of becoming a broken link.
 
 export type PathwayLink = {
   careers: string[]; // career slugs (/careers/<slug>)
-  guideTrades: string[]; // Georgia guide anchors (/states/georgia#<slug>)
+  guideTrades: string[]; // state guide trade anchors (/states/<state>#<slug>)
   lessons: string[]; // lesson slugs (/lessons/<slug>)
   extras?: { href: string; label: string }[];
 };
@@ -28,7 +30,7 @@ export const FOUNDATION_COURSE: CounselorPathway = {
   ],
 };
 
-export const GA_PATHWAYS: CounselorPathway[] = [
+export const CTE_PATHWAYS: CounselorPathway[] = [
   {
     name: "Carpentry",
     careers: ["carpenter", "drywall-installer"],

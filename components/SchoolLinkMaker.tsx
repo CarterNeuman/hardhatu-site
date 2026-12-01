@@ -9,7 +9,6 @@ const DESTINATIONS = [
   { path: "/quizzes/find-your-career", label: "Career quiz" },
   { path: "/", label: "Homepage" },
   { path: "/states", label: "State field guides (all 50)" },
-  { path: "/states/georgia", label: "Georgia field guide" },
   { path: "/counselors/parent-handout", label: "Parent handout" },
 ];
 

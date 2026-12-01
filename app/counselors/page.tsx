@@ -1,37 +1,60 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getAllContent, urlFor } from "@/lib/content";
-import { FOUNDATION_COURSE, GA_PATHWAYS, type CounselorPathway } from "@/lib/counselor-pathways";
+import { FOUNDATION_COURSE, CTE_PATHWAYS, type CounselorPathway } from "@/lib/counselor-pathways";
 import { STATE_GUIDES } from "@/lib/state-guides";
 import { PrintButton } from "@/components/PrintButton";
 import { SchoolLinkMaker } from "@/components/SchoolLinkMaker";
+import {
+  CounselorStatePicker,
+  MyStateGuideLink,
+  MyStateName,
+  PathwayGuideLinks,
+  type CounselorGuide,
+} from "@/components/CounselorStateTools";
 
 export const metadata: Metadata = {
   title: "For Counselors and Teachers",
   description:
-    "A free, ad-free construction careers resource for school counselors and CTAE teachers: a Georgia pathway map, a ready-to-run 45-minute class session, and printable handouts.",
+    "A free, ad-free construction careers resource for school counselors and CTE teachers in every state: a construction pathway map, a ready-to-run 45-minute class session, and printable handouts.",
 };
 
 type Ref = { href: string; label: string };
 
+// Every state guide, trimmed to what the browser needs to point a pathway's
+// trades at the counselor's chosen state (just the trade slugs the map uses).
+const MAP_TRADES = new Set([FOUNDATION_COURSE, ...CTE_PATHWAYS].flatMap((p) => p.guideTrades));
+const GUIDES: CounselorGuide[] = STATE_GUIDES.map((g) => ({
+  slug: g.slug,
+  name: g.name,
+  code: g.code,
+  trades: g.trades.map((t) => t.slug).filter((t) => MAP_TRADES.has(t)),
+}));
+
+// A trade's display name, from the first guide that covers it.
+function tradeName(slug: string) {
+  for (const g of STATE_GUIDES) {
+    const t = g.trades.find((x) => x.slug === slug);
+    if (t) return t.name;
+  }
+  return null;
+}
+
 // Resolve a pathway's slugs to real pages. Anything that no longer exists is
-// dropped, so the map never shows a dead link.
+// dropped, so the map never shows a dead link. The state-guide links are
+// built in the browser (PathwayGuideLinks), for whichever state is chosen.
 function resolve(p: CounselorPathway) {
   const { all } = getAllContent();
   const find = (type: string, slug: string) => all.find((n) => n.type === type && n.slug === slug);
-  const georgia = STATE_GUIDES.find((g) => g.slug === "georgia");
-  const guideSlugs = new Set(georgia?.trades.map((t) => t.slug) ?? []);
 
   const careers: Ref[] = p.careers.flatMap((s) => {
     const n = find("career", s);
     return n ? [{ href: urlFor(n), label: n.title }] : [];
   });
-  const guide: Ref[] = georgia
-    ? p.guideTrades.flatMap((s) => {
-        const t = georgia.trades.find((x) => x.slug === s);
-        return t && guideSlugs.has(s) ? [{ href: `/states/georgia#${s}`, label: t.name }] : [];
-      })
-    : [];
+  const guide = p.guideTrades.flatMap((s) => {
+    const name = tradeName(s);
+    return name ? [{ slug: s, label: name }] : [];
+  });
   const lessons: Ref[] = p.lessons.flatMap((s) => {
     const n = find("lesson", s);
     return n ? [{ href: urlFor(n), label: n.title }] : [];
@@ -54,18 +77,13 @@ function LinkList({ items }: { items: Ref[] }) {
   );
 }
 
-// Design careers aren't licensed trades, so the Georgia guide doesn't cover
-// them; say so and point to the closest tool instead.
-function GuideCell({ guide, extras }: { guide: Ref[]; extras: Ref[] }) {
-  if (guide.length) return <LinkList items={guide} />;
-  return (
-    <div>
-      <p className="text-xs leading-snug text-steel">Not covered in the trades guide. Try the</p>
-      <LinkList items={extras} />
-    </div>
-  );
+// Design careers aren't licensed trades, so no state guide covers them; the
+// cell says so and points to the closest tool instead (PathwayGuideLinks).
+function GuideCell({ guide, extras }: { guide: { slug: string; label: string }[]; extras: Ref[] }) {
+  return <PathwayGuideLinks guides={GUIDES} trades={guide} extras={extras} />;
 }
 
+// href "state-guide" = the chosen state's field guide, filled in the browser.
 const SESSION: { time: string; title: string; body: string; href: string; link: string }[] = [
   {
     time: "0-5 min",
@@ -83,10 +101,10 @@ const SESSION: { time: string; title: string; body: string; href: string; link: 
   },
   {
     time: "15-30 min",
-    title: "Look up the top match in Georgia",
-    body: "Students open their top match in the Georgia field guide and find three things: starting pay, what the work is really like, and one way in (school, apprenticeship or straight to work).",
-    href: "/states/georgia",
-    link: "Georgia field guide",
+    title: "Look up the top match in your state",
+    body: "Students open their top match in your state's field guide and find three things: starting pay, what the work is really like, and one way in (school, apprenticeship or straight to work).",
+    href: "state-guide",
+    link: "field guide",
   },
   {
     time: "30-40 min",
@@ -98,7 +116,7 @@ const SESSION: { time: string; title: string; body: string; href: string; link: 
   {
     time: "40-45 min",
     title: "Exit ticket",
-    body: "On paper: my top career, what it pays to start in Georgia, one way in, and one thing I will do this month. Collect them, they make a great follow-up list.",
+    body: "On paper: my top career, what it pays to start in our state, one way in, and one thing I will do this month. Collect them, they make a great follow-up list.",
     href: "/counselors/parent-handout",
     link: "Send the parent handout home",
   },
@@ -106,7 +124,7 @@ const SESSION: { time: string; title: string; body: string; href: string; link: 
 
 export default function CounselorsPage() {
   const foundation = resolve(FOUNDATION_COURSE);
-  const pathways = GA_PATHWAYS.map((p) => ({ p, r: resolve(p) }));
+  const pathways = CTE_PATHWAYS.map((p) => ({ p, r: resolve(p) }));
 
   return (
     <div className="mx-auto max-w-5xl px-6 py-10">
@@ -166,8 +184,8 @@ export default function CounselorsPage() {
         </h2>
         <ol className="mt-4 grid gap-4 sm:grid-cols-3">
           {[
-            { n: "1", t: "In a one-on-one", d: "Look up the student's CTAE pathway below and send them the matching career and Georgia guide pages.", href: "#pathways", l: "Pathway map" },
-            { n: "2", t: "With a whole class", d: "Run the 45-minute session. Students leave with a career match, Georgia pay and a next step.", href: "#session", l: "Class session" },
+            { n: "1", t: "In a one-on-one", d: "Look up the student's CTAE pathway below and send them the matching career and state guide pages.", href: "#pathways", l: "Pathway map" },
+            { n: "2", t: "With a whole class", d: "Run the 45-minute session. Students leave with a career match, pay in your state and a next step.", href: "#session", l: "Class session" },
             { n: "3", t: "On the wall or the fridge", d: "Print the career-center poster and the parent handout.", href: "#printables", l: "Printables" },
           ].map((w) => (
             <li key={w.n} className="rounded-lg border border-hairline bg-white p-5">
@@ -185,12 +203,15 @@ export default function CounselorsPage() {
       {/* Pathway map */}
       <section id="pathways" aria-labelledby="pathways-h" className="mt-12 scroll-mt-24">
         <h2 id="pathways-h" className="font-display text-2xl font-bold text-ink">
-          Georgia CTAE pathway map
+          Construction CTE pathway map
         </h2>
         <p className="mt-2 max-w-3xl leading-relaxed text-steel">
-          Student in Electrical I? Find their pathway and send them the pages beside it. These are the 11 pathways in Georgia&rsquo;s
-          Architecture and Construction career cluster.
+          Student in Electrical I? Find their pathway and send them the pages beside it. These are the 11 pathways of a typical
+          high school Architecture and Construction career cluster, and the field-guide links follow the state you pick.
         </p>
+        <div className="mt-4 rounded-lg border border-hairline bg-white p-4 print:hidden">
+          <CounselorStatePicker guides={GUIDES} />
+        </div>
 
         <div className="mt-5 rounded-lg border border-hairline bg-[#FBF7EE] p-5">
           <p className="text-xs font-semibold uppercase tracking-wide text-clay">Every construction pathway starts here</p>
@@ -216,7 +237,7 @@ export default function CounselorsPage() {
                   <dd className="mt-1"><LinkList items={r.careers} /></dd>
                 </div>
                 <div>
-                  <dt className="text-xs font-semibold uppercase tracking-wide text-clay">Georgia guide</dt>
+                  <dt className="text-xs font-semibold uppercase tracking-wide text-clay"><MyStateName guides={GUIDES} fallback="State" /> guide</dt>
                   <dd className="mt-1"><GuideCell guide={r.guide} extras={r.extras} /></dd>
                 </div>
                 {r.lessons.length > 0 && (
@@ -236,7 +257,7 @@ export default function CounselorsPage() {
               <tr>
                 <th scope="col" className="px-4 py-3 font-semibold">Pathway</th>
                 <th scope="col" className="px-4 py-3 font-semibold">Careers</th>
-                <th scope="col" className="px-4 py-3 font-semibold">Georgia guide</th>
+                <th scope="col" className="px-4 py-3 font-semibold"><MyStateName guides={GUIDES} fallback="State" /> guide</th>
                 <th scope="col" className="px-4 py-3 font-semibold">Start with this lesson</th>
               </tr>
             </thead>
@@ -262,7 +283,16 @@ export default function CounselorsPage() {
           </table>
         </div>
         <p className="mt-2 text-xs text-steel">
-          Pathway names from Georgia&rsquo;s Architecture and Construction career cluster (GaDOE CTAE, listed on GAfutures).
+          Pathway names follow Georgia&rsquo;s Architecture and Construction cluster (GaDOE CTAE, listed on GAfutures). Most states
+          teach the same trades in their high school CTE programs, though course names vary. For the programs in your state, see the{" "}
+          <MyStateGuideLink
+            guides={GUIDES}
+            anchor="high-school"
+            className="font-semibold text-navy hover:underline"
+            label="high school section of the {state} guide"
+            fallback="high school section of your state's guide"
+          />
+          .
         </p>
       </section>
 
@@ -274,7 +304,7 @@ export default function CounselorsPage() {
               A 45-minute class session
             </h2>
             <p className="mt-2 max-w-3xl leading-relaxed text-steel">
-              No prep needed. Works for an advisement period, a CTAE class or a career day. Students need a phone or laptop.
+              No prep needed. Works for an advisement period, a CTE class or a career day. Students need a phone or laptop.
             </p>
           </div>
           <div className="print:hidden">
@@ -288,9 +318,19 @@ export default function CounselorsPage() {
               <div>
                 <p className="font-semibold text-ink">{s.title}</p>
                 <p className="mt-1 text-sm leading-relaxed text-steel">{s.body}</p>
-                <Link href={s.href} className="mt-2 inline-block text-sm font-semibold text-navy hover:underline">
-                  {s.link} &rarr;
-                </Link>
+                {s.href === "state-guide" ? (
+                  <MyStateGuideLink
+                    guides={GUIDES}
+                    className="mt-2 inline-block text-sm font-semibold text-navy hover:underline"
+                    label={`{state} ${s.link}`}
+                    fallback={`Choose your state's ${s.link}`}
+                    arrow
+                  />
+                ) : (
+                  <Link href={s.href} className="mt-2 inline-block text-sm font-semibold text-navy hover:underline">
+                    {s.link} &rarr;
+                  </Link>
+                )}
               </div>
             </li>
           ))}
@@ -306,16 +346,26 @@ export default function CounselorsPage() {
           {[
             { href: "/counselors/poster", t: "Career-center poster", d: "One page for your wall or door, pointing students to the career quiz." },
             { href: "/counselors/parent-handout", t: "Parent handout", d: "A plain-language page for families wondering whether the trades are a real option." },
-            { href: "/states/georgia", t: "Georgia field guide", d: "Pay, licensing and ways in for 25 trades. Print the whole guide or copy a single trade." },
+            { href: "state-guide", t: "field guide", d: "Pay, licensing and ways in for the main trades in your state. Print the whole guide or copy a single trade." },
             { href: "/states", t: "Field guides for every state", d: "The same guide for all 50 states, for students who plan to work across a state line or move after graduation." },
             { href: "/student-loan-roi", t: "College vs. Trades", d: "Side-by-side cost and pay comparison for 21 trades in all 50 states." },
             { href: "/lessons", t: "Lesson worksheets", d: "Any lesson prints as a worksheet with its check-in questions, plus a separate answer key for you." },
           ].map((p) => (
             <li key={p.href}>
-              <Link href={p.href} className="group block h-full rounded-lg border border-hairline bg-white p-5 hover:border-navy">
-                <p className="font-semibold text-ink group-hover:text-navy group-hover:underline">{p.t}</p>
-                <p className="mt-1 text-sm leading-relaxed text-steel">{p.d}</p>
-              </Link>
+              {p.href === "state-guide" ? (
+                <MyStateGuideLink
+                  guides={GUIDES}
+                  className="group block h-full rounded-lg border border-hairline bg-white p-5 hover:border-navy"
+                  label={`{state} ${p.t}`}
+                  fallback={`Your state's ${p.t}`}
+                  description={p.d}
+                />
+              ) : (
+                <Link href={p.href} className="group block h-full rounded-lg border border-hairline bg-white p-5 hover:border-navy">
+                  <p className="font-semibold text-ink group-hover:text-navy group-hover:underline">{p.t}</p>
+                  <p className="mt-1 text-sm leading-relaxed text-steel">{p.d}</p>
+                </Link>
+              )}
             </li>
           ))}
         </ul>
@@ -337,7 +387,7 @@ export default function CounselorsPage() {
       <section className="mt-12 rounded-lg bg-ink p-6 text-paper sm:p-8">
         <h2 className="font-display text-2xl font-bold">Tell us what would help</h2>
         <p className="mt-2 max-w-3xl leading-relaxed text-paper/85">
-          This page is built for counselors and teachers, and we would like to hear what is missing: another state, a different
+          This page is built for counselors and teachers, and we would like to hear what is missing: your state&rsquo;s own pathway names, a different
           handout, a pathway we should cover better.
         </p>
         <a href="mailto:contact@breakgroundu.com" className="mt-4 inline-block rounded-sm bg-[#F2C200] px-4 py-2 text-sm font-bold text-ink hover:brightness-95">

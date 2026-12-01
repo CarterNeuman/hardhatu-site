@@ -1,6 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PrintButton } from "@/components/PrintButton";
+import { STATE_GUIDES } from "@/lib/state-guides";
+import { MyStateGuideAddress, MyStateName, type CounselorGuide } from "@/components/CounselorStateTools";
+
+// The handout follows the state the counselor picked on /counselors (or
+// "your state" with the all-states address when none is known).
+const GUIDES: CounselorGuide[] = STATE_GUIDES.map((g) => ({ slug: g.slug, name: g.name, code: g.code, trades: [] }));
 
 export const metadata: Metadata = {
   title: "For Parents: Is Construction a Real Option?",
@@ -60,7 +66,10 @@ export default function ParentHandoutPage() {
             Take the free career quiz together: <strong>breakgroundu.com/quizzes</strong>
           </li>
           <li>
-            Look up the top match in the Georgia field guide for local pay and the ways in: <strong>breakgroundu.com/states/georgia</strong>
+            Look up the top match in the field guide for <MyStateName guides={GUIDES} /> to see local pay and the ways in:{" "}
+            <strong>
+              <MyStateGuideAddress guides={GUIDES} />
+            </strong>
           </li>
           <li>
             Compare the cost of college with what a trade pays: <strong>breakgroundu.com/student-loan-roi</strong>

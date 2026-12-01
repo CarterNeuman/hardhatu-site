@@ -1,6 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PrintButton } from "@/components/PrintButton";
+import { STATE_GUIDES } from "@/lib/state-guides";
+import { MyStateName, type CounselorGuide } from "@/components/CounselorStateTools";
+
+// Follows the state the counselor picked on /counselors ("your state" until one is known).
+const GUIDES: CounselorGuide[] = STATE_GUIDES.map((g) => ({ slug: g.slug, name: g.name, code: g.code, trades: [] }));
 
 export const metadata: Metadata = {
   title: "Career-Center Poster",
@@ -35,7 +40,7 @@ export default function CounselorPosterPage() {
               <span aria-hidden="true" className="font-bold text-[#F2C200]">1</span> Take the free career quiz
             </li>
             <li className="flex gap-3">
-              <span aria-hidden="true" className="font-bold text-[#F2C200]">2</span> See real pay for your match in Georgia
+              <span aria-hidden="true" className="font-bold text-[#F2C200]">2</span> See real pay for your match in <MyStateName guides={GUIDES} />
             </li>
             <li className="flex gap-3">
               <span aria-hidden="true" className="font-bold text-[#F2C200]">3</span> Get a step-by-step plan to get hired
