@@ -155,6 +155,12 @@ export default function PrivacyPage() {
             school counselor shares). That tag only tells us which school or source a visit came
             from, so we can report total visits back to them. It never identifies a student.
           </p>
+          <p className="mt-3">
+            We also log when a visitor clicks through to an outside program, employer, or job
+            listing, so we can tell a partner how many clicks their own listing got. That log is
+            just the listing and category clicked, no visitor-identifying information, and it is
+            never tied to your account.
+          </p>
         </section>
 
         <section>

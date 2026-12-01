@@ -12,6 +12,7 @@ import { Prose, InlineProse } from "@/components/Prose";
 import { EmailGate } from "@/components/EmailGate";
 import { JobHuntRail } from "@/components/JobHuntRail";
 import { StateGuideLinks } from "@/components/StateGuideLinks";
+import { TrackedLink } from "@/components/TrackedLink";
 
 export function generateStaticParams() {
   const { programs } = getAllContent();
@@ -80,14 +81,14 @@ export default async function ProgramPage({
             )}
 
             {program.website && (
-              <a
+              <TrackedLink
                 href={program.website}
-                target="_blank"
-                rel="noopener noreferrer"
+                event="program_click"
+                params={{ program_id: program.id, program_type: program.programType, organization: program.organization }}
                 className="mt-6 inline-flex items-center gap-2 border border-ink bg-ink px-4 py-2 text-sm font-semibold text-paper transition-colors hover:bg-ink/90"
               >
                 Visit program website &rarr;
-              </a>
+              </TrackedLink>
             )}
 
             {careers.length > 0 && (
@@ -146,14 +147,14 @@ export default async function ProgramPage({
               </div>
             </dl>
             {program.website && (
-              <a
+              <TrackedLink
                 href={program.website}
-                target="_blank"
-                rel="noopener noreferrer"
+                event="program_click"
+                params={{ program_id: program.id, program_type: program.programType, organization: program.organization }}
                 className="mt-5 inline-flex w-full items-center justify-center gap-2 border border-ink bg-ink px-4 py-2 text-sm font-semibold text-paper transition-colors hover:bg-ink/90"
               >
                 Visit website &rarr;
-              </a>
+              </TrackedLink>
             )}
           </div>
         </aside>

@@ -16,6 +16,7 @@
 // choices below.
 import { useEffect, useState } from "react";
 import { AccordionSubLabel } from "@/components/ActionPlanAccordion";
+import { trackEvent } from "@/lib/analytics";
 import {
   compareToEntryPay,
   formatPostedRelative,
@@ -32,16 +33,17 @@ const PAY_BADGE: Record<"below" | "typical" | "above", { label: string; classNam
   above: { label: "Above typical pay", className: "border-amber text-amber" },
 };
 
-// Fires a GA4 event if GA is actually configured on this deployment
-// (see NEXT_PUBLIC_GA_MEASUREMENT_ID in .env.example) -- never throws
-// if gtag isn't present, since GA is optional sitewide.
-function trackJobClick(title: string) {
-  try {
-    const gtag = (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag;
-    gtag?.("event", "live_job_click", { job_title: title });
-  } catch {
-    // Never let an analytics call affect the actual click-through.
-  }
+// Shares the sitewide trackEvent helper (lib/analytics.ts) so every
+// outbound click on the site -- live job listings, program links, and
+// anything added later -- reports the same shape: action name plus
+// content ids/categories, never anything that identifies the visitor.
+function trackJobClick(listing: JobListing, trade: string, location: string) {
+  trackEvent("live_job_click", {
+    job_title: listing.title,
+    company: listing.company,
+    trade,
+    location,
+  });
 }
 
 export function LiveJobResults({
@@ -133,7 +135,7 @@ export function LiveJobResults({
                       href={listing.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      onClick={() => trackJobClick(listing.title)}
+                      onClick={() => trackJobClick(listing, trade, location)}
                       className="font-semibold text-ink hover:underline"
                     >
                       {listing.title}
