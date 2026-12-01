@@ -35,7 +35,7 @@ export function StateGuideLinks({
 
   if (category) {
     if (!GUIDE_CATEGORIES.includes(category)) return null;
-    options = STATE_GUIDES.map((g) => ({ slug: g.slug, name: g.name }));
+    options = STATE_GUIDES.map((g) => ({ slug: g.slug, name: g.name, code: g.code }));
     body = (
       <>
         <span className="font-semibold">Looking for work near you?</span> Every state has a field guide: local pay, licensing
@@ -45,7 +45,7 @@ export function StateGuideLinks({
   } else if (careerSlug) {
     const guides = STATE_GUIDES.filter((g) => g.trades.some((t) => t.slug === careerSlug));
     if (guides.length === 0) return null;
-    options = guides.map((g) => ({ slug: g.slug, name: g.name, anchor: careerSlug }));
+    options = guides.map((g) => ({ slug: g.slug, name: g.name, code: g.code, anchor: careerSlug }));
     body = (
       <>
         <span className="font-semibold">Pay, licensing and where to train change at the state line.</span> Pick your state
@@ -55,7 +55,7 @@ export function StateGuideLinks({
   } else if (programSlug) {
     const hits = STATE_GUIDES.flatMap((g) => {
       const t = g.trades.find((x) => x.training.some((o) => o.programSlug === programSlug));
-      return t ? [{ slug: g.slug, name: g.name, anchor: t.slug }] : [];
+      return t ? [{ slug: g.slug, name: g.name, code: g.code, anchor: t.slug }] : [];
     });
     if (hits.length === 0) return null;
     options = hits;
@@ -77,7 +77,7 @@ export function StateGuideLinks({
       <div className="rounded border-2 border-white/80 px-4 py-3.5">
         <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-white/80">Local field guide</p>
         <p className="mt-1.5 text-sm leading-snug">{body}</p>
-        <StateGuidePicker options={options} tone="dark" />
+        <StateGuidePicker options={options} tone="dark" source={careerSlug ? "career-page" : programSlug ? "program-page" : "category-page"} />
         <p className="mt-2 text-xs text-white/80">
           <Link href="/states" className="font-semibold text-[#F2C200] hover:underline">
             See all state guides &rarr;

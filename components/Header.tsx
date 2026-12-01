@@ -7,6 +7,7 @@ import { Show, SignInButton, UserButton } from "@clerk/nextjs";
 import { Icon, type IconKind } from "@/components/Icon";
 import { urlFor, CATEGORY_SLUG } from "@/lib/content-client";
 import type { Career, Concept, GetHired } from "@/lib/types";
+import { useMyState } from "@/lib/my-state";
 
 // The "Solid Mark, Tile Badge" logo: a rounded navy tile holding a
 // shovel breaking a cracked ground line, amber handle, amber knob where
@@ -38,7 +39,7 @@ export function HardHatMark({ size = 22, className = "" }: { size?: number; clas
 export type NavCareer = Pick<Career, "id" | "type" | "slug" | "title">;
 export type NavConcept = Pick<Concept, "id" | "type" | "slug" | "title">;
 export type NavGuide = Pick<GetHired, "id" | "type" | "slug" | "category">;
-export type NavStateGuide = { slug: string; name: string };
+export type NavStateGuide = { slug: string; name: string; code: string };
 type CareerGroup = { category: string; items: NavCareer[] };
 
 // Site structure "Option A" (header brainstorm, 2026-11-13): the five
@@ -64,18 +65,12 @@ export function Header({
   stateGuides,
   careerCount,
   conceptCount,
-  recommendedState,
 }: {
   careerGroups: CareerGroup[];
   getHiredGuides: NavGuide[];
   stateGuides: NavStateGuide[];
   careerCount: number;
   conceptCount: number;
-  // Invisible until SHOW_STATE_DETECTION (see lib/state-detection.ts):
-  // app/layout.tsx only ever passes a value once that flag is on, so
-  // this stays undefined -- and the Explore menu unchanged -- until
-  // then.
-  recommendedState?: NavStateGuide;
 }) {
   const pathname = usePathname() ?? "/";
   const [exploreOpen, setExploreOpen] = useState(false);
@@ -107,6 +102,16 @@ export function Header({
   }, [pathname]);
 
   const generalGuide = getHiredGuides.find((g) => g.id === "gethired-general");
+  // The visitor's state guide, read in the browser (lib/my-state.ts) so
+  // pages stay static: their own pick first, else the IP guess.
+  const myState = useMyState();
+  const pickedGuide = stateGuides.find((g) => g.code === myState.chosen);
+  const guessedGuide = pickedGuide ? undefined : stateGuides.find((g) => g.code === myState.detected);
+  const recommendedState = pickedGuide
+    ? { ...pickedGuide, note: "Your state" }
+    : guessedGuide
+      ? { ...guessedGuide, note: "Based on where you're browsing from" }
+      : undefined;
   const columns = buildColumns({ careerGroups, careerCount, conceptCount, generalGuide, stateGuides, recommendedState });
 
   return (
@@ -259,7 +264,7 @@ function buildColumns({
   conceptCount: number;
   generalGuide?: NavGuide;
   stateGuides: NavStateGuide[];
-  recommendedState?: NavStateGuide;
+  recommendedState?: NavStateGuide & { note: string };
 }): ExploreCol[] {
   return [
     {
@@ -289,10 +294,10 @@ function buildColumns({
       icon: "state",
       links: [
         // All 50 guides are live, so the menu links the index rather than
-        // listing every state. A detected state (location logic) still gets
-        // its own shortcut, but only if that guide is published.
-        ...(recommendedState && stateGuides.some((g) => g.slug === recommendedState.slug)
-          ? [{ href: `/states/${recommendedState.slug}`, label: `${recommendedState.name} field guide`, note: "Your state, based on where you're browsing from" }]
+        // listing every state, plus a shortcut to the visitor's own guide
+        // (their pick, or the IP guess, worded as such).
+        ...(recommendedState
+          ? [{ href: `/states/${recommendedState.slug}`, label: `${recommendedState.name} field guide`, note: recommendedState.note }]
           : []),
         { href: "/states", label: "All state guides", note: "Pay, licensing and training in all 50 states" },
         { href: "/student-loan-roi", label: "Trade pay in every state", note: "Part of College vs. Trades" },

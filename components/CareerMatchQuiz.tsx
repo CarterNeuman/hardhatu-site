@@ -9,7 +9,7 @@ import { CAREER_CATEGORY_ORDER } from "@/lib/types";
 import type { Career, Lesson } from "@/lib/types";
 import { CATEGORY_SLUG } from "@/components/Header";
 import { Icon } from "@/components/Icon";
-import { StateGuidePicker } from "@/components/StateGuidePicker";
+import { QuizStatePrompt } from "@/components/QuizStatePrompt";
 
 const MAX_MATCHES_FULL = 6;
 const MAX_MATCHES_COMPACT = 3;
@@ -216,7 +216,7 @@ export function CareerMatchQuiz({
 }: {
   // Slim index of the state field guides (passed from the server page),
   // so a result in a covered trade can link to its local guide.
-  stateGuides?: { slug: string; name: string; tradeSlugs: string[] }[];
+  stateGuides?: { slug: string; name: string; code: string; tradeSlugs: string[] }[];
   questions: QuizQuestion[];
   careersByCategory: Record<string, QuizCareer[]>;
   lessonsById: Record<string, QuizLesson>;
@@ -705,20 +705,15 @@ export function CareerMatchQuiz({
             </div>
             {topMatch &&
               (() => {
-                // One picker instead of a line per state, now that all 50 guides are live.
-                const options = stateGuides
+                // "Where do you live?" right on the results: picking a state
+                // saves it sitewide and links to this match in that state's
+                // field guide (components/QuizStatePrompt.tsx).
+                const guides = stateGuides
                   .filter((g) => g.tradeSlugs.includes(topMatch.slug))
-                  .map((g) => ({ slug: g.slug, name: g.name, anchor: topMatch.slug }))
+                  .map((g) => ({ slug: g.slug, name: g.name, code: g.code }))
                   .sort((a, b) => a.name.localeCompare(b.name));
-                if (options.length === 0) return null;
-                return (
-                  <div className="mx-auto mt-5 max-w-[48ch] text-sm text-steel">
-                    <p>See {topMatch.title} pay, licensing and local training in your state:</p>
-                    <div className="flex justify-center">
-                      <StateGuidePicker options={options} tone="light" />
-                    </div>
-                  </div>
-                );
+                if (guides.length === 0) return null;
+                return <QuizStatePrompt guides={guides} tradeSlug={topMatch.slug} tradeTitle={topMatch.title} accent={accent} />;
               })()}
             {!category && CATEGORY_QUIZ_SLUG[result] && (
               <div

@@ -6,6 +6,7 @@ import { DEFAULT_INFLATION, payAtExperience } from "@/lib/roi-model";
 import { OCCUPATIONS, STATES } from "@/lib/state-pay-data";
 import { NATIONAL, lookup, occupation } from "@/lib/state-pay-lookup";
 import { RoiCalculator, usd } from "@/components/RoiCalculator";
+import { chooseState, readMyState } from "@/lib/my-state";
 
 // The state-by-state half of /student-loan-roi: one settings bar (state,
 // starting age, today's vs. future dollars) drives the pay table, the
@@ -64,9 +65,10 @@ export function PayByState({ guides = [] }: { guides?: GuideRef[] }) {
   const [allTrades, setAllTrades] = useState(false);
 
   // Deep links like /student-loan-roi?state=GA (used by the state guides)
-  // open with that state already picked.
+  // open with that state already picked; otherwise the state the visitor
+  // picked somewhere on the site (never the IP guess).
   useEffect(() => {
-    const want = new URLSearchParams(window.location.search).get("state")?.toUpperCase();
+    const want = new URLSearchParams(window.location.search).get("state")?.toUpperCase() ?? readMyState().chosen;
     if (want && STATES.some((st) => st.code === want)) setCode(want);
   }, []);
 
@@ -97,7 +99,11 @@ export function PayByState({ guides = [] }: { guides?: GuideRef[] }) {
           <span className="text-xs font-semibold uppercase tracking-wide text-steel">Your state</span>
           <select
             value={code}
-            onChange={(e) => setCode(e.target.value)}
+            onChange={(e) => {
+              setCode(e.target.value);
+              // Picking a state here is the visitor telling us where they are.
+              chooseState(e.target.value, guides.map((g) => g.code), "college-vs-trades");
+            }}
             className="mt-1.5 block w-full border border-hairline bg-paper px-3 py-2 text-sm font-semibold text-ink focus:border-navy focus:outline-none"
           >
             <option value={NATIONAL}>United States (national)</option>

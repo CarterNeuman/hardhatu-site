@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { STATE_GUIDES } from "@/lib/state-guides";
 import { StateGuidePicker } from "@/components/StateGuidePicker";
+import { MyStateGuideCard } from "@/components/MyStateGuideCard";
 
 export const metadata: Metadata = {
   title: "Construction Careers by State",
@@ -28,11 +29,14 @@ export default function StatesIndexPage() {
         counselors, teachers and families can trust what they hand out.
       </p>
 
+      <MyStateGuideCard guides={guides.map((g) => ({ slug: g.slug, name: g.name, code: g.code }))} />
+
       <div className="mt-6">
         <StateGuidePicker
-          options={guides.map((g) => ({ slug: g.slug, name: g.name }))}
+          options={guides.map((g) => ({ slug: g.slug, name: g.name, code: g.code }))}
           label="Jump to your state"
           tone="light"
+          source="states-index"
         />
       </div>
 

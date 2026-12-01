@@ -18,6 +18,7 @@ import { type ApplicationStatus, type GeneratedPlan } from "@/lib/action-plan-ge
 import { buildIcs, downloadIcs } from "@/lib/ics";
 import { ActionPlanPrintCalendar } from "@/components/ActionPlanPrintCalendar";
 import { ActionPlanForm } from "@/components/ActionPlanForm";
+import { readMyState } from "@/lib/my-state";
 import { ActionPlanResult } from "@/components/ActionPlanResult";
 import { generateActionPlan } from "@/lib/action-plan-generate";
 import { ActionPlanLoading } from "@/components/ActionPlanLoading";
@@ -64,7 +65,11 @@ export function ActionPlanBuilder({
   initialPlan,
   prefill,
   intro,
+  stateNames = {},
 }: {
+  // Published state guides by code, so a state the visitor picked
+  // elsewhere on the site can fill in "Where are you looking?".
+  stateNames?: Record<string, string>;
   // The page's own headline block (app/action-plan/page.tsx), shown
   // above the form only -- once a plan is on screen its header band
   // takes over, so the pitch for building one steps aside.
@@ -88,6 +93,14 @@ export function ActionPlanBuilder({
   const [timelineWeeks, setTimelineWeeks] = useState(initialPlan?.timelineWeeks ?? 2);
   const [certsHeld, setCertsHeld] = useState(initialPlan?.certsHeld ?? "");
   const [plan, setPlan] = useState<GeneratedPlan | "coming-soon" | null>(null);
+
+  // A new plan starts with the state the visitor picked elsewhere on the
+  // site (lib/my-state.ts; never the IP guess). They can type over it.
+  useEffect(() => {
+    if (initialPlan) return;
+    const chosen = readMyState().chosen;
+    if (chosen && stateNames[chosen]) setLocation((current) => current || stateNames[chosen]);
+  }, [initialPlan, stateNames]);
   // True from the moment "Build my plan" is submitted until the
   // randomized build duration elapses -- see handleSubmit and
   // ActionPlanLoading. Separate from `plan` itself so the loading

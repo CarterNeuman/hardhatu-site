@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 const CONTACT_EMAIL = "contact@breakgroundu.com";
-const LAST_UPDATED = "November 17, 2026";
+const LAST_UPDATED = "December 1, 2026";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -178,6 +178,18 @@ export default function PrivacyPage() {
             This one is strictly functional: it isn't used for advertising or tracking you across
             other sites, and it's required for sign-in to work at all. It clears automatically
             after a period of inactivity or when you sign out.
+          </p>
+          <p className="mt-3">
+            <span className="font-semibold">State cookies.</span> To point you to your state&apos;s
+            field guide, the site may store a two-letter state code (like &ldquo;GA&rdquo;) in two
+            small cookies that last up to a year. <code className="text-sm">bgu_state_detected</code>{" "}
+            is a rough guess at your state from your IP address, made by our hosting provider
+            (Vercel); it&apos;s only used to suggest a state guide. <code className="text-sm">bgu_state_chosen</code>{" "}
+            holds a state you pick yourself (for example after the career quiz), and the site uses
+            it to show that state&apos;s pay and guides. Only the state is stored: never your IP
+            address, city or anything more precise, and it isn&apos;t tied to your account or used
+            for advertising. You can change your state anywhere a state picker appears, or delete
+            these cookies in your browser&apos;s settings.
           </p>
         </section>
 
