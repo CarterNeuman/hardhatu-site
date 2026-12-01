@@ -4,6 +4,7 @@ import { Analytics } from "@vercel/analytics/react";
 import { ClerkProvider } from "@clerk/nextjs";
 import { clerkAppearance } from "@/lib/clerk-appearance";
 import "./globals.css";
+import "./print.css";
 import {
   getAllContent,
   groupCareersByCategory,
@@ -12,6 +13,7 @@ import { CAREER_CATEGORY_ORDER } from "@/lib/types";
 import { Header } from "@/components/Header";
 import { NAV_ITEMS_PER_GROUP } from "@/lib/content-client";
 import { Footer } from "@/components/Footer";
+import { SitePrintMasthead } from "@/components/PrintMasthead";
 import { STATE_GUIDES } from "@/lib/state-guides";
 import { getRecommendedStateGuide } from "@/lib/state-detection";
 
@@ -111,6 +113,9 @@ export default async function RootLayout({ children }: { children: React.ReactNo
               conceptCount={concepts.length}
             />
           </div>
+          {/* Branded top of any printed page (hidden on screen). Pages with
+              their own print layout bring their own masthead instead. */}
+          <SitePrintMasthead />
           <main id="main" tabIndex={-1} className="outline-none">{children}</main>
           <div className="print:hidden">
             <Footer careerGroups={careerGroups} careerCount={careers.length} />

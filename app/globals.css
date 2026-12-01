@@ -19,9 +19,8 @@ body {
   main {
     max-width: none;
   }
-  @page {
-    margin: 0.6in;
-  }
+  /* Page size, margins, running header and page numbers live in
+     app/print.css (the shared print layer). */
   /* The Blueprint's printed calendar (ActionPlanPrintCalendar) asks for
      this named page, so only that sheet prints landscape with tighter
      margins -- seven day columns need the width. Every other page on
@@ -50,13 +49,6 @@ body {
   * {
     animation-duration: 0.001ms !important;
     animation-iteration-count: 1 !important;
-  }
-}
-
-/* State guides: "Print this trade" hides every other part of the page. */
-@media print {
-  html.print-single [data-guide-section] {
-    display: none !important;
   }
 }
 

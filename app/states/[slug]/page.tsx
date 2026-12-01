@@ -6,7 +6,8 @@ import { STATES } from "@/lib/state-pay-data";
 import { lookup, occupation, NATIONAL } from "@/lib/state-pay-lookup";
 import { payAtExperience } from "@/lib/roi-model";
 import { TradeExplorer, type TradeView } from "@/components/TradeExplorer";
-import { PrintButton } from "@/components/PrintButton";
+import { StateGuidePrintMenu } from "@/components/StateGuidePrintMenu";
+import { StateGuidePrint } from "@/components/StateGuidePrint";
 import { getAllContent, getBySlug, getRelated, getProgramsForCareer, getJobHuntGuides, urlFor } from "@/lib/content";
 import type { AnyContent, Career } from "@/lib/types";
 
@@ -141,7 +142,8 @@ export default async function StateGuidePage({ params }: { params: Promise<{ slu
   const updated = formatMonth(g.lastVerified);
 
   return (
-    <div className="mx-auto max-w-5xl px-6 py-10 print:max-w-none print:px-0 print:py-0">
+    <>
+    <div className="bgu-guide-screen mx-auto max-w-5xl px-6 py-10">
       <nav className="mb-4 text-sm text-steel print:hidden" aria-label="Breadcrumb">
         <Link href="/resources" className="hover:underline">
           Resources
@@ -154,7 +156,7 @@ export default async function StateGuidePage({ params }: { params: Promise<{ slu
       </nav>
 
       {/* Highway-sign hero */}
-      <header data-guide-section className="relative overflow-hidden rounded-xl bg-[#1B5E3B] p-2 text-white shadow-[0_10px_30px_rgba(27,94,59,0.25)] print:shadow-none">
+      <header data-guide-section className="relative rounded-xl bg-[#1B5E3B] p-2 text-white shadow-[0_10px_30px_rgba(27,94,59,0.25)]">
         <div className="rounded-lg border-[3px] border-white px-6 py-8 sm:px-10 sm:py-10">
           <div className="flex flex-wrap items-start justify-between gap-4">
             <div className="flex items-center gap-3">
@@ -171,7 +173,7 @@ export default async function StateGuidePage({ params }: { params: Promise<{ slu
           <h1 className="mt-6 font-display text-4xl font-bold leading-tight sm:text-5xl">Construction careers in {g.name}</h1>
           <p className="mt-3 max-w-3xl text-lg leading-relaxed text-white/90">{g.intro}</p>
           <div className="mt-6 flex flex-wrap gap-3 print:hidden">
-            <PrintButton />
+            <StateGuidePrintMenu trades={trades.map((t) => ({ slug: t.slug, name: t.name }))} />
             <a
               href="#trades"
               className="inline-flex items-center gap-2 rounded-sm border-2 border-white px-4 py-2 text-sm font-semibold text-white hover:bg-white hover:text-[#1B5E3B]"
@@ -494,6 +496,9 @@ export default async function StateGuidePage({ params }: { params: Promise<{ slu
         </p>
       </section>
     </div>
+    {/* The paper version: hidden on screen, replaces the page above when printing. */}
+    <StateGuidePrint g={g} trades={trades} stats={{ totalJobs, totalOpenings, licensed, licenseNote, updated, rpp }} />
+    </>
   );
 }
 

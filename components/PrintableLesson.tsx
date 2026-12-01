@@ -1,5 +1,6 @@
 import type { Lesson } from "@/lib/types";
 import { Prose } from "@/components/Prose";
+import { PrintMasthead } from "@/components/PrintMasthead";
 
 // The paper version of a lesson, rendered alongside the interactive page
 // but only visible when printing (see the .print-lesson / .print-key rules
@@ -20,9 +21,7 @@ export function PrintableLesson({ lesson }: { lesson: Lesson }) {
   return (
     <div className="print-sheet hidden print:block">
       <div className="print-lesson">
-        <p className="text-xs font-semibold uppercase tracking-wide">BreakGroundU &middot; Lesson</p>
-        <h1 className="mt-1 font-display text-3xl font-bold">{lesson.title}</h1>
-        <p className="mt-1 text-sm">{lesson.minutes} min read</p>
+        <PrintMasthead kicker="Lesson" title={lesson.title} meta={[`${lesson.minutes} min read`]} />
         {questions.length > 0 && (
           <p className="mt-4 text-sm">
             Name ______________________________ &nbsp;&nbsp; Date ______________ &nbsp;&nbsp; Class ____________
@@ -61,11 +60,11 @@ export function PrintableLesson({ lesson }: { lesson: Lesson }) {
 
       {questions.length > 0 && (
         <div className="print-key">
-          <p className="text-xs font-semibold uppercase tracking-wide">BreakGroundU &middot; Answer key</p>
-          <h1 className="mt-1 font-display text-3xl font-bold">{lesson.title}</h1>
-          <p className="mt-1 text-sm">
-            {questions.length} question{questions.length === 1 ? "" : "s"}. For the teacher, not the student copy.
-          </p>
+          <PrintMasthead
+            kicker="Answer key"
+            title={lesson.title}
+            meta={[`${questions.length} question${questions.length === 1 ? "" : "s"}`, "For the teacher, not the student copy"]}
+          />
           <ol className="mt-6 space-y-5">
             {questions.map((q, i) => (
               <li key={i} style={{ breakInside: "avoid" }}>

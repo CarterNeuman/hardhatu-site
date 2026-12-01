@@ -18,7 +18,7 @@ export default function CounselorPosterPage() {
         <PrintButton label="Print the poster" />
       </div>
 
-      <article className="flex flex-col justify-between rounded-lg bg-[#1B5E3B] sm:aspect-[8.5/11] print:aspect-[8.5/11] p-3 text-white print:rounded-none [print-color-adjust:exact]">
+      <article data-print-masthead="none" style={{ page: "poster" }} className="flex flex-col justify-between rounded-lg bg-[#1B5E3B] sm:aspect-[8.5/11] print:aspect-[8.5/11] p-3 text-white print:rounded-none [print-color-adjust:exact]">
         <div className="flex h-full flex-col justify-between gap-8 rounded-md border-4 border-white px-5 py-10 sm:gap-0 sm:px-12 print:gap-0 print:px-12">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.3em] text-white/80">Career center</p>

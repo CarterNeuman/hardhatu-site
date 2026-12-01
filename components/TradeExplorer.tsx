@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import type { StateTrade, TrainingOption, WorkStyle } from "@/lib/state-guides";
+import { printGuide } from "@/lib/print-job";
 
 // The interactive heart of a state guide:
 //  - a three-tap "which trade fits you?" strip that highlights matching trades
@@ -10,7 +11,8 @@ import type { StateTrade, TrainingOption, WorkStyle } from "@/lib/state-guides";
 //  - the trade's panel: local pay ladder, overtime, the hard parts, the
 //    license route, owning a business someday, and ways in
 // Each trade has its own shareable link (/states/georgia#plumber) and its
-// own print button. Printing the page normally prints every panel in order.
+// own print button, which prints just that trade in full from the guide's
+// paper version (components/StateGuidePrint.tsx).
 
 export type TradeView = StateTrade & {
   pay: { start: number; five: number; ten: number; twenty: number; top: number };
@@ -62,7 +64,6 @@ function fitScore(t: StateTrade, a: Answers) {
 export function TradeExplorer({ trades, stateName }: { trades: TradeView[]; stateName: string }) {
   const [active, setActive] = useState(trades[0].slug);
   const [answers, setAnswers] = useState<Answers>({});
-  const [printOnly, setPrintOnly] = useState<string | null>(null);
   const [copied, setCopied] = useState<string | null>(null);
 
   // Open on the trade named in the link (#plumber), and scroll to it.
@@ -73,23 +74,6 @@ export function TradeExplorer({ trades, stateName }: { trades: TradeView[]; stat
       requestAnimationFrame(() => document.getElementById(`panel-${want}`)?.scrollIntoView({ block: "start" }));
     }
   }, [trades]);
-
-  // Single-trade printing: hide everything but this trade's panel.
-  useEffect(() => {
-    if (!printOnly) return;
-    const html = document.documentElement;
-    html.classList.add("print-single");
-    const done = () => {
-      html.classList.remove("print-single");
-      setPrintOnly(null);
-    };
-    window.addEventListener("afterprint", done, { once: true });
-    const id = window.setTimeout(() => window.print(), 50);
-    return () => {
-      window.clearTimeout(id);
-      window.removeEventListener("afterprint", done);
-    };
-  }, [printOnly]);
 
   function choose(slug: string) {
     setActive(slug);
@@ -174,16 +158,13 @@ export function TradeExplorer({ trades, stateName }: { trades: TradeView[]; stat
 
       {trades.map((t) => {
         const shown = t.slug === active;
-        const printHidden = printOnly !== null && printOnly !== t.slug;
         return (
           <section
             key={t.slug}
             id={`panel-${t.slug}`}
             role="tabpanel"
             aria-labelledby={`tab-${t.slug}`}
-            className={`${shown ? "block" : "hidden"} mt-6 scroll-mt-24 border border-hairline bg-white ${
-              printHidden ? "print:hidden" : "print:mt-8 print:block print:break-inside-avoid-page"
-            }`}
+            className={`${shown ? "block" : "hidden"} mt-6 scroll-mt-24 border border-hairline bg-white`}
           >
             <header className="flex flex-wrap items-start justify-between gap-3 border-b border-hairline px-5 py-4 sm:px-6">
               <div>
@@ -202,7 +183,7 @@ export function TradeExplorer({ trades, stateName }: { trades: TradeView[]; stat
                 </button>
                 <button
                   type="button"
-                  onClick={() => setPrintOnly(t.slug)}
+                  onClick={() => printGuide({ trades: [t.slug], tradeBlocks: true, overview: false, details: true, sources: false })}
                   className="rounded-sm bg-[#F2C200] px-3 py-1.5 text-xs font-bold text-ink hover:brightness-95"
                 >
                   Print this trade

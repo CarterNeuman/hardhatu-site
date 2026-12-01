@@ -76,6 +76,7 @@ export function ActionPlanPrintCalendar({
 
   return (
     <div
+      data-print-masthead="none"
       className="hidden bg-white text-ink print:block"
       style={{ page: "blueprint", WebkitPrintColorAdjust: "exact", printColorAdjust: "exact" }}
     >
