@@ -1,6 +1,5 @@
-// Ohio state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is Ohio-specific and sourced.
+// Ohio state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is Ohio-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";
@@ -12,7 +11,7 @@ const OH_ELEVATOR: SourceRef = { label: "Ohio Dept. of Commerce, elevator mechan
 const OH_FIRE_MARSHAL: SourceRef = { label: "Ohio State Fire Marshal, fire protection contractor certificate (ORC 3737.83)", url: "https://codes.ohio.gov/ohio-revised-code/section-3737.83" };
 const OH_NO_LICENSE: SourceRef = { label: "Ohio has no statewide license for most construction trades; ORC Chapter 4740 names only five", url: "https://codes.ohio.gov/ohio-revised-code/chapter-4740" };
 const TECHCRED: SourceRef = { label: "Ohio TechCred", url: "https://techcred.ohio.gov/" };
-const APPRENTICE_OHIO: SourceRef = { label: "ApprenticeOhio (Ohio Dept. of Job and Family Services)", url: "https://jfs.ohio.gov/apprenticeohio" };
+const APPRENTICE_OHIO: SourceRef = { label: "ApprenticeOhio (Ohio Dept. of Job and Family Services)", url: "https://jfs.ohio.gov/job-services-and-unemployment/job-services/job-programs-and-services/apprentice-ohio/apprentice-ohio" };
 const CCP: SourceRef = { label: "Ohio College Credit Plus", url: "https://education.ohio.gov/Topics/Ohio-Education-Options/College-Credit-Plus" };
 
 const IBEW_683: TrainingOption = {

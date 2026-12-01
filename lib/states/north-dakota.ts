@@ -1,6 +1,5 @@
-// North Dakota state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is North Dakota-specific and sourced.
+// North Dakota state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is North Dakota-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";
@@ -58,7 +57,7 @@ const CARPENTERS_ND: TrainingOption = {
   kind: "union",
   where: "Bismarck-Mandan and Fargo-Moorhead",
   detail: "Union carpentry apprenticeships based in North Dakota's two largest metro areas.",
-  url: "https://jobsnd.com/sites/www/files/documents/jsnd-documents/RegisteredApprenticeshipsinND062424.pdf",
+  url: "https://www.jobsnd.com/job-seeker/apprenticeships",
   programSlug: "ubc-carpenter-apprenticeship",
 };
 const UA_300: TrainingOption = {
@@ -66,7 +65,7 @@ const UA_300: TrainingOption = {
   kind: "union",
   where: "Fargo",
   detail: "Union plumbing and pipefitting apprenticeship covering North Dakota and eastern South Dakota.",
-  url: "https://jobsnd.com/sites/www/files/documents/jsnd-documents/RegisteredApprenticeshipsinND062424.pdf",
+  url: "https://www.jobsnd.com/job-seeker/apprenticeships",
   programSlug: "ua-plumber-pipefitter-apprenticeship",
 };
 const SHEET_METAL_ND: TrainingOption = {
@@ -74,7 +73,7 @@ const SHEET_METAL_ND: TrainingOption = {
   kind: "union",
   where: "Bismarck",
   detail: "Union sheet metal apprenticeship serving North Dakota.",
-  url: "https://jobsnd.com/sites/www/files/documents/jsnd-documents/RegisteredApprenticeshipsinND062424.pdf",
+  url: "https://www.jobsnd.com/job-seeker/apprenticeships",
   programSlug: "smart-sheet-metal-apprenticeship",
 };
 
@@ -378,7 +377,7 @@ export const NORTH_DAKOTA: StateGuide = {
     DUAL_CREDIT,
     CAREER_BUILDERS,
     CTE_APPRENTICESHIP,
-    { label: "Job Service North Dakota, registered apprenticeship sponsors (06/24/24)", url: "https://jobsnd.com/sites/www/files/documents/jsnd-documents/RegisteredApprenticeshipsinND062424.pdf" },
+    { label: "Job Service North Dakota, registered apprenticeship sponsors (06/24/24)", url: "https://www.jobsnd.com/job-seeker/apprenticeships" },
     { label: "BEA Regional Price Parities by state, 2024", url: "https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area" },
   ],
 };

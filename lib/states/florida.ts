@@ -1,5 +1,4 @@
-// Florida state guide. HIDDEN until launch: listed in HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts, so it only renders when SHOW_HIDDEN_STATES=1.
+// Florida state guide (published).
 // Same rules as Georgia: every fact carries a source, pay comes from
 // lib/state-pay-data.ts, and licensing is described per the agency's rules.
 
@@ -1074,7 +1073,7 @@ export const FLORIDA: StateGuide = {
           kind: "union",
           where: "West Palm Beach, Orlando and Tampa area",
           detail: "Five-year union apprenticeship, with classes at partner colleges such as Orange Technical College and Hillsborough College.",
-          url: "https://www.hccfl.edu/academics/associate-science/apprenticeships/fire-sprinkler-fitter-apprenticeship",
+          url: "https://www.hcfl.edu/academics/associate-science/apprenticeships/fire-sprinkler-fitter-apprenticeship",
         },
         ABC_GULF,
       ],

@@ -1,6 +1,5 @@
-// Tennessee state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is Tennessee-specific and sourced.
+// Tennessee state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is Tennessee-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, NEIEP, UA_669, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";
@@ -360,7 +359,7 @@ export const TENNESSEE: StateGuide = {
     {
       title: "Be Pro Be Proud TN",
       detail: "A mobile workshop led by the Tennessee Chamber of Commerce visits middle and high schools with simulators for electrical, plumbing, HVAC, carpentry and heavy equipment.",
-      source: { label: "WKRN, Be Pro Be Proud mobile workshop tours Tennessee", url: "https://news.yahoo.com/pro-proud-mobile-workshop-travels-185225855.html" },
+      source: { label: "Tennessee Board of Regents, Be Pro Be Proud TN launch", url: "https://www.tbr.edu/node/128833" },
     },
   ],
   adults: [

@@ -1,6 +1,5 @@
-// Virginia state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is Virginia-specific and sourced.
+// Virginia state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is Virginia-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, UA_669, NEIEP, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";
@@ -15,7 +14,7 @@ const VAC_43: SourceRef = { label: "18VAC50-30-43, Virginia certified elevator m
 const VAC_SPECIALTIES: SourceRef = { label: "Virginia DPOR, contractor classifications and specialties (fire sprinkler SPR, roofing/waterproofing ROC)", url: "https://www.dpor.virginia.gov/sites/default/files/Records%20and%20Documents/Regulant%20List/VA%20Contractors%20Classifications%20&%20Specialties.pdf" };
 const VAC_SPRINKLER_INSPECTOR: SourceRef = { label: "18VAC50-30, fire sprinkler system inspector certification (NICET Level II or higher)", url: "https://law.lis.virginia.gov/admincodefull/title18/agency50/chapter30/" };
 const FASTFORWARD: SourceRef = { label: "Virginia Community College System (VCCS), FastForward workforce credentials", url: "https://es.vccs.edu/?p=1008" };
-const YRA_SRC: SourceRef = { label: "Virginia Dept. of Labor and Industry, Youth Registered Apprenticeship (YRA)", url: "https://doli.dev.sitevision.com/?p=288" };
+const YRA_SRC: SourceRef = { label: "Virginia Works, Youth Registered Apprenticeship (YRA)", url: "https://virginiaworks.gov/explore-registered-apprenticeship/youth-registered-apprenticeship/" };
 const ABC_VA_SRC: SourceRef = { label: "ABC Virginia apprenticeship (Northern Virginia, Central Virginia, Hampton Roads)", url: "https://www.abcva.org/apprenticeship" };
 
 const FASTFORWARD_OPT: TrainingOption = {

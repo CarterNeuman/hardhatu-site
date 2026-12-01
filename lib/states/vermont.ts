@@ -1,13 +1,12 @@
-// Vermont state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is Vermont-specific and sourced.
+// Vermont state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is Vermont-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";
 
 const S = "Vermont";
 
-const VT_ELECTRICAL: SourceRef = { label: "Vermont Dept. of Fire Safety, electrician licensing (26 V.S.A. Ch. 15)", url: "https://firesafety.vermont.gov/node/87" };
+const VT_ELECTRICAL: SourceRef = { label: "Vermont Dept. of Fire Safety, electrician licensing (26 V.S.A. Ch. 15)", url: "https://legislature.vermont.gov/statutes/chapter/26/015" };
 const VT_PLUMBING: SourceRef = { label: "Vermont Dept. of Fire Safety, plumbing licensing ledger (26 V.S.A. Ch. 39)", url: "https://firesafety.vermont.gov/node/852" };
 const VT_ELEVATOR: SourceRef = { label: "Vermont Dept. of Fire Safety, Elevator Safety Review Board", url: "https://firesafety.vermont.gov/node/142" };
 const VT_SPRINKLER_DESIGN: SourceRef = { label: "Vermont Dept. of Fire Safety, fire sprinkler system design certification", url: "https://firesafety.vermont.gov/node/260" };
@@ -42,7 +41,7 @@ const vtNoLicense = (what: string) => `Vermont has no state license for ${what}.
 
 export const VERMONT: StateGuide = {
   // Vermont ZIP codes run 050xx-059xx.
-  locationHints: { zip3: [[50, 59]], cities: ["Burlington", "South Burlington", "Rutland", "Essex", "Colchester", "Montpelier"] },
+  locationHints: { zip3: [[50, 54], [56, 59]], cities: ["Burlington", "South Burlington", "Rutland", "Essex", "Colchester", "Montpelier"] },
   slug: "vermont",
   code: "VT",
   name: S,

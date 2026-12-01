@@ -1,6 +1,5 @@
-// Nebraska state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is Nebraska-specific and sourced.
+// Nebraska state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is Nebraska-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";
@@ -22,7 +21,7 @@ const MCC_CONSTRUCTION: TrainingOption = {
   kind: "college",
   where: "Fort Omaha Campus, Omaha",
   detail: "Four-year registered apprenticeships in electrical (curriculum approved by the State Electrical Board) and plumbing (curriculum approved by the City of Omaha Plumbing Board), evening classes alongside paid work.",
-  url: "https://mccneb.edu/Academics/Programs-of-Study/Construction/Apprenticeship-Programs.aspx",
+  url: "https://www.mccneb.edu/programs/electrical-apprenticeship",
 };
 const SCC_ELECTRICAL: TrainingOption = {
   name: "Southeast Community College, Electrical Construction",
@@ -36,7 +35,7 @@ const SCC_PLUMBING: TrainingOption = {
   kind: "college",
   where: "Lincoln",
   detail: "Classroom and lab training toward a plumbing career, alongside the hours a city license requires.",
-  url: "https://www.southeast.edu/academics/info-sheets/Plumbing_infosheet.pdf",
+  url: "https://www.southeast.edu/academics/building-construction/hvac-plumbing/index.php",
 };
 const SCC_CONCRETE: TrainingOption = {
   name: "Southeast Community College, Concrete Construction",

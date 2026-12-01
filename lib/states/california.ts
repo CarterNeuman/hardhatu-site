@@ -1,6 +1,5 @@
-// California state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is California-specific and sourced.
+// California state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is California-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, NEIEP, UA_669, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";
@@ -38,7 +37,7 @@ export const CALIFORNIA: StateGuide = {
   quickTakeaways: [
     "These trades employ roughly 710,000 people in California, the most of any state on this site, with carpenters (about 138,400) the largest single trade and laborers (about 120,100) close behind.",
     "Almost every trade here needs a CSLB business license, but three trades also carry a separate, individual state credential from a different agency entirely: electricians (DIR's Electrician Certification Program), elevator mechanics (Cal/OSHA's Elevator Unit) and commercial fire sprinkler fitters (the State Fire Marshal). Plumbers and HVAC technicians, by contrast, have no individual state credential at all.",
-    "Solar installer is projected to grow 42% in California, far ahead of any other trade on this page, and California is the only state built so far with its own dedicated solar contractor license (C-46), separate from electrical.",
+    "Solar installer is projected to grow 42% in California, far ahead of any other trade on this page, and California has its own dedicated solar contractor license (C-46), separate from electrical.",
     "California doesn't use \"journeyman\" or \"master\" titles for electricians the way most states do. Instead, DIR certifies a General Electrician (or a narrower specialty, like Residential Electrician) who can work for a C-10 contractor; the business license and the individual certification are two separate systems that work side by side.",
     "Washington and Oregon are both part of this release's Pacific/West Coast batch; several trades elsewhere in that batch are shrinking, but in California almost every trade on this page is still projected to grow.",
   ],
@@ -105,9 +104,10 @@ export const CALIFORNIA: StateGuide = {
     }),
     t("welder", {
       outlook: ol([28500, 29400, 3, 2890]),
-      stateLicense: "none",
-      licenseSummary: "California has no license for welders; employers hire on welding tests and certifications, most often from the American Welding Society (AWS).",
-      licenseAgency: CA_NO_LICENSE,
+      stateLicense: "contractor",
+      licenseSummary: "California licenses welding businesses, not individual welders: a company contracting welding work needs a CSLB C-60 Welding Contractor license. A welder working as an employee needs no license of their own; employers hire on welding tests and certifications, most often from the American Welding Society (AWS).",
+      licenseAgency: caClass("C-60", "Welding Contractor"),
+      businessNote: caBusinessNote,
       training: [LEARN_ON_JOB("Welding shops and fabricators")],
     }),
     t("hvac-technician", {
@@ -265,7 +265,7 @@ export const CALIFORNIA: StateGuide = {
       outlook: ol([6900, 9800, 42, 990]),
       stateLicense: "contractor",
       licenseSummary:
-        "California is the only state built so far with a solar contractor license dedicated to solar specifically: CSLB's C-46 classification, adopted in 1983, covers thermal and photovoltaic solar installation, maintenance and repair. A business can also do solar work under its existing C-10 Electrical, C-36 Plumbing, C-4 Boiler or C-53 Pool license, limited to that license's own scope. At 42% growth, it's by far the fastest-growing trade on this page.",
+        "California has a contractor license dedicated to solar specifically: CSLB's C-46 classification, adopted in 1983, covers thermal and photovoltaic solar installation, maintenance and repair. A business can also do solar work under its existing C-10 Electrical, C-36 Plumbing, C-4 Boiler or C-53 Pool license, limited to that license's own scope. At 42% growth, it's by far the fastest-growing trade on this page.",
       licenseAgency: caClass("C-46", "Solar Contractor"),
       businessNote: "A dedicated C-46 Solar Contractor license exists, or a business can do solar work under its existing C-10, C-36, C-4 or C-53 license, limited to that license's own scope.",
       training: [LEARN_ON_JOB("Solar installation contractors")],

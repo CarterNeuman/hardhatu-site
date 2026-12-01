@@ -9,6 +9,7 @@ import { CAREER_CATEGORY_ORDER } from "@/lib/types";
 import type { Career, Lesson } from "@/lib/types";
 import { CATEGORY_SLUG } from "@/components/Header";
 import { Icon } from "@/components/Icon";
+import { StateGuidePicker } from "@/components/StateGuidePicker";
 
 const MAX_MATCHES_FULL = 6;
 const MAX_MATCHES_COMPACT = 3;
@@ -703,16 +704,22 @@ export function CareerMatchQuiz({
               </button>
             </div>
             {topMatch &&
-              stateGuides
-                .filter((g) => g.tradeSlugs.includes(topMatch.slug))
-                .map((g) => (
-                  <p key={g.slug} className="mx-auto mt-5 max-w-[48ch] text-sm text-steel">
-                    Live in {g.name}?{" "}
-                    <Link href={`/states/${g.slug}#${topMatch.slug}`} className="font-semibold hover:underline" style={{ color: accent }}>
-                      See {topMatch.title} pay, licensing and local training in {g.name} &rarr;
-                    </Link>
-                  </p>
-                ))}
+              (() => {
+                // One picker instead of a line per state, now that all 50 guides are live.
+                const options = stateGuides
+                  .filter((g) => g.tradeSlugs.includes(topMatch.slug))
+                  .map((g) => ({ slug: g.slug, name: g.name, anchor: topMatch.slug }))
+                  .sort((a, b) => a.name.localeCompare(b.name));
+                if (options.length === 0) return null;
+                return (
+                  <div className="mx-auto mt-5 max-w-[48ch] text-sm text-steel">
+                    <p>See {topMatch.title} pay, licensing and local training in your state:</p>
+                    <div className="flex justify-center">
+                      <StateGuidePicker options={options} tone="light" />
+                    </div>
+                  </div>
+                );
+              })()}
             {!category && CATEGORY_QUIZ_SLUG[result] && (
               <div
                 className="mx-auto mt-6 flex max-w-[46ch] flex-col items-center gap-2 rounded-2xl border-2 px-5 py-4"

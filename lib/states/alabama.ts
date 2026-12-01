@@ -1,5 +1,4 @@
-// Alabama state guide. HIDDEN until launch: listed in HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts, so it only renders when SHOW_HIDDEN_STATES=1.
+// Alabama state guide (published).
 // Same rules as Georgia: every fact carries a source, pay comes from
 // lib/state-pay-data.ts, and licensing is described per the agency's rules.
 

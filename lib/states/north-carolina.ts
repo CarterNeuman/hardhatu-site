@@ -1,6 +1,5 @@
-// North Carolina state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is North Carolina-specific and sourced.
+// North Carolina state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is North Carolina-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, NEIEP, UA_669, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";
@@ -384,7 +383,7 @@ export const NORTH_CAROLINA: StateGuide = {
     GS_87_21,
     { label: "ServiceTitan, NC plumbing licenses (4,000 hours; technician licenses)", url: "https://servicetitan.com/licensing-plumbing-north-carolina" },
     NCLBGC,
-    { label: "City of Asheville: general contractor license required at $40,000 since Oct. 1, 2023", url: "https://www.ashevillenc.gov/?p=28088" },
+    { label: "NC Licensing Board for General Contractors: license required at $40,000 since Oct. 1, 2023", url: "https://nclbgc.org/" },
     SP_EL,
     { label: "NC General Assembly, 2007 S1206 elevator mechanic licensing bill (died in committee)", url: "https://www.ncleg.gov/BillLookup/2007/S1206" },
     CCP,

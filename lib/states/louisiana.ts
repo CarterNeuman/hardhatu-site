@@ -1,6 +1,5 @@
-// Louisiana state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is Louisiana-specific and sourced.
+// Louisiana state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is Louisiana-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, UA_669, NEIEP, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";
@@ -19,11 +18,11 @@ const PLUMBING_BOARD: SourceRef = { label: "State Plumbing Board of Louisiana", 
 const PLUMBING_TRANSFER: SourceRef = { label: "Louisiana State Licensing Board for Contractors, plumbing licensing transfer (Act 908 of 2026)", url: "https://lslbc.gov/wp-content/uploads/Open-Meeting-Oct-27-and-Nov-24-2026.pdf" };
 const OSFM: SourceRef = {
   label: "Louisiana Office of State Fire Marshal (conveyance device mechanic and fire sprinkler licensing)",
-  url: "https://sfm.dps.louisiana.gov/",
+  url: "https://www.lasfm.org/",
 };
 const JUMP_START: SourceRef = {
   label: "Louisiana Department of Education, $1,000 Jump Start construction scholarships (Feb. 2025)",
-  url: "https://doe.louisiana.gov/home/2025/02/14/1-000-statewide-construction-scholarships-available-for-jump-start-graduates",
+  url: "https://doe.louisiana.gov/about/news-releases/release/2025/02/14/1-000-statewide-construction-scholarships-available-for-jump-start-graduates",
 };
 const MJ_FOSTER: SourceRef = { label: "Louisiana Office of Student Financial Assistance, M.J. Foster Promise Program", url: "https://mylosfa.la.gov/students-parents/scholarships-grants/mjfoster/" };
 
@@ -87,7 +86,7 @@ export const LOUISIANA: StateGuide = {
     "Construction laborers are the biggest group by far: about 35,600 jobs, nearly a third of all the jobs on this page.",
     "Plumbers need a state license from the State Plumbing Board, from registered apprentice up to master. Electricians are licensed locally by parishes and cities.",
     "Jump Start, Louisiana's high school career program, lets students earn construction credentials, and graduates can apply for a $1,000 scholarship to keep training.",
-    "Adults 21 and over can apply for M.J. Foster Promise money for construction training at a community or technical college.",
+    "Adults 21 and over can apply for M.J. Foster Promise money for construction training at a community or technical college. Awards are first-come, first-served and can run out before the year ends.",
     "Most of these jobs pay hourly with overtime on top, and many tradespeople later start their own business. That can pay well, but most new businesses don't last 10 years.",
   ],
   costMarker: { label: "Jump Start construction scholarship", value: "$1,000", note: "For Jump Start graduates heading into LCTCS or ABC training" },
@@ -328,8 +327,8 @@ export const LOUISIANA: StateGuide = {
     },
     {
       title: "Build Your Future events",
-      detail: "ABC chapters host hands-on career days. The Baton Rouge Build Your Future event drew about 700 high school students and 40 contractors.",
-      source: { label: "ABC Pelican, Spring 2022 newsletter", url: "https://issuu.com/abcpelican/docs/spring_2022_newsletter" },
+      detail: "ABC chapters host hands-on career days. ABC Pelican holds two Build Your Future Days a year, one in Baton Rouge and one in Southwest Louisiana, where high schoolers try hands-on demonstrations from local contractors.",
+      source: { label: "BIC Magazine, ABC Pelican on its Build Your Future Days", url: "https://www.bicmagazine.com/departments/engineering-construction/favorite-time-year/" },
     },
   ],
   adults: [

@@ -1,6 +1,5 @@
-// Nevada state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is Nevada-specific and sourced.
+// Nevada state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is Nevada-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, national, UA_669, type Spec, type TradeSlug } from "@/lib/states/trade-base";

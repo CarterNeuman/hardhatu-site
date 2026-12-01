@@ -1,17 +1,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { STATE_GUIDES } from "@/lib/state-guides";
+import { StateGuidePicker } from "@/components/StateGuidePicker";
 
 export const metadata: Metadata = {
   title: "Construction Careers by State",
   description:
-    "State field guides to the construction trades: local pay, licensing rules, apprenticeships, free training and high school pathways, sourced and dated.",
+    "Field guides to the construction trades in all 50 states: local pay, licensing rules, apprenticeships, free training and high school pathways, sourced and dated.",
 };
 
-// /states: index of the state field guides. Only states with a researched
-// guide get a live card; the rest are listed as coming, so nothing links to
-// an empty template page.
+// /states: index of the state field guides. All 50 are live; every guide
+// listed here has a real, researched page.
 export default function StatesIndexPage() {
+  const guides = [...STATE_GUIDES].sort((a, b) => a.name.localeCompare(b.name));
+  const tradeCount = guides[0]?.trades.length ?? 25;
+
   return (
     <div className="mx-auto max-w-5xl px-6 py-10">
       <p className="mb-2 flex items-center gap-2.5 text-xs font-semibold uppercase tracking-wide text-amber">
@@ -20,39 +23,45 @@ export default function StatesIndexPage() {
       </p>
       <h1 className="font-display text-4xl font-bold text-ink sm:text-5xl">Construction careers, state by state</h1>
       <p className="mt-3 max-w-3xl text-lg leading-relaxed text-steel">
-        Licensing, pay and the ways in change at the state line. Each guide is researched from the state&rsquo;s own agencies and
-        dated, so counselors, teachers and families can trust what they hand out.
+        Licensing, pay and the ways in change at the state line. Every guide covers the same {tradeCount} trades, is
+        researched from that state&rsquo;s own licensing boards, schools and workforce agencies, and is dated, so
+        counselors, teachers and families can trust what they hand out.
       </p>
 
-      <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {STATE_GUIDES.map((g) => (
+      <div className="mt-6">
+        <StateGuidePicker
+          options={guides.map((g) => ({ slug: g.slug, name: g.name }))}
+          label="Jump to your state"
+          tone="light"
+        />
+      </div>
+
+      <ul className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+        {guides.map((g) => (
           <li key={g.slug}>
             <Link
               href={`/states/${g.slug}`}
-              className="group block rounded-lg bg-[#1B5E3B] p-1.5 text-white shadow-sm transition-transform hover:-translate-y-1"
+              className="group flex h-full items-center justify-between gap-2 rounded-md border-2 border-[#1B5E3B] bg-white px-4 py-3 transition-colors hover:bg-[#1B5E3B]/5"
             >
-              <span className="block rounded-md border-2 border-white px-5 py-6">
-                <span className="text-xs font-semibold uppercase tracking-[0.2em] text-white/80">Field guide</span>
-                <span className="mt-2 block font-display text-3xl font-bold">{g.name}</span>
-                <span className="mt-2 block text-sm text-white/85">{g.trades.length} trades · pay, licensing, ways in</span>
-                <span className="mt-4 inline-block rounded-sm bg-[#F2C200] px-2.5 py-1 text-xs font-bold text-ink group-hover:underline">
-                  Open the guide →
-                </span>
+              <span className="font-display text-lg font-bold leading-tight text-ink">{g.name}</span>
+              <span aria-hidden="true" className="text-sm font-bold text-[#1B5E3B] group-hover:underline">
+                &rarr;
               </span>
             </Link>
           </li>
         ))}
-        <li className="flex items-center rounded-lg border-2 border-dashed border-hairline px-5 py-6 text-sm leading-relaxed text-steel">
-          More states are on the way. Each one is checked against the state&rsquo;s own licensing boards and schools before it goes up.
-        </li>
       </ul>
 
-      <p className="mt-10 text-sm text-steel">
-        Looking for pay in another state now? The{" "}
+      <p className="mt-10 text-sm leading-relaxed text-steel">
+        Ready for next steps? Build a free{" "}
+        <Link href="/action-plan" className="font-semibold text-navy hover:underline">
+          Action Plan
+        </Link>
+        ; tell it where you live and it pulls in your state&rsquo;s guide. Comparing college and the trades? The{" "}
         <Link href="/student-loan-roi" className="font-semibold text-navy hover:underline">
           College vs. Trades page
         </Link>{" "}
-        covers pay for 21 trades in all 50 states. Counselors and teachers: see{" "}
+        puts trade pay in every state next to the cost of a degree. Counselors and teachers: see{" "}
         <Link href="/counselors" className="font-semibold text-navy hover:underline">
           classroom-ready tools
         </Link>

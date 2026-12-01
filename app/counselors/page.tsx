@@ -307,6 +307,7 @@ export default function CounselorsPage() {
             { href: "/counselors/poster", t: "Career-center poster", d: "One page for your wall or door, pointing students to the career quiz." },
             { href: "/counselors/parent-handout", t: "Parent handout", d: "A plain-language page for families wondering whether the trades are a real option." },
             { href: "/states/georgia", t: "Georgia field guide", d: "Pay, licensing and ways in for 25 trades. Print the whole guide or copy a single trade." },
+            { href: "/states", t: "Field guides for every state", d: "The same guide for all 50 states, for students who plan to work across a state line or move after graduation." },
             { href: "/student-loan-roi", t: "College vs. Trades", d: "Side-by-side cost and pay comparison for 21 trades in all 50 states." },
             { href: "/lessons", t: "Lesson worksheets", d: "Any lesson prints as a worksheet with its check-in questions, plus a separate answer key for you." },
           ].map((p) => (

@@ -1,6 +1,5 @@
-// New Mexico state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is New Mexico-specific and sourced.
+// New Mexico state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is New Mexico-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, UA_669, NEIEP, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";
@@ -22,7 +21,7 @@ const DUAL_CREDIT_REPORT: SourceRef = { label: "New Mexico Higher Education Depa
 const OPPORTUNITY: SourceRef = { label: "New Mexico Higher Education Department, Opportunity Scholarship (free college)", url: "https://hed.nm.gov/free-college-nm" };
 const APPRENTICESHIP_RULE: SourceRef = { label: "11.2.3 NMAC, New Mexico apprenticeship (minimum age 16)", url: "https://www.srca.nm.gov/parts/title11/11.002.0003.html" };
 const DWS_PRESENTATION: SourceRef = { label: "NM Department of Workforce Solutions, pre-apprenticeship and apprenticeship (legislative presentation, Nov. 2024)", url: "https://nmlegis.gov/handouts/ERDPC%20111324%20Item%202%20Pre-Apprenticeship%20and%20Apprenticeship.pdf" };
-const YOUTH_APPRENTICESHIP: SourceRef = { label: "Grant County Beat, New Mexico launches first youth apprenticeship program (May 2024)", url: "https://grantcountybeat.com/news/non-local-news-releases/nm-launches-first-ever-youth-apprenticeship-program-innovative" };
+const YOUTH_APPRENTICESHIP: SourceRef = { label: "Rio Rancho Observer, New Mexico launches first-ever youth apprenticeship program (2024)", url: "https://www.rrobserver.com/news/new-mexico-launches-first-ever-youth-apprenticeship-program/212346" };
 const CNM_WIOA: SourceRef = { label: "CNM, WIOA tuition assistance through New Mexico Workforce Connection", url: "https://www.cnm.edu/depts/financial-aid/scholarships/wioa" };
 
 const NM_JATC: TrainingOption = {

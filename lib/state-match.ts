@@ -44,15 +44,20 @@ export function stateCodeFromLocation(raw: string): string | null {
 
   if (/\b(washington,?\s*d\.?\s*c\.?|district of columbia)\b/i.test(text)) return "DC";
 
-  for (const [code, name] of BY_NAME) {
-    if (new RegExp(`\\b${name.toLowerCase()}\\b`).test(lower)) return code;
-  }
-
-  // Two-letter code: after a comma ("Macon, ga"), typed in capitals
-  // ("Macon GA"), or on its own ("GA"). A lowercase word like "in" or
-  // "me" mid-sentence never counts.
+  // A code after a comma ("Kansas City, MO", "Macon, ga") is the most
+  // explicit signal, so it wins over a state name inside a city name.
   const afterComma = text.match(/,\s*([A-Za-z]{2})\b\.?/);
   if (afterComma && CODES.has(afterComma[1].toUpperCase())) return afterComma[1].toUpperCase();
+
+  // State names. "Kansas City" names a city, not Kansas, so it's ignored here
+  // (the city lists decide it, or nothing does).
+  const namesText = lower.replace(/\bkansas city\b/g, " ");
+  for (const [code, name] of BY_NAME) {
+    if (new RegExp(`\\b${name.toLowerCase()}\\b`).test(namesText)) return code;
+  }
+
+  // Two-letter code typed in capitals ("Macon GA"), or on its own ("GA").
+  // A lowercase word like "in" or "me" mid-sentence never counts.
   const capital = text.match(/\b([A-Z]{2})\b/g)?.find((t) => CODES.has(t));
   if (capital) return capital;
   if (/^[A-Za-z]{2}$/.test(text) && CODES.has(text.toUpperCase())) return text.toUpperCase();
@@ -73,6 +78,9 @@ export function matchStateGuide(location: string, guides: StateGuideRef[]): Stat
     return guides.find((g) => g.zip3.some(([lo, hi]) => prefix >= lo && prefix <= hi));
   }
 
+  // A city name shared by several states (Portland, Springfield, Columbus...)
+  // is ambiguous: point at no guide rather than guess the wrong state.
   const lower = (location ?? "").toLowerCase();
-  return guides.find((g) => g.cities.some((city) => new RegExp(`\\b${city.toLowerCase()}\\b`).test(lower)));
+  const hits = guides.filter((g) => g.cities.some((city) => new RegExp(`\\b${city.toLowerCase()}\\b`).test(lower)));
+  return hits.length === 1 ? hits[0] : undefined;
 }

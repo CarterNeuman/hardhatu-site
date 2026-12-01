@@ -1,6 +1,5 @@
-// Utah state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is Utah-specific and sourced.
+// Utah state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is Utah-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";
@@ -59,7 +58,7 @@ export const UTAH: StateGuide = {
     "Solar installer is projected to grow 70% in Utah, by far the fastest of any trade on this page; electrician (22%) and HVAC technician (21%) are the next fastest among trades with real Utah-specific data.",
     "Elevator mechanics are the one specialty trade with an individual license outside electrical and plumbing, through DOPL's own Elevator Mechanic program.",
   ],
-  costMarker: { label: "Utah's Concurrent Enrollment", value: "$5", note: "a Utah high schooler can take most dual-enrollment college courses, including many CTE and trades courses, for as little as $5 a credit hour; students who qualify for free or reduced lunch pay that same $5 rate as the standard tier, not a special exception most would miss, and the state estimates it saved students a combined $34.8 million in tuition in one recent year" },
+  costMarker: { label: "Utah's Concurrent Enrollment", value: "$5", note: "a Utah high schooler can take most dual-enrollment college courses, including many CTE and trades courses, for about $5 a credit hour, a small fraction of regular college tuition; the Utah System of Higher Education estimates concurrent enrollment saved students and families about $125 million in tuition in 2024-25" },
   licensingOverview:
     "Utah licenses nearly every construction trade through the Division of Professional Licensing (DOPL), but most of that licensing happens at the business level, not the individual worker level. Electricians and plumbers are the exceptions: each has a genuine two-by-two ladder of individual licenses, a narrower Residential Journeyman and Residential Master tier for home-only work, and a full, unrestricted Journeyman and Master tier, all requiring documented apprentice hours (or a combination of coursework and hours) plus an exam. Elevator mechanics also carry an individual DOPL license. Every other trade on this page, carpentry, masonry, concrete, drywall and plastering, roofing, HVAC, fire suppression, solar and more, is licensed only at the business level: DOPL issues a specialty contractor classification (its own code, like S220 for carpentry and flooring or S280 for roofing) to the company, and that company's \"qualifying party\" has to show experience and, for most classifications, pass a trade exam, but the workers on the crew don't carry an individual license of their own. HVAC is one specific example of this: Utah has never licensed HVAC technicians individually, only the business, through a classification that was renamed from S350 to H100 in a 2026 rule update. Fire sprinkler work follows the same business-only pattern for installation, though the State Fire Marshal separately certifies individual technicians who inspect and test existing systems (a different job from installing new ones).",
   overtimeNote:

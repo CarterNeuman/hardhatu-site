@@ -1,6 +1,5 @@
-// Arizona state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is Arizona-specific and sourced.
+// Arizona state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is Arizona-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";
@@ -11,7 +10,7 @@ const AZ_ROC: SourceRef = { label: "Arizona Registrar of Contractors (ROC), lice
 const AZ_ROC_DUAL: SourceRef = { label: "Ariz. Admin. Code R4-9-104, dual contractor license classifications", url: "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R4-9-104" };
 const AZ_ROC_SOLAR: SourceRef = { label: "NASCLA, Arizona Registrar of Contractors solar licensing requirements", url: "https://www.nascla.org/sites/default/files/content-files/Supplemental%20Forms/Solar%20Licensing%20Requirements.pdf" };
 const AZ_JTED: SourceRef = { label: "Arizona Department of Education, Joint Technical Education Districts", url: "https://www.azed.gov/cte/jteds" };
-const AZ_APPRENTICESHIP: SourceRef = { label: "Arizona@Work, Registered Apprenticeship", url: "https://arizonaatwork.com/registered-apprenticeship" };
+const AZ_APPRENTICESHIP: SourceRef = { label: "Arizona@Work, Registered Apprenticeship", url: "https://arizonaatwork.com/explore-services/apprenticeships" };
 
 const azClass = (code: string, name: string) => ({ label: `Arizona ROC, ${code} ${name} classification (dual commercial/residential)`, url: AZ_ROC_DUAL.url } as SourceRef);
 const t = (slug: TradeSlug, s: Spec) => trade(slug, S, s);
@@ -99,9 +98,10 @@ export const ARIZONA: StateGuide = {
     }),
     t("welder", {
       outlook: ol([6500, 7150, 10, 650]),
-      stateLicense: "none",
-      licenseSummary: "Arizona has no license for welders; employers hire on welding tests and certifications, most often from the American Welding Society (AWS).",
-      licenseAgency: AZ_ROC,
+      stateLicense: "contractor",
+      licenseSummary: "Arizona licenses welding businesses, not individual welders: a company contracting welding work needs an ROC welding license (CR-56 dual, or C-56 commercial or R-56 residential). A welder working as an employee needs no license of their own; employers hire on welding tests and certifications, most often from the American Welding Society (AWS).",
+      licenseAgency: azClass("CR-56", "Welding"),
+      businessNote: azBusinessNote,
       training: [LEARN_ON_JOB("Welding shops and fabricators")],
     }),
     t("hvac-technician", {

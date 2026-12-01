@@ -1,6 +1,5 @@
-// Colorado state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is Colorado-specific and sourced.
+// Colorado state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is Colorado-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, NEIEP, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";
@@ -55,7 +54,7 @@ const IBEW_DENVER: TrainingOption = {
   kind: "union",
   where: "Denver Joint Electric Apprenticeship Training Committee",
   detail: "Paid union electrical apprenticeship in the Denver area.",
-  url: "https://classet.org/org/ibew-co",
+  url: "https://electricaltrainingalliance.org/training/apprenticeshipTraining",
   programSlug: "ibew-neca-electrical-apprenticeship",
 };
 

@@ -1,6 +1,5 @@
-// Washington state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is Washington-specific and sourced.
+// Washington state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is Washington-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, UA_669, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";
@@ -8,12 +7,12 @@ import { trade, ol, LEARN_ON_JOB, UA_669, national, type Spec, type TradeSlug } 
 const S = "Washington";
 
 const WA_LNI: SourceRef = { label: "Washington Department of Labor & Industries (L&I), contractor registration", url: "https://lni.wa.gov/licensing-permits/contractors/" };
-const WA_LNI_ELEC: SourceRef = { label: "Washington L&I, electrician certification", url: "https://lni.wa.gov/licensing-permits/electrical/electrician-certification/" };
+const WA_LNI_ELEC: SourceRef = { label: "Washington L&I, electrician certification", url: "https://lni.wa.gov/licensing-permits/electrical/electrical-licensing-exams-education/electrician" };
 const WA_LNI_PLUMB: SourceRef = { label: "Washington L&I, plumber certification", url: "https://lni.wa.gov/licensing-permits/plumbing/plumber-certification/" };
-const WA_LNI_ELEVATOR: SourceRef = { label: "Washington L&I, elevator mechanic license", url: "https://lni.wa.gov/licensing-permits/elevators-lifts-and-more/" };
+const WA_LNI_ELEVATOR: SourceRef = { label: "Washington L&I, elevator mechanic license", url: "https://lni.wa.gov/licensing-permits/elevators/mechanics-helpers/" };
 const WA_SFM_SPRINKLER: SourceRef = { label: "Washington State Patrol, Fire Protection Bureau, fire protection contractor licensing", url: "https://wsp.wa.gov/fire/fire-protection-licensing/" };
-const WA_NO_LICENSE: SourceRef = { label: "Washington L&I, who needs to register as a contractor", url: "https://lni.wa.gov/licensing-permits/contractors/register-your-business/" };
-const WA_APPRENTICE: SourceRef = { label: "Washington L&I, Apprenticeship Section", url: "https://lni.wa.gov/licensing-permits/apprenticeship/" };
+const WA_NO_LICENSE: SourceRef = { label: "Washington L&I, who needs to register as a contractor", url: "https://lni.wa.gov/licensing-permits/contractors/register-as-a-contractor/" };
+const WA_APPRENTICE: SourceRef = { label: "Washington L&I, Apprenticeship Section", url: "https://www.lni.wa.gov/licensing-permits/apprenticeship/become-apprentice/" };
 const WA_CTE: SourceRef = { label: "Washington Office of Superintendent of Public Instruction, Career and Technical Education", url: "https://ospi.k12.wa.us/student-success/career-technical-education-cte" };
 const WA_COLLEGE_GRANT: SourceRef = { label: "Washington College Grant", url: "https://wsac.wa.gov/wcg" };
 
@@ -42,7 +41,7 @@ export const WASHINGTON: StateGuide = {
     "Fire sprinkler fitting is licensed by two separate agencies here: the Washington State Patrol's Fire Protection Bureau licenses the business (several levels, depending on project size) and certifies individual fitters, on top of baseline L&I contractor registration.",
     "Unlike California, Washington has no dedicated solar contractor license; solar PV work runs through the Electrical Contractor License with a specific renewable-energy specialty, and solar is still this page's fastest-growing trade in the state at 30% projected growth. Several other trades here are shrinking rather than growing, including painter, drywall installer and roofer, a different pattern than in California or Oregon.",
   ],
-  costMarker: { label: "Washington College Grant", value: "$0", note: "the Washington College Grant covers some or all tuition at a Washington community or technical college, including certificate programs in these trades, for state residents whose family income falls under set thresholds, with no FAFSA loan required" },
+  costMarker: { label: "Washington College Grant", value: "$0", note: "the Washington College Grant covers some or all tuition at a Washington community or technical college, including certificate programs in these trades, for state residents whose family income falls under set thresholds; students apply through the FAFSA or the state's WASFA, and as a grant it never has to be repaid" },
   licensingOverview:
     "Washington centralizes almost all construction licensing in one agency, the Department of Labor & Industries (L&I), but splits what that agency requires by trade. Most trades just need a generic contractor registration under one of L&I's 63 specialty codes (RCW 18.27), bonded and insured, with no trade exam. Three trades are the exception, each needing a genuine individual L&I certification in addition to that business-level registration: electricians (a two-tier General Journey Level then Master Electrician ladder), plumbers (a single Journey Level tier, no master above it) and elevator mechanics (nine numbered license categories covering general and specialty work). Fire sprinkler fitting is licensed by a different agency entirely, the Washington State Patrol's Fire Protection Bureau, which issues both a multi-level business license and individual fitter certifications, on top of baseline L&I contractor registration.",
   overtimeNote:
@@ -86,12 +85,12 @@ export const WASHINGTON: StateGuide = {
       outlook: ol([24640, 26240, 7, 2490]),
       stateLicense: "journeyman-and-master",
       licenseSummary:
-        "Washington licenses electricians individually through L&I: General Journey Level Electrician (01), then Master Electrician, a genuine two-tier ladder that replaces the prior certificate at each step. The business separately needs an Electrical Contractor license.",
+        "Washington licenses electricians individually through L&I: General Journey Level Electrician (01), then Master Electrician, a two-tier ladder where each certificate replaces the one before. Since July 1, 2023 the way into (01) is a state-registered electrical apprenticeship. The business separately needs an Electrical Contractor license.",
       licenseSteps: [
-        { title: "Electrical trainee", detail: "Register with L&I as a trainee and work under a certified electrician's direct supervision while logging hours." },
-        { title: "General Journey Level Electrician (01)", detail: "After the required hours (or a narrower specialty certification), pass L&I's journey-level exam. This individual certification is what lets you perform electrical work on your own." },
-        { title: "Master Electrician", detail: "After additional journey-level experience, pass L&I's master exam. This certification replaces the journey-level certificate and is required to supervise electrical work or obtain an Electrical Contractor license." },
-        { title: "Electrical contractor (optional, business)", detail: "Running your own electrical business needs a separate L&I Electrical Contractor license, which requires a Master Electrician as the business's certified supervisor." },
+        { title: "Registered electrical apprenticeship", detail: "Join a state-registered (01) electrical apprenticeship and get an L&I electrical training certificate. Washington moved to an apprenticeship-only path to (01) on July 1, 2023; logging trainee hours outside an apprenticeship was allowed only for trainees with experience from before that date, and only until July 1, 2026." },
+        { title: "General Journey Level Electrician (01)", detail: "Finish the apprenticeship's work and classroom requirements, then pass L&I's (01) exam. Narrower specialty certificates, such as residential, have their own requirements. This individual certification is what lets you perform electrical work on your own." },
+        { title: "Master Electrician", detail: "After at least four years working as a certified (01) electrician, pass L&I's master exam. This certification replaces the journey-level certificate and qualifies you to be the administrator an electrical contracting business must name." },
+        { title: "Electrical contractor (optional, business)", detail: "Running your own electrical business needs a separate L&I Electrical Contractor license, and the business must name an administrator who holds a master electrician or electrical administrator certificate." },
       ],
       licenseAgency: WA_LNI_ELEC,
       training: [national("IBEW apprenticeship (Local 46, Seattle / Local 76, Vancouver)", "ibew-electrician-apprenticeship", "Joint apprenticeship training for electricians through Washington IBEW locals.")],
@@ -173,10 +172,10 @@ export const WASHINGTON: StateGuide = {
       outlook: ol([390, 420, 7, 40]),
       stateLicense: "worker-certification",
       licenseSummary:
-        "Washington licenses elevator mechanics individually through L&I across nine numbered license categories: Category 01 is the general license, 02 through 08 cover specialty and limited scopes, 09 is temporary and 10 is for emergency callouts. The business separately needs an Elevator Contractor license, layered on top of baseline contractor registration.",
+        "Washington licenses elevator mechanics individually through L&I across ten numbered license categories: Category 01 is the general license, 02 through 08 cover specialty and limited scopes, 09 is temporary and 10 is for emergency callouts. The business separately needs an Elevator Contractor license, layered on top of baseline contractor registration.",
       licenseSteps: [
         { title: "Elevator apprentice", detail: "Register with L&I and complete a registered elevator mechanic apprenticeship, typically 6,000 hours." },
-        { title: "Elevator Mechanic, Category 01 (general) or a specialty category (02-08)", detail: "Pass L&I's exam for the general license or a narrower specialty (such as limited to a single manufacturer's equipment)." },
+        { title: "Elevator Mechanic, Category 01 (general) or a specialty category (02-08)", detail: "Pass L&I's exam for the general license or a narrower specialty (such as limited to a single manufacturer's equipment). Graduates of a Washington-registered elevator apprenticeship are licensed without the exam." },
         { title: "Elevator contractor (optional, business)", detail: "Running your own elevator business needs a separate L&I Elevator Contractor license, layered on top of standard contractor registration." },
       ],
       licenseAgency: WA_LNI_ELEVATOR,

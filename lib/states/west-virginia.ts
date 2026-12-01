@@ -1,19 +1,18 @@
-// West Virginia state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is West Virginia-specific and sourced.
+// West Virginia state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is West Virginia-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, UA_669, NEIEP, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";
 
 const S = "West Virginia";
 
-const CONTRACTOR_LICENSE: SourceRef = { label: "WV Division of Labor, Contractor License FAQ and classifications", url: "https://labor.wv.gov/Licensing/Contractor_License/Pages/contractor-faq.aspx" };
+const CONTRACTOR_LICENSE: SourceRef = { label: "WV Division of Labor, Contractor License FAQ and classifications", url: "https://labor.wv.gov/licensing/licensing-links" };
 const CONTRACTOR_STATUTE: SourceRef = { label: "W. Va. Code §30-42-5 and §30-42-6, contractor license classifications and exemptions", url: "https://code.wvlegislature.gov/30-42-5/" };
-const FIRE_MARSHAL_ELECTRICAL: SourceRef = { label: "WV State Fire Marshal's Office, electrical licensing (W. Va. Code Article 29-3B)", url: "https://firemarshal.wv.gov/Divisions/Fire%20Services/Pages/Electrical-Licensing.aspx" };
-const LABOR_PLUMBER: SourceRef = { label: "WV Division of Labor, Plumber Certification FAQ", url: "https://labor.wv.gov/Licensing/Plumber_License/Pages/plumber-faq.aspx" };
-const LABOR_HVAC: SourceRef = { label: "WV Division of Labor, HVAC Technician Certification FAQ", url: "https://labor.wv.gov/Licensing/HVAC/Pages/hvac-faq.aspx" };
+const FIRE_MARSHAL_ELECTRICAL: SourceRef = { label: "WV State Fire Marshal's Office, electrical licensing (W. Va. Code Article 29-3B)", url: "https://firemarshal.wv.gov/regulatory-and-licensing-division" };
+const LABOR_PLUMBER: SourceRef = { label: "WV Division of Labor, Plumber Certification FAQ", url: "https://labor.wv.gov/licensing/licensing-links" };
+const LABOR_HVAC: SourceRef = { label: "WV Division of Labor, HVAC Technician Certification FAQ", url: "https://labor.wv.gov/licensing/licensing-links" };
 const ELEVATOR_CODE: SourceRef = { label: "W. Va. Code Article 21-3C, Elevator Safety Act", url: "https://code.wvlegislature.gov/21-3C-10a/" };
-const FIRE_MARSHAL_SPRINKLER: SourceRef = { label: "WV State Fire Marshal's Office, Supervision of Fire Protection Workers (W. Va. Code Article 29-3D)", url: "https://firemarshal.wv.gov/Divisions/Fire%20Services/Pages/Supervision-of-Fire-Protection-Workers.aspx" };
+const FIRE_MARSHAL_SPRINKLER: SourceRef = { label: "WV State Fire Marshal's Office, Supervision of Fire Protection Workers (W. Va. Code Article 29-3D)", url: "https://firemarshal.wv.gov/regulatory-and-licensing-division" };
 const WV_INVESTS: SourceRef = { label: "W. Va. Code §18C-9-3, WV Invests Grant", url: "https://code.wvlegislature.gov/18C-9-3/" };
 const SIMULATED_WORKPLACE: SourceRef = { label: "West Virginia Department of Education, Simulated Workplace", url: "https://wvde.us/simulated-workplace/" };
 const WV_JUMPSTART: SourceRef = { label: "wvjumpstart.gov, registered apprenticeship sponsors in West Virginia", url: "https://wvjumpstart.gov/what-is-jumpstart/blog/six-apprenticeship-programs-in-west-virginia-to-help-build-your-career-in-the-skilled-trades" };

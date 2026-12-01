@@ -1,6 +1,5 @@
-// Alaska state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is Alaska-specific and sourced.
+// Alaska state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is Alaska-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, UA_669, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";
@@ -11,7 +10,7 @@ const AK_CBPL: SourceRef = { label: "Alaska Division of Corporations, Business a
 const AK_COF: SourceRef = { label: "Alaska Dept. of Labor, Mechanical Inspection Section, Certificates of Fitness", url: "https://labor.alaska.gov/lss/mihome.htm" };
 const AK_ELEC_ADMIN: SourceRef = { label: "Alaska CBPL, Electrical Administrator license", url: "https://www.commerce.alaska.gov/web/cbpl/ProfessionalLicensing/ElectricalAdministrators.aspx" };
 const AK_MECH_ADMIN: SourceRef = { label: "Alaska CBPL, Mechanical Administrator license", url: "https://www.commerce.alaska.gov/web/cbpl/ProfessionalLicensing/MechanicalAdministrators.aspx" };
-const AK_FIRE: SourceRef = { label: "Alaska Division of Fire and Life Safety, Fire System Permits", url: "https://dps.alaska.gov/Fire/LSIB/fspermits" };
+const AK_FIRE: SourceRef = { label: "13 AAC 50.035, Alaska fire-system permits for water-based sprinkler systems", url: "https://www.law.cornell.edu/regulations/alaska/13-AAC-50.035" };
 const AK_NO_LICENSE: SourceRef = { label: "Alaska CBPL, who needs a construction contractor license", url: "https://www.commerce.alaska.gov/web/cbpl/ProfessionalLicensing/ConstructionContractors/ConstructionContractorsFAQs.aspx" };
 const AK_APPRENTICE: SourceRef = { label: "Alaska Dept. of Labor, Apprenticeship Office / Alaska Workforce Investment Board", url: "https://awib.alaska.gov/apprentice/" };
 const AK_WORKS: SourceRef = { label: "Alaska Works Partnership, Hands-On Trades Training (youth pre-apprenticeship)", url: "https://alaskaworks.org" };
@@ -88,8 +87,9 @@ export const ALASKA: StateGuide = {
       licenseSummary:
         "Alaska splits electrician licensing across two agencies for two different purposes: the Dept. of Labor's Mechanical Inspection Section issues the individual Journeyman Certificate of Fitness needed to actually perform electrical code work, and CBPL separately issues an Electrical Administrator license, held by a specific individual, needed to supervise or qualify an electrical contracting business. The Administrator license doesn't authorize code work on its own.",
       licenseSteps: [
-        { title: "Electrician Trainee Certificate of Fitness", detail: "Register with the Mechanical Inspection Section as a trainee and work under a journeyman's supervision while logging hours toward the 8,000 needed for journeyman." },
-        { title: "Electrician Journeyman Certificate of Fitness", detail: "After the required hours, pass the state exam. This individual COF, not the Administrator license, is what lets you perform NEC-regulated electrical work." },
+        { title: "Electrician Trainee Certificate of Fitness", detail: "Register with the Mechanical Inspection Section as a trainee and work under a journeyman's supervision; hours worked in Alaska without a trainee COF don't count. Most people log their hours inside a registered apprenticeship." },
+        { title: "Residential Wireman Certificate of Fitness (optional)", detail: "After 4,000 hours, pass the state exam to work as a journeyman on residential jobs only (on commercial sites you still count as a trainee)." },
+        { title: "Electrician Journeyman Certificate of Fitness", detail: "After 8,000 hours, at least 6,000 of them commercial or industrial, pass the state exam. This individual COF, not the Administrator license, is what lets you perform NEC-regulated electrical work." },
         { title: "Electrical Administrator license (for a business)", detail: "Running your own electrical contracting business needs this separate, individually-held CBPL license (categories include Unlimited Commercial Wiring and Residential Wiring), which requires several years of journeyman experience to qualify for but cannot itself be used to perform code work." },
       ],
       licenseAgency: AK_COF,
@@ -265,10 +265,12 @@ export const ALASKA: StateGuide = {
     t("sprinkler-fitter", {
       stateLicense: "contractor",
       licenseSummary:
-        "Fire sprinkler work in Alaska is dual-regulated: a business needs a CBPL Construction Contractor registration with the fire-system endorsement before the Division of Fire and Life Safety will issue the matching fire-system permit classification, and the person responsible for system design needs NICET certification (NICET III for the broadest, Class IIIA classification). No standalone individual \"fitter\" license was confirmed beyond this.",
+        "Fire sprinkler work in Alaska runs through the Division of Fire and Life Safety, which issues fire-system permits to individuals by class: IIA (maintenance and testing), IIB (installation, maintenance and testing), IIC (design and installation) and IIC-DO (design only), each tied to NICET certification and years of experience. A sprinkler company must employ enough permit holders to directly oversee its work, and like any construction business it registers with CBPL. Fitters working under a permit holder need no permit of their own.",
       licenseSteps: [
-        { title: "No standalone individual fitter license confirmed", detail: "Alaska's fire-system classifications (Class IIA for maintenance and testing, Class IIIA for design) key off NICET certification for the person in a supervisory design role, rather than a separate state fitter license; most hands-on fitters train through a union apprenticeship." },
-        { title: "Fire protection contractor (business)", detail: "Running a fire sprinkler business needs a CBPL Construction Contractor registration with the fire-system endorsement, plus the matching Division of Fire and Life Safety fire-system permit classification." },
+        { title: "Fitter (no individual permit needed)", detail: "Hands-on fitters can work under the direct oversight of a company's permit holder; most train through a union apprenticeship such as UA Local 669's." },
+        { title: "Fire-system permit, Class IIA or IIB", detail: "With 2 years of experience and NICET Level II certification, apply to the state fire marshal for a IIA (maintenance and testing) or IIB (installation, maintenance and testing) permit." },
+        { title: "Fire-system permit, Class IIC or IIC-DO", detail: "With 5 years of experience and NICET Level III in automatic sprinkler systems, qualify for IIC (design and installation) or IIC-DO (design only)." },
+        { title: "Fire protection contractor (business)", detail: "Running a fire sprinkler business needs a CBPL Construction Contractor registration and at least one employee holding the fire-system permit class that matches the work." },
       ],
       licenseAgency: AK_FIRE,
       training: [UA_669],

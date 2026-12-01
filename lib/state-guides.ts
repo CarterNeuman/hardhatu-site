@@ -1386,7 +1386,7 @@ export const GEORGIA: StateGuide = {
     { label: "Technical College System of Georgia, HOPE Career Grant programs", url: "https://www.tcsg.edu/free-tuition/" },
     {
       label: "Georgia Student Finance Commission, Dual Enrollment regulations 2026-27",
-      url: "https://gsfc.georgia.gov/document/document/2027-dual-enrollment/download",
+      url: "https://www.gafutures.org/hope-state-aid-programs/scholarships-grants/dual-enrollment/funding-and-award-amounts/",
     },
     { label: "BEA Regional Price Parities by state, 2024", url: "https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area" },
   ],
@@ -1394,13 +1394,13 @@ export const GEORGIA: StateGuide = {
 
 // PUBLISHED guides: everything on the live site (index, sitemap, nav, quizzes,
 // Action Plan, ROI page, counselor hub) reads STATE_GUIDES, so only these show.
-export const STATE_GUIDES: StateGuide[] = [GEORGIA];
+export const STATE_GUIDES: StateGuide[] = [GEORGIA, FLORIDA, ALABAMA, SOUTH_CAROLINA, NORTH_CAROLINA, TENNESSEE, MISSISSIPPI, LOUISIANA, ARKANSAS, KENTUCKY, VIRGINIA, WEST_VIRGINIA, TEXAS, OKLAHOMA, MISSOURI, KANSAS, NEW_MEXICO, COLORADO, NEBRASKA, IOWA, NORTH_DAKOTA, SOUTH_DAKOTA, MINNESOTA, WISCONSIN, ILLINOIS, MICHIGAN, INDIANA, OHIO, PENNSYLVANIA, MARYLAND, DELAWARE, NEW_JERSEY, CONNECTICUT, MASSACHUSETTS, RHODE_ISLAND, MAINE, NEW_HAMPSHIRE, VERMONT, NEW_YORK, MONTANA, IDAHO, WYOMING, UTAH, NEVADA, ARIZONA, CALIFORNIA, OREGON, WASHINGTON, ALASKA, HAWAII];
 
 // HIDDEN guides: fully researched, not launched. They don't exist on the live
 // site (404). Set SHOW_HIDDEN_STATES=1 (local dev or a Vercel preview) to
 // render /states/<slug> for review; they stay out of every list and the
 // sitemap and are marked noindex. To launch one, move it into STATE_GUIDES.
-export const HIDDEN_STATE_GUIDES: StateGuide[] = [FLORIDA, ALABAMA, SOUTH_CAROLINA, NORTH_CAROLINA, TENNESSEE, MISSISSIPPI, LOUISIANA, ARKANSAS, KENTUCKY, VIRGINIA, WEST_VIRGINIA, TEXAS, OKLAHOMA, MISSOURI, KANSAS, NEW_MEXICO, COLORADO, NEBRASKA, IOWA, NORTH_DAKOTA, SOUTH_DAKOTA, MINNESOTA, WISCONSIN, ILLINOIS, MICHIGAN, INDIANA, OHIO, PENNSYLVANIA, MARYLAND, DELAWARE, NEW_JERSEY, CONNECTICUT, MASSACHUSETTS, RHODE_ISLAND, MAINE, NEW_HAMPSHIRE, VERMONT, NEW_YORK, MONTANA, IDAHO, WYOMING, UTAH, NEVADA, ARIZONA, CALIFORNIA, OREGON, WASHINGTON, ALASKA, HAWAII];
+export const HIDDEN_STATE_GUIDES: StateGuide[] = [];
 
 export const SHOW_HIDDEN_STATES = process.env.SHOW_HIDDEN_STATES === "1";
 

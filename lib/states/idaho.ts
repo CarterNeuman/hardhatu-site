@@ -1,6 +1,5 @@
-// Idaho state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is Idaho-specific and sourced.
+// Idaho state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is Idaho-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";
@@ -14,7 +13,7 @@ const ID_ELEVATOR: SourceRef = { label: "Idaho DOPL, Elevator Program", url: "ht
 const ID_SPRINKLER: SourceRef = { label: "Idaho Dept. of Insurance, State Fire Marshal: Fire Protection Sprinkler Fitters License (voluntary) and Sprinkler Contractor License (mandatory)", url: "https://doi.idaho.gov/?p=1469" };
 const ID_CONTRACTOR: SourceRef = { label: "Idaho Contractor Registration Act, administered by DOPL", url: "https://dopl.idaho.gov/con/con-faq/" };
 const ID_NO_LICENSE: SourceRef = { label: "Harbor Compliance, 50-State Construction Licensing Compliance Guide: Idaho", url: "https://harborcompliance.com/information/idaho-construction-license" };
-const ID_ADVANCED_OPPS: SourceRef = { label: "Idaho State Dept. of Education, Advanced Opportunities program", url: "https://nextsteps.idaho.gov/financial-aid-hub/advanced-opportunities-grades-7-12" };
+const ID_ADVANCED_OPPS: SourceRef = { label: "Idaho State Dept. of Education, Advanced Opportunities program", url: "https://www.sde.idaho.gov/about-us/departments/student-engagement/advanced-opportunities/advanced-opportunities-public-school/" };
 
 const t = (slug: TradeSlug, s: Spec) => trade(slug, S, s);
 const idRegistration = (what: string) =>
@@ -42,7 +41,7 @@ export const IDAHO: StateGuide = {
     "Plumbers and HVAC technicians follow a journeyman-then-contractor ladder with no separate master tier; electricians go further, adding a Master Electrician tier before the Electrical Contractor business license.",
     "Idaho has no statewide license for general contractors, carpenters, roofers or most other trades on this page; instead, any contractor or subcontractor taking on a job of $2,000 or more must register with the Idaho Contractors Board.",
   ],
-  costMarker: { label: "Idaho Advanced Opportunities", value: "$4,125", note: "every Idaho public-school student in grades 7-12 gets this much to spend on dual-credit college courses, overload courses, exams and workforce training, which can include trade certifications, often making a dual-credit trades course nearly free" },
+  costMarker: { label: "Idaho Advanced Opportunities", value: "$4,625", note: "every Idaho public-school student in grades 7-12 gets this much to spend on dual-credit college courses, overload courses, exams and workforce training, which can include trade certifications, often making a dual-credit trades course nearly free" },
   licensingOverview:
     "Idaho licenses electricians, plumbers and HVAC technicians statewide through the Division of Occupational and Professional Licenses (DOPL), and all three require registration or a license at every level, starting with the apprentice. Electricians progress from Apprentice to Journeyman to Master, with a separate Electrical Contractor business license; plumbers progress from Apprentice to Journeyman, and a Plumbing Contractor license is available to an individual journeyman with enough experience rather than requiring a separate master tier; HVAC technicians follow the same shape, with Apprentice, Journeyman and Contractor levels (plus parallel specialty tracks for narrower HVAC work). Elevator work is licensed statewide too, through DOPL's Elevator Program, which certifies elevator mechanics by equipment type (traction and roped hydraulic elevators, hydraulic elevators, moving walks and escalators, and platform, material and dumbwaiter lifts). Fire sprinkler work is different: Idaho requires a Fire Protection Sprinkler Contractor License for the business, issued by the Dept. of Insurance's State Fire Marshal, but the individual Fitter's license is voluntary, not mandatory, for the person actually doing the installation. Idaho has no statewide license for general contractors, carpenters, roofers, masons or most other trades on this page; instead, the Idaho Contractor Registration Act requires any contractor or subcontractor working on a job of $2,000 or more to register with the Idaho Contractors Board, with no competency exam and no state surety bond required.",
   overtimeNote:
@@ -302,7 +301,7 @@ export const IDAHO: StateGuide = {
   highSchool: [
     {
       title: "Advanced Opportunities",
-      detail: "Every Idaho public-school student in grades 7-12 gets $4,125 to spend on dual-credit college courses, overload courses, exams and workforce training, which can include trade certifications; most dual-credit courses cost just $75 per credit, so this allotment covers many of them outright.",
+      detail: "Every Idaho public-school student in grades 7-12 gets $4,625 to spend on dual-credit college courses, overload courses, exams and workforce training, which can include trade certifications; most dual-credit courses cost just $75 per credit, so this allotment covers many of them outright.",
       source: ID_ADVANCED_OPPS,
     },
   ],

@@ -1,6 +1,5 @@
-// Minnesota state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is Minnesota-specific and sourced.
+// Minnesota state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is Minnesota-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";

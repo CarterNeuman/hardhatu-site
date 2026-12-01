@@ -1,6 +1,5 @@
-// Illinois state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is Illinois-specific and sourced.
+// Illinois state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is Illinois-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";
@@ -22,7 +21,7 @@ const IBEW_134: TrainingOption = {
   kind: "union",
   where: "Alsip (Chicago metro)",
   detail: "A 5-year Construction Electrician apprenticeship combining classroom instruction with on-the-job training under union electrical contractors, trained at the IBEW-NECA Technical Institute in Alsip.",
-  url: "https://explore.skillup.org/all/training/ibew-local-union-no-134/construction-electrician-apprenticeship",
+  url: "https://www.ejatt.com/",
   programSlug: "ibew-neca-electrical-apprenticeship",
 };
 const UA_130: TrainingOption = {
@@ -38,7 +37,7 @@ const ABC_ILLINOIS: TrainingOption = {
   kind: "open-shop",
   where: "Statewide",
   detail: "Registered apprenticeship and craft-training programs, including carpentry and laborer tracks, through the ABC Illinois Training Trust.",
-  url: "https://abcil.org/mission",
+  url: "https://abcil.org/apprenticeship-1",
 };
 const ILLINOIS_WORKS: TrainingOption = {
   name: "Illinois Works Pre-Apprenticeship Program",

@@ -1,6 +1,5 @@
-// Michigan state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is Michigan-specific and sourced.
+// Michigan state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is Michigan-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";
@@ -45,7 +44,7 @@ const ABC_GREATER_MICHIGAN: TrainingOption = {
   kind: "open-shop",
   where: "West Michigan",
   detail: "Open-shop craft-training programs run through ABC's Education and Workforce Development programming for member-employer staff.",
-  url: "https://abcwmc.org/Education-Workforce-Development",
+  url: "https://abcwmc.org/",
 };
 
 const t = (slug: TradeSlug, s: Spec) => trade(slug, S, s);

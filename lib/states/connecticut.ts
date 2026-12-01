@@ -1,6 +1,5 @@
-// Connecticut state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is Connecticut-specific and sourced.
+// Connecticut state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is Connecticut-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";
@@ -18,7 +17,7 @@ const CT_CRANE: SourceRef = { label: "Connecticut Dept. of Administrative Servic
 const CT_TRADES_OVERVIEW: SourceRef = { label: "Connecticut Dept. of Consumer Protection, What Other License or Registration Does My Contractor Need?", url: "https://portal.ct.gov/dcp/occupational-and-professional-division/occupational--profess/what-other-license-or-registration-does-my-contractor-need" };
 const CT_SHEET_METAL: SourceRef = { label: "Connecticut Dept. of Consumer Protection, Sheet Metal Licenses and Scope of Work", url: "https://portal.ct.gov/DCP/Occupational-and-Professional-Division/Occupational--Profess/Sheet-Metal-Licenses-and-Scope-of-Work" };
 const CT_HOME_IMPROVEMENT: SourceRef = { label: "Connecticut Dept. of Consumer Protection, Home Improvement Contractor Application (Conn. Gen. Stat. Chapter 400)", url: "https://portal.ct.gov/dcp/license-services-division/all-license-applications/home-improvement-contractor-application" };
-const CT_PACT: SourceRef = { label: "Connecticut Pledge to Advance Connecticut (PACT)", url: "https://qvcc.ctstate.edu/PACT" };
+const CT_PACT: SourceRef = { label: "Connecticut Pledge to Advance Connecticut (PACT)", url: "https://ctstate.edu/" };
 const CT_APPRENTICESHIP: SourceRef = { label: "Connecticut Dept. of Labor, Office of Apprenticeship Training", url: "https://portal.ct.gov/dol/divisions/apprenticeships" };
 
 const IBEW_35: TrainingOption = {

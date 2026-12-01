@@ -288,11 +288,13 @@ function buildColumns({
       title: "By state",
       icon: "state",
       links: [
-        ...(recommendedState && !stateGuides.some((g) => g.slug === recommendedState.slug)
+        // All 50 guides are live, so the menu links the index rather than
+        // listing every state. A detected state (location logic) still gets
+        // its own shortcut, but only if that guide is published.
+        ...(recommendedState && stateGuides.some((g) => g.slug === recommendedState.slug)
           ? [{ href: `/states/${recommendedState.slug}`, label: `${recommendedState.name} field guide`, note: "Your state, based on where you're browsing from" }]
           : []),
-        ...stateGuides.map((g) => ({ href: `/states/${g.slug}`, label: `${g.name} field guide`, note: "Local pay, licensing and ways in" })),
-        { href: "/states", label: "All state guides", note: "More states on the way" },
+        { href: "/states", label: "All state guides", note: "Pay, licensing and training in all 50 states" },
         { href: "/student-loan-roi", label: "Trade pay in every state", note: "Part of College vs. Trades" },
       ],
     },

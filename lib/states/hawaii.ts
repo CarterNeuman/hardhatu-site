@@ -1,6 +1,5 @@
-// Hawaii state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is Hawaii-specific and sourced. This is the 50th and
+// Hawaii state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is Hawaii-specific and sourced. This is the 50th and
 // final state file in the rollout.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
@@ -38,14 +37,14 @@ export const HAWAII: StateGuide = {
     "A field guide to 25 construction trades in Hawaii: what they pay here, which ones need a license, and the real, local ways in. Built for school counselors, CTE teachers, parents and students.",
   quickTakeaways: [
     "These trades employ roughly 32,600 people in Hawaii, with carpenters (about 8,320) the largest trade, laborers (about 5,940) a distant second.",
-    "Hawaii requires a contractor license for construction work over just $1,500 (labor and materials combined), one of the lowest thresholds of any state on this site.",
+    "Hawaii requires a contractor license for any construction job over $1,500 (labor and materials combined), and for any job that needs a building permit, whatever its size.",
     "Electricians and plumbers are each licensed by a dedicated Board of Electricians and Plumbers, separate from the Contractors License Board that licenses every other trade's business: a real individual Journey Worker -> Supervising (master) ladder for both trades, on top of the business-level C-13 or C-37 classification.",
     "Solar installer is projected to grow 39% in Hawaii, by far the fastest of any trade on this page and no surprise given the state's rooftop-solar adoption; Hawaii also has its own dedicated solar contractor classifications (C-60, C-61 and its sub-specialties for hot water and heating/cooling systems), on top of the C-13 Electrical license that PV wiring itself still requires.",
-    "Hawaii is the only state built so far with a dedicated welding contractor classification (C-56), a genuinely distinctive shape, though individual welders working as employees still need no license of their own.",
+    "Hawaii has a dedicated welding contractor classification (C-56), so a welding business needs a CLB license, though individual welders working as employees still need no license of their own.",
   ],
   costMarker: { label: "BIA Hawaii's PACT program", value: "$0", note: "the Building Industry Association of Hawaii's Pre-Apprenticeship Construction Training (PACT) is a tuition-free, roughly six-week program in carpentry, plumbing, HVAC, electrical and masonry, open to newcomers and career changers statewide" },
   licensingOverview:
-    "Hawaii's Contractors License Board (CLB) licenses nearly every trade's business under an A (General Engineering), B (General Building) or C (Specialty) classification, roughly 42 C-classifications in all, for any construction work over $1,500 — one of the lowest licensing thresholds in the country. Electricians and plumbers are the exception: a separate Board of Electricians and Plumbers licenses each trade individually, with a real Journey Worker -> Supervising (master) ladder, on top of the C-13 or C-37 business classification a contracting company also needs. Elevator mechanics are licensed individually too, by a third dedicated board, the Elevator Mechanics Licensing Board, though with only one tier (no separate master level). Fire sprinkler work runs through the CLB's C-20/C-20a classifications plus a State Fire Council testing certification for the person responsible for system testing.",
+    "Hawaii's Contractors License Board (CLB) licenses nearly every trade's business under an A (General Engineering), B (General Building) or C (Specialty) classification, roughly 42 C-classifications in all, for any construction job over $1,500 or any job that needs a building permit. Electricians and plumbers are the exception: a separate Board of Electricians and Plumbers licenses each trade individually, with a real Journey Worker -> Supervising (master) ladder, on top of the C-13 or C-37 business classification a contracting company also needs. Elevator mechanics are licensed individually too, by a third dedicated board, the Elevator Mechanics Licensing Board, though with only one tier (no separate master level). Fire sprinkler work runs through the CLB's C-20/C-20a classifications plus a State Fire Council testing certification for the person responsible for system testing.",
   overtimeNote:
     "Most of these jobs pay by the hour, and federal law requires time-and-a-half for hourly workers past 40 hours in a week. Overtime is common across these trades, and the pay figures on this page leave it out, so many workers earn more than shown. How much depends on the employer, the season and the project.",
   overtimeSource: { label: "U.S. Department of Labor, overtime pay under the Fair Labor Standards Act", url: "https://www.dol.gov/agencies/whd/overtime" },
@@ -108,7 +107,7 @@ export const HAWAII: StateGuide = {
       outlook: ol([670, 680, 2, 70]),
       stateLicense: "contractor",
       licenseSummary:
-        "Hawaii is the only state built so far with a business-level classification dedicated specifically to welding, CLB's C-56 Welding Contractor. A welder working as an employee still needs no individual license; employers hire on welding tests and certifications, most often from the American Welding Society (AWS).",
+        "Hawaii licenses welding businesses under CLB's C-56 Welding Contractor classification. A welder working as an employee still needs no individual license; employers hire on welding tests and certifications, most often from the American Welding Society (AWS).",
       licenseAgency: hiClass("C-56", "Welding Contractor"),
       businessNote: hiBusinessNote,
       training: [LEARN_ON_JOB("Welding shops and fabricators")],

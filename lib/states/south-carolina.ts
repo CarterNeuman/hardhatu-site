@@ -1,6 +1,5 @@
-// South Carolina state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is South Carolina-specific and sourced.
+// South Carolina state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is South Carolina-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, NEIEP, UA_669, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";
@@ -29,7 +28,7 @@ const MASC: SourceRef = {
   label: "ServiceTitan, SC electrician training (MASC journeyman and master certification)",
   url: "https://servicetitan.com/blog/electrician-schools-in-south-carolina",
 };
-const WINS: SourceRef = { label: "SC Technical College System, SC WINS / Workforce Scholarships", url: "https://sctechsystem.edu/students/sc-workforce-scholarships-for-the-future.html" };
+const WINS: SourceRef = { label: "SC Technical College System, SC WINS / Workforce Scholarships", url: "https://sctechsystem.edu/sc-wins/" };
 
 const TECH: TrainingOption = {
   name: "SC Technical College System (16 colleges)",

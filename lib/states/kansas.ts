@@ -1,6 +1,5 @@
-// Kansas state guide. HIDDEN until launch (see HIDDEN_STATE_GUIDES in
-// lib/state-guides.ts). State-neutral trade text comes from trade-base.ts;
-// everything here is Kansas-specific and sourced.
+// Kansas state guide (published).
+// State-neutral trade text comes from trade-base.ts; everything here is Kansas-specific and sourced.
 
 import type { SourceRef, StateGuide, TrainingOption } from "@/lib/state-guides";
 import { trade, ol, LEARN_ON_JOB, UA_669, NEIEP, national, type Spec, type TradeSlug } from "@/lib/states/trade-base";
@@ -15,7 +14,7 @@ const HB2588: SourceRef = { label: "Kansas Legislature, HB 2588 (2026 statewide 
 const MABCD_CERTS: SourceRef = { label: "Wichita/Sedgwick County MABCD, master and journeyman trade certificates", url: "https://www.sedgwick.gov/mabcd/master-journeyman-trade-certificates/" };
 const MABCD_CONTRACTORS: SourceRef = { label: "Wichita/Sedgwick County MABCD, contractor licensing", url: "https://sedgwickcounty.org/mabcd/contractor-licensing" };
 const JOCO: SourceRef = { label: "Johnson County, contractor license types", url: "https://www.jocogov.org/department/contractor-licensing/new-license-license-types" };
-const ROOFING: SourceRef = { label: "Kansas Attorney General, roofing contractor registration", url: "https://ag.ks.gov/licensing/roofing-registration" };
+const ROOFING: SourceRef = { label: "Kansas Attorney General, roofing contractor registration", url: "https://www.ag.ks.gov/divisions/civil/licensing-inspections/roofing-registration" };
 const ROOFING_LAW: SourceRef = { label: "K.S.A. 50-6,122, Kansas Roofing Registration Act definitions (includes waterproofing)", url: "https://ksrevisor.gov/statutes/chapters/ch50/050_006_0122.html" };
 const ELEVATOR: SourceRef = { label: "Kansas State Fire Marshal, elevators (mechanic and contractor licenses)", url: "https://firemarshal.ks.gov/357/Elevators" };
 const ELEVATOR_LAW: SourceRef = { label: "K.S.A. 44-1807, Kansas elevator mechanic license qualifications", url: "https://ksrevisor.gov/statutes/chapters/ch44/044_018_0007.html" };
@@ -25,7 +24,7 @@ const PROMISE: SourceRef = { label: "Kansas Board of Regents, Kansas Promise Sch
 const YOUTH_APPRENTICESHIP: SourceRef = { label: "Kansas Department of Commerce, youth apprenticeship expansion (May 2026)", url: "https://www.kansascommerce.gov/2026/05/apprenticeship-office-awarded-funding-to-expand-youth-opportunities/" };
 const TAX_CREDIT: SourceRef = { label: "Kansas Department of Revenue, apprenticeship tax credit", url: "https://ksrevenue.gov/prtaxcredits-apprenticeship.html" };
 const KS_APPRENTICESHIP: SourceRef = { label: "Kansas Office of Registered Apprenticeship", url: "https://kansascommerce.gov/workforce/kansasregisteredapprenticeship" };
-const AOK: SourceRef = { label: "Kansas Board of Regents, Accelerating Opportunity: Kansas (AO-K)", url: "https://kansasregents.org/workforce_development/accelerating-opportunity-kansas" };
+const AOK: SourceRef = { label: "Kansas Board of Regents, Accelerating Opportunity: Kansas (AO-K)", url: "https://kansasregents.gov/workforce_development/adult-education/accelerating-opportunity-kansas" };
 
 const KS_COLLEGES: TrainingOption = {
   name: "Kansas technical and community colleges",
