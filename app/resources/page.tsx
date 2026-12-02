@@ -98,6 +98,15 @@ export default function ResourcesIndexPage() {
       pin: "clay",
       rotate: "-1.4deg",
     },
+    {
+      href: "/for-parents",
+      kind: "lesson",
+      title: "For Parents",
+      description: "Is construction a real option for my teen? Pay in your state, the ways in, and the red flags to watch for.",
+      count: "High school families",
+      pin: "amber",
+      rotate: "0.9deg",
+    },
   ];
 
   return (

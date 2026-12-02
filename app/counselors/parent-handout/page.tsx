@@ -76,6 +76,11 @@ export default function ParentHandoutPage() {
           </li>
         </ol>
 
+        <p className="mt-6 leading-relaxed text-ink">
+          More for parents, including the questions families ask most and warning signs to check before signing up for any program:{" "}
+          <strong>breakgroundu.com/for-parents</strong>
+        </p>
+
         <p className="mt-8 border-t border-hairline pt-4 text-sm text-steel">
           BreakGroundU is a free construction careers guide with no ads. Pay figures come from the U.S. Bureau of Labor Statistics;
           licensing and training details come from state agencies. Questions: contact@breakgroundu.com

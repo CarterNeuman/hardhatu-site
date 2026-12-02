@@ -5,6 +5,7 @@ import { FOUNDATION_COURSE, CTE_PATHWAYS, type CounselorPathway } from "@/lib/co
 import { STATE_GUIDES } from "@/lib/state-guides";
 import { PrintButton } from "@/components/PrintButton";
 import { SchoolLinkMaker } from "@/components/SchoolLinkMaker";
+import { CopyBox } from "@/components/CopyBox";
 import {
   CounselorStatePicker,
   MyStateGuideLink,
@@ -369,6 +370,37 @@ export default function CounselorsPage() {
             </li>
           ))}
         </ul>
+      </section>
+
+      {/* Families */}
+      <section id="families" aria-labelledby="families-h" className="mt-12 scroll-mt-24 print:hidden">
+        <h2 id="families-h" className="font-display text-2xl font-bold text-ink">
+          For families
+        </h2>
+        <p className="mt-2 max-w-3xl leading-relaxed text-steel">
+          Parents are often the deciding vote. Point them to the parents page: pay in their state, how teens get in, the honest
+          downsides, and the warning signs to check before signing up for any program.
+        </p>
+        <div className="mt-4 grid gap-4 md:grid-cols-[1fr_1.3fr]">
+          <ul className="space-y-3">
+            <li>
+              <Link href="/for-parents" className="group block rounded-lg border border-hairline bg-white p-5 hover:border-navy">
+                <p className="font-semibold text-ink group-hover:text-navy group-hover:underline">Parents page</p>
+                <p className="mt-1 text-sm leading-relaxed text-steel">&ldquo;Is construction a real option for my teenager?&rdquo; answered straight.</p>
+              </Link>
+            </li>
+            <li>
+              <Link href="/counselors/parent-handout" className="group block rounded-lg border border-hairline bg-white p-5 hover:border-navy">
+                <p className="font-semibold text-ink group-hover:text-navy group-hover:underline">Printable parent handout</p>
+                <p className="mt-1 text-sm leading-relaxed text-steel">One page to send home or hand out at a parent night.</p>
+              </Link>
+            </li>
+          </ul>
+          <CopyBox
+            label="A message you can paste into a family email or newsletter"
+            text={"Is construction a good option for your student? Many construction careers start with paid training instead of tuition, and they pay well.\n\nBreakGroundU is a free guide (no ads) that shows what these careers pay in our state, how high schoolers get started, the honest downsides, and what to watch for before signing up for any program:\nhttps://www.breakgroundu.com/for-parents\n\nYour student can also take the free career quiz: https://www.breakgroundu.com/quizzes/find-your-career"}
+          />
+        </div>
       </section>
 
       {/* School link */}
