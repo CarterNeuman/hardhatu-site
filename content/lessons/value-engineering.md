@@ -64,7 +64,7 @@ sections:
       [[concept-first-cost-vs-lifecycle-cost|first cost]], and a substitution
       that looks like a clean win on that one number can still cost the owner
       far more over the life of the building. A team under pressure to hit a
-      savings target might value-engineer a rooftop HVAC system down to a
+      savings target might value-engineer a [[concept-rooftop-unit|rooftop HVAC system]] down to a
       cheaper, lower-efficiency unit, and the number on that line item
       genuinely goes down. What doesn't show up anywhere on that estimate is
       the higher utility bill the owner pays every month, plus an earlier
@@ -72,8 +72,7 @@ sections:
       savings many times over before the building's useful life is through.
 
       That's the real reason a defensible VE study pulls in more than just an
-      estimator's price check. A proposed substitution that touches the building
-      envelope, a structural system, or mechanical equipment needs review from whoever
+      estimator's price check. A proposed substitution that touches the [[concept-building-envelope|building envelope]], a structural system, or mechanical equipment needs review from whoever
       actually understands what that change affects long after construction is
       finished, not just what it costs to install. A substitution that looks fine on
       the estimate can still turn out to be a bad trade once someone actually accounts
@@ -107,7 +106,7 @@ sections:
       contractor, which means a contractor who finds a genuine VE win isn't just
       protecting the owner's budget, they're protecting their own upside too. That
       shared incentive is exactly why VE studies tend to get taken more seriously on
-      GMP projects than on a straightforward lump sum job, where the contractor sees
+      GMP projects than on a straightforward [[concept-lump-sum-contract|lump sum]] job, where the contractor sees
       none of the savings either way.
     quiz:
       question: Why does an approved value engineering substitution still have to go through a formal change order before the contractor can actually build it?
@@ -158,6 +157,9 @@ keyTerms:
   - concept-guaranteed-maximum-price
   - concept-shared-savings-clause
   - concept-first-cost-vs-lifecycle-cost
+  - concept-lump-sum-contract
+  - concept-building-envelope
+  - concept-rooftop-unit
 relatedIds:
   - concept-value-engineering
   - concept-constructability-review
@@ -170,4 +172,7 @@ relatedIds:
   - career-estimator
   - interview-preconstruction-estimating
   - concept-first-cost-vs-lifecycle-cost
+  - concept-lump-sum-contract
+  - concept-building-envelope
+  - concept-rooftop-unit
 ---

@@ -68,7 +68,7 @@ sections:
   - content: >
       A third structure tries to blend the two. Under [[concept-cm-at-risk|CM at Risk]],
       a construction manager gets hired early, during design, purely to
-      provide cost estimating and constructability input, essentially the
+      provide cost estimating and [[concept-constructability-review|constructability]] input, essentially the
       design-build advantage of early contractor involvement, while the owner still
       hires the architect separately, keeping the independent design check
       Design-Build gives up. Once design is far enough along, that same CM converts
@@ -178,6 +178,7 @@ keyTerms:
   - concept-integrated-project-delivery
   - concept-bridging-delivery-method
   - concept-multiple-prime-contracting
+  - concept-constructability-review
 relatedIds:
   - concept-design-bid-build
   - concept-design-build
@@ -190,4 +191,5 @@ relatedIds:
   - concept-multiple-prime-contracting
   - career-owners-representative
   - career-preconstruction-manager
+  - concept-constructability-review
 ---

@@ -9,7 +9,7 @@ sections:
       [[concept-structural-steel-erection|structural steel erection]] on a
       six-story office building downtown. The concrete footings cured days
       ago, but your crew can't just show up and start stacking steel the
-      moment the concrete looks hard. OSHA's steel erection standard requires
+      moment the concrete looks hard. [[concept-osha|OSHA]]'s steel erection standard requires
       the controlling contractor to give your crew written notice that the
       concrete has reached at least 75% of its design compressive strength
       before any erection loads get applied to it, a specific, documented
@@ -166,6 +166,7 @@ keyTerms:
   - concept-structural-bay
   - concept-spud-wrench
   - concept-impact-wrench
+  - concept-osha
 relatedIds:
   - concept-footing
   - concept-bolted-vs-welded-connections
@@ -184,6 +185,7 @@ relatedIds:
   - concept-spud-wrench
   - concept-impact-wrench
   - career-welder
+  - concept-osha
 recommendedIds:
   - concept-footing
   - concept-bolted-vs-welded-connections

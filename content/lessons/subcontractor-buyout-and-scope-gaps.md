@@ -56,8 +56,8 @@ sections:
       locked in before the subcontract itself is fully signed, because the
       schedule can't wait for legal review. A
       [[concept-letter-of-intent|letter of intent]] lets the GC commit to a
-      sub at an agreed price and authorize early work, like mobilization or
-      ordering long-lead materials, while the full contract is still being
+      sub at an agreed price and authorize early work, like [[concept-mobilization|mobilization]] or
+      ordering [[concept-long-lead-item|long-lead]] materials, while the full contract is still being
       drafted. It's useful because it unlocks real progress on a real
       deadline. It's also the easiest moment to miss a scope gap, because the
       document authorizing work is deliberately lighter on detail than the
@@ -75,13 +75,13 @@ sections:
         drafted, which makes it easy to mistake for a finished agreement.
   - content: >
       Catching a gap before it hits the field is mostly discipline, not
-      talent. A buyout scope reconciliation means laying every trade's signed
+      talent. A [[concept-buyout|buyout]] scope reconciliation means laying every trade's signed
       scope side by side against the drawings and specs, looking specifically
       for work that falls outside every sub's scope, or worse, inside two
       subs' scope at once. Done early, it's a spreadsheet problem. Done late,
       it's a foreman standing in front of an unfinished rooftop unit asking
       who's supposed to run the wire, and by then the fix usually means a
-      change order, a frustrated sub, or both.
+      [[concept-change-order|change order]], a frustrated sub, or both.
     quiz:
       question: "What is a buyout scope reconciliation, and when does it do the most good?"
       options:
@@ -124,6 +124,10 @@ keyTerms:
   - concept-flow-down-clause
   - concept-letter-of-intent
   - concept-scope-creep
+  - concept-buyout
+  - concept-mobilization
+  - concept-long-lead-item
+  - concept-change-order
 relatedIds:
   - concept-scope-of-work
   - concept-flow-down-clause
@@ -134,4 +138,8 @@ relatedIds:
   - career-contracts-administrator
   - interview-business
   - career-commercial-manager-construction
+  - concept-buyout
+  - concept-mobilization
+  - concept-long-lead-item
+  - concept-change-order
 ---

@@ -15,12 +15,12 @@ sections:
       for, and underground utility lines, water, sewer, electrical conduit, get roughed
       in and buried while the ground is still open, because discovering a mistake after
       concrete's poured over it means jackhammering apart work everyone already signed
-      off on. Only once the ground is graded to plan does [[concept-footing|footing]]
+      off on. Only once the ground is [[concept-grading|graded]] to plan does [[concept-footing|footing]]
       work start, the below-grade concrete base that spreads the building's weight into
       stable soil.
 
       Before your concrete crew can pour a single footing, [[concept-special-inspection|special inspection]]
-      has to sign off on the rebar placement, an independent inspector confirming the
+      has to sign off on the [[concept-rebar|rebar]] placement, an independent inspector confirming the
       reinforcing steel sits exactly where the structural drawings say it needs to be,
       since once concrete covers it, nobody can verify it again. A superintendent who
       lets a crew pour before that inspection happens, just to save half a day of
@@ -183,6 +183,8 @@ keyTerms:
   - concept-rfi
   - concept-drywall
   - concept-punch-list
+  - concept-rebar
+  - concept-grading
 relatedIds:
   - concept-excavation
   - concept-footing
@@ -224,6 +226,8 @@ relatedIds:
   - career-waterproofing-installer
   - career-plasterer-stucco-mason
   - career-sprinkler-fitter
+  - concept-rebar
+  - concept-grading
 recommendedIds:
   - concept-excavation
   - concept-footing

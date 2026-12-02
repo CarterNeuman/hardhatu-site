@@ -8,7 +8,7 @@ sections:
       this month's numbers. Long before a
       [[concept-change-order|change order]] is ever fully signed, it usually lives for weeks as a
       potential change order, a cost impact that's already been identified,
-      maybe from an RFI answer that revealed extra work nobody planned for,
+      maybe from an [[concept-rfi|RFI]] answer that revealed extra work nobody planned for,
       but that hasn't been priced and formally approved yet. A cost engineer
       tracks every open potential change order in the forecast the moment
       it's identified, not the moment the signature finally happens, because
@@ -31,7 +31,7 @@ sections:
   - content: >
       Here's a genuinely counterintuitive fact worth sitting with: spending
       more than budgeted isn't automatically bad news, and spending less isn't
-      automatically good news. Comparing committed and actual cost against the
+      automatically good news. Comparing [[concept-committed-cost|committed]] and [[concept-actual-cost|actual cost]] against the
       budget only shows how much money went out the door; it says nothing
       about how much actual work that money bought.
       [[concept-cost-performance-index|The cost performance index, or CPI,]]
@@ -110,7 +110,7 @@ sections:
       Every piece of this, tracked potential change orders, CPI, productivity,
       and an estimate at completion built from real performance, gets
       packaged into the monthly cost report a project team actually reviews
-      together, usually flagged by cost code so a problem in the electrical
+      together, usually flagged by [[concept-cost-code|cost code]] so a problem in the electrical
       scope doesn't get buried inside an otherwise-healthy overall number. A
       [[career-project-manager|Project Manager]] uses that report to decide
       where attention is actually needed, and this entire practice is what
@@ -135,6 +135,10 @@ sections:
 keyTerms:
   - concept-change-order
   - concept-cost-performance-index
+  - concept-rfi
+  - concept-cost-code
+  - concept-committed-cost
+  - concept-actual-cost
 relatedIds:
   - concept-change-order
   - career-cost-engineer
@@ -145,5 +149,9 @@ relatedIds:
   - concept-wip-report
   - concept-percentage-of-completion-accounting
   - career-controller-cfo-construction
+  - concept-rfi
+  - concept-cost-code
+  - concept-committed-cost
+  - concept-actual-cost
 minutes: 13
 ---

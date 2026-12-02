@@ -41,7 +41,7 @@ sections:
       of that gets added the general contractor's own cost of running the job
       itself: the superintendent's wages, the site office trailer, temporary
       fencing and power, debris removal. All of that is commonly called the
-      project's general conditions cost. That term is worth pausing on,
+      project's [[concept-general-conditions|general conditions]] cost. That term is worth pausing on,
       because it means something completely different here than it does when
       someone refers to a contract's General Conditions, the separate document
       spelling out procedural rules like how RFIs get answered. Same words,
@@ -98,7 +98,7 @@ sections:
       sit still. Escalation is specifically about that predictable drift,
       estimated from historical price trends and market forecasts for
       whatever's being priced, such as lumber, steel, or skilled labor in a
-      tight local market. It's easy to confuse with contingency, but the two
+      tight local market. It's easy to confuse with [[concept-contingency|contingency]], but the two
       cover genuinely different risks: contingency is money set aside for
       unknown problems on a known scope, while escalation accounts for a
       known, expected cost trend over time on that same scope. A number that
@@ -150,6 +150,8 @@ keyTerms:
   - concept-design-development-phases
   - concept-overhead-and-profit-markup
   - concept-cost-escalation
+  - concept-general-conditions
+  - concept-contingency
 relatedIds:
   - concept-quantity-takeoff
   - software-on-screen-takeoff
@@ -164,5 +166,7 @@ relatedIds:
   - concept-design-development-phases
   - concept-overhead-and-profit-markup
   - concept-cost-escalation
+  - concept-general-conditions
+  - concept-contingency
 minutes: 13
 ---

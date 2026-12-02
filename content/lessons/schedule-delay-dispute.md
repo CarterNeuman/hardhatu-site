@@ -35,13 +35,13 @@ sections:
   - content: >
       With the finish date now at real risk, the owner's project executive calls the
       general contractor's superintendent directly and asks him to make the time
-      back, verbally, in a hallway conversation, without a written change order. The
+      back, verbally, in a hallway conversation, without a written [[concept-change-order|change order]]. The
       superintendent adds a second mechanical crew and authorizes weekend shifts, a
       real instance of [[concept-acceleration|acceleration]]: deliberately compressing
       the schedule at extra cost, in this case overtime premiums and a second crew's
       supervision, to recover time that would otherwise be lost.
 
-      Your contracts administrator flags a problem before the first extra shift even
+      Your [[career-contracts-administrator|contracts administrator]] flags a problem before the first extra shift even
       happens: nothing in writing ties this acceleration effort to the owner's
       direction. A verbal request in a hallway is easy for the owner to remember
       differently later, especially once a bill for tens of thousands of dollars in
@@ -97,8 +97,8 @@ sections:
       both bring in a [[career-scheduling-delay-consultant|Scheduling & Delay Consultant]]
       to perform a forensic schedule analysis.
 
-      The consultant runs a time impact analysis, inserting the mechanical approval
-      delay into the project's baseline schedule exactly as it actually happened and
+      The consultant runs a [[concept-time-impact-analysis|time impact analysis]], inserting the mechanical approval
+      delay into the project's [[concept-baseline-schedule|baseline schedule]] exactly as it actually happened and
       measuring how many days it alone pushed the critical path, separate from
       anything else going on at the same time. The analysis finds the approval delay
       is responsible for seventeen of the twenty-one late days, with the remaining
@@ -170,6 +170,10 @@ keyTerms:
   - concept-liquidated-damages
   - concept-no-damage-for-delay
   - concept-dispute-resolution
+  - concept-change-order
+  - concept-time-impact-analysis
+  - concept-baseline-schedule
+  - career-contracts-administrator
 relatedIds:
   - concept-critical-path
   - concept-float
@@ -184,4 +188,8 @@ relatedIds:
   - career-expert-witness-construction-litigation
   - interview-consultants-advisory
   - interview-project-operations
+  - concept-change-order
+  - concept-time-impact-analysis
+  - concept-baseline-schedule
+  - career-contracts-administrator
 ---

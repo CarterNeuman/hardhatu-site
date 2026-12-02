@@ -22,7 +22,7 @@ sections:
       stain and trace it back to a specific damaged shingle, and confirm a
       covered [[concept-peril|peril]], wind-driven hail, rather than a
       gradual, uncovered cause like ordinary wear. Get the scope wrong here,
-      miss a section of damaged flashing, and the rest of the claim gets built
+      miss a section of damaged [[concept-flashing|flashing]], and the rest of the claim gets built
       on an incomplete foundation.
     quiz:
       question: What does an FNOL actually do?
@@ -135,7 +135,7 @@ sections:
       actual roofing, drywall, and paint crews to completion, the same coordination
       work a general contractor does on any project, just triggered by a storm instead
       of a developer's schedule. Once the homeowner signs off that the repair matches
-      what was promised, the insurer releases the recoverable depreciation that had
+      what was promised, the insurer releases the [[concept-recoverable-vs-nonrecoverable-depreciation|recoverable depreciation]] that had
       been held back since day one.
 
       The [[career-insurance-adjuster|Insurance Adjuster]] who started this whole
@@ -184,6 +184,8 @@ keyTerms:
   - concept-test-square
   - concept-roof-decking
   - concept-bad-faith-insurance
+  - concept-flashing
+  - concept-recoverable-vs-nonrecoverable-depreciation
 relatedIds:
   - concept-first-notice-of-loss
   - concept-scope-of-loss
@@ -217,6 +219,7 @@ relatedIds:
   - concept-test-square
   - concept-roof-decking
   - concept-bad-faith-insurance
+  - concept-flashing
 recommendedIds:
   - concept-first-notice-of-loss
   - concept-scope-of-loss

@@ -8,11 +8,11 @@ sections:
       Picture yourself as a contracts administrator at a general contracting firm,
       three weeks into a new hospital wing project. Before any subcontractor sees a
       dollar, they submit a [[concept-schedule-of-values|schedule of values]], a
-      breakdown of their lump-sum contract into individual line items, each with its
+      breakdown of their [[concept-lump-sum-contract|lump-sum contract]] into individual line items, each with its
       own dollar value: rough-in electrical, fixture installation, panel work, and so
       on. That breakdown becomes the backbone of every payment that follows.
 
-      Each month, the electrical subcontractor submits a payment application showing
+      Each month, the electrical subcontractor submits a [[concept-pay-application|payment application]] showing
       what percentage of each line item is actually complete, twenty percent of
       rough-in, none of fixtures yet. Your job is to verify that against what the
       superintendent actually saw in the field this month, not just take the sub's word
@@ -39,14 +39,14 @@ sections:
       [[concept-retainage|retainage]], typically five to ten percent withheld from
       every payment and held until the work is substantially complete. It isn't a
       penalty, it's leverage: it gives the general contractor a real financial reason
-      to make sure a subcontractor actually finishes their punch list items and fixes
+      to make sure a subcontractor actually finishes their [[concept-punch-list|punch list]] items and fixes
       any defects, rather than collecting full payment and moving on to the next job
       with loose ends still hanging.
 
       The electrical subcontractor's owner isn't thrilled about it, ten percent held
       back across an entire project is real cash flow sitting somewhere else, but
       understands why it exists. What frustrates subcontractors more is when retainage
-      gets held past substantial completion for unrelated reasons, since the whole
+      gets held past [[concept-substantial-completion|substantial completion]] for unrelated reasons, since the whole
       point of the practice is to protect against unfinished work, not to function as
       free financing for whoever's holding it.
     quiz:
@@ -167,6 +167,10 @@ keyTerms:
   - concept-pay-when-paid
   - concept-mechanics-lien
   - concept-lien-waiver
+  - concept-pay-application
+  - concept-lump-sum-contract
+  - concept-substantial-completion
+  - concept-punch-list
 relatedIds:
   - concept-schedule-of-values
   - concept-retainage
@@ -184,6 +188,10 @@ relatedIds:
   - career-commercial-manager-construction
   - career-controller-cfo-construction
   - career-credit-manager-construction
+  - concept-pay-application
+  - concept-lump-sum-contract
+  - concept-substantial-completion
+  - concept-punch-list
 recommendedIds:
   - concept-schedule-of-values
   - concept-retainage

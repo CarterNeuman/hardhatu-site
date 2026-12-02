@@ -6,7 +6,7 @@ minutes: 14
 sections:
   - content: >
       The bid that won the hotel renovation was a single number, built from a
-      quantity takeoff and a stack of subcontractor quotes. The moment that contract
+      [[concept-quantity-takeoff|quantity takeoff]] and a stack of subcontractor quotes. The moment that contract
       gets signed, that number has to become something completely different: a live,
       working budget the project team can actually manage against for the next year,
       not just a total everyone agreed to at the start.
@@ -172,6 +172,7 @@ keyTerms:
   - concept-contingency
   - concept-allowance
   - concept-pay-application
+  - concept-quantity-takeoff
 relatedIds:
   - concept-cost-code
   - concept-committed-cost
@@ -186,4 +187,5 @@ relatedIds:
   - career-project-manager
   - lesson-cost-control-and-forecasting-in-practice
   - lesson-financing-and-feasibility
+  - concept-quantity-takeoff
 ---

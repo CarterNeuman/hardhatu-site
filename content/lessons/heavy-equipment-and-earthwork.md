@@ -109,7 +109,7 @@ sections:
       of high areas gets reused to fill low ones nearby whenever the
       design allows it, instead of trucking material off-site and then
       trucking more back in, a cut-and-fill balance that only works if the
-      grading is actually hitting the design surface accurately as it
+      [[concept-grading|grading]] is actually hitting the design surface accurately as it
       goes.
     quiz:
       question: "What is one real advantage of GPS machine control beyond just working faster than staking?"
@@ -166,6 +166,7 @@ keyTerms:
   - concept-motor-grader
   - concept-compaction-equipment
   - concept-osha-soil-classification
+  - concept-grading
 relatedIds:
   - concept-excavation
   - concept-excavation-trenching-safety
@@ -185,6 +186,7 @@ relatedIds:
   - concept-osha-soil-classification
   - career-equipment-fleet-manager
   - concept-preventive-maintenance
+  - concept-grading
 recommendedIds:
   - concept-excavation
   - concept-excavation-trenching-safety

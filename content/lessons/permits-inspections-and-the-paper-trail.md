@@ -9,7 +9,7 @@ sections:
       it's time to start swinging hammers: the contract's signed, insurance is
       in place, the crew is scheduled. Then the owner's attorney sends a
       one-line email: work can't begin until the notice to proceed goes out,
-      and that hasn't happened yet. A superintendent who mobilizes a crew
+      and that hasn't happened yet. A superintendent who [[concept-mobilization|mobilizes]] a crew
       anyway, on a signed but not-yet-started contract, has just created a
       scheduling and payment headache nobody wanted.
 
@@ -43,7 +43,7 @@ sections:
 
   - content: >
       It's tempting to think the legal paperwork is mostly done once a project clears
-      plan review and gets its [[concept-building-permit|building permit]]. In
+      [[concept-plan-review|plan review]] and gets its [[concept-building-permit|building permit]]. In
       practice, a permit doesn't just get issued and forgotten: it stays open, with a
       checklist of required inspections tied to it that have to be scheduled and
       passed as construction actually proceeds. Cover a wall before the rough
@@ -54,8 +54,7 @@ sections:
       Some of that field verification goes even further than a routine building
       department visit. [[concept-special-inspection|Special inspection]] adds a
       second, independent set of eyes on top of whatever the building department
-      itself checks, specifically for the highest-risk categories of work: structural
-      welds, high-strength bolting, concrete placement. The inspector performing it
+      itself checks, specifically for the highest-risk categories of work: [[concept-structural-welding|structural welds]], [[concept-bolted-vs-welded-connections|high-strength bolting]], concrete placement. The inspector performing it
       answers to neither the contractor nor the building department, which is exactly
       the independence the requirement is built around.
 
@@ -198,6 +197,10 @@ keyTerms:
   - concept-certificate-of-occupancy
   - concept-beneficial-occupancy
   - concept-contract-execution
+  - concept-plan-review
+  - concept-mobilization
+  - concept-bolted-vs-welded-connections
+  - concept-structural-welding
 relatedIds:
   - concept-notice-to-proceed
   - concept-building-permit
@@ -211,4 +214,8 @@ relatedIds:
   - career-permit-expediter
   - career-qaqc-inspector
   - concept-contract-execution
+  - concept-plan-review
+  - concept-mobilization
+  - concept-bolted-vs-welded-connections
+  - concept-structural-welding
 ---

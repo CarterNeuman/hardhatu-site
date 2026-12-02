@@ -41,8 +41,8 @@ sections:
       [[concept-green-building-certification|green building certification]]
       system actually fits this project. LEED, run by the
       [[concept-usgbc|U.S. Green Building Council]], is the most widely
-      recognized system in the U.S., but it isn't the only one: WELL certifies
-      occupant health and air quality specifically, and Passive House targets
+      recognized system in the U.S., but it isn't the only one: [[concept-well-building-standard|WELL]] certifies
+      occupant health and air quality specifically, and [[concept-passive-house|Passive House]] targets
       extreme energy efficiency primarily through the building envelope,
       paired with
       [[concept-heat-recovery-ventilation|mechanical ventilation that recovers heat from the air it exhausts]].
@@ -144,7 +144,7 @@ sections:
 
       Before the Sustainability / LEED Consultant submits the final
       certification application, the mechanical systems and envelope go
-      through commissioning to confirm they actually perform the way the
+      through [[concept-commissioning|commissioning]] to confirm they actually perform the way the
       design and energy model assumed, not just on paper. The project earns
       LEED Gold. If tracking a building's environmental performance from
       demolition through commissioning sounded interesting, the
@@ -179,6 +179,9 @@ keyTerms:
   - concept-heat-recovery-ventilation
   - concept-permeable-paving
   - concept-bioswale
+  - concept-well-building-standard
+  - concept-passive-house
+  - concept-commissioning
 relatedIds:
   - concept-hazardous-material-abatement
   - concept-green-building-certification
@@ -205,6 +208,9 @@ relatedIds:
   - concept-heat-recovery-ventilation
   - concept-permeable-paving
   - concept-bioswale
+  - concept-well-building-standard
+  - concept-passive-house
+  - concept-commissioning
 recommendedIds:
   - concept-hazardous-material-abatement
   - concept-green-building-certification

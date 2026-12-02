@@ -120,7 +120,7 @@ sections:
   - content: >
       The best coordination a superintendent does often happens before a
       single piece of material even shows up. Ahead of a complex or high-risk
-      trade, a membrane roof, a curtain wall, any assembly where getting it
+      trade, a [[concept-roofing-membrane|membrane roof]], a [[concept-curtain-wall|curtain wall]], any assembly where getting it
       wrong is expensive and hard to undo, a superintendent runs a
       [[concept-pre-installation-meeting|pre-installation meeting]]. The
       meeting brings the installer, the general contractor, relevant
@@ -160,6 +160,8 @@ keyTerms:
   - concept-back-charge
   - concept-pre-installation-meeting
   - concept-substrate
+  - concept-curtain-wall
+  - concept-roofing-membrane
 relatedIds:
   - concept-look-ahead-schedule
   - concept-pull-planning
@@ -173,5 +175,7 @@ relatedIds:
   - exam-osha-30
   - concept-substrate
   - career-general-superintendent
+  - concept-curtain-wall
+  - concept-roofing-membrane
 minutes: 13
 ---

@@ -15,7 +15,7 @@ sections:
       usually by bringing in a replacement contractor. A payment bond guarantees
       subcontractors and suppliers actually get paid even if the GC runs into
       financial trouble. It's required on nearly every public project because a
-      mechanic's lien can't be filed against government-owned property in the first
+      [[concept-mechanics-lien|mechanic's lien]] can't be filed against government-owned property in the first
       place, so the bond exists specifically as the substitute protection.
 
       Both bonds get issued by a [[career-surety-bond-underwriter|Surety Bond Underwriter]],
@@ -181,6 +181,7 @@ keyTerms:
   - concept-surety-bonding-capacity
   - concept-indemnity-agreement-surety
   - concept-subcontractor-default-insurance
+  - concept-mechanics-lien
 relatedIds:
   - concept-performance-bond
   - concept-payment-bond
@@ -196,4 +197,5 @@ relatedIds:
   - career-surety-bond-underwriter
   - career-risk-manager-construction
   - career-builders-risk-underwriter
+  - concept-mechanics-lien
 ---

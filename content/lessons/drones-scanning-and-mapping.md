@@ -128,7 +128,7 @@ sections:
       request, at over a thousand airports nationwide. None of this work makes
       it into a finished building's drawings the way a beam or a duct run
       does, but a site that was never accurately captured and mapped in the
-      first place is a site every later discipline (design, estimating, BIM
+      first place is a site every later discipline (design, estimating, [[concept-bim|BIM]]
       coordination) ends up building on top of bad information without knowing
       it. If this side of construction interests you, the
       [[interview-technology-design|Technology & Design interview guide]]
@@ -154,6 +154,7 @@ keyTerms:
   - concept-fema-flood-zone
   - concept-gis
   - concept-laanc
+  - concept-bim
 relatedIds:
   - concept-reality-capture
   - concept-drone-mapping
@@ -168,5 +169,6 @@ relatedIds:
   - concept-fema-flood-zone
   - concept-gis
   - concept-laanc
+  - concept-bim
 minutes: 13
 ---

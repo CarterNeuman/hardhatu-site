@@ -105,7 +105,7 @@ sections:
       check, in real time, of the work that holds a building up. Many projects
       now coordinate all of this digitally too, guided by a
       [[concept-bim-execution-plan|BIM execution plan]]. Keeping all of it
-      straight, drawing revisions, submittal status, RFI answers, is usually a
+      straight, drawing revisions, submittal status, [[concept-rfi|RFI]] answers, is usually a
       [[career-project-engineer|Project Engineer]] 's first real job, and it's
       exactly why the role is such a common way into project management. Learn
       to navigate a drawing set, and it stops being an intimidating stack of
@@ -132,6 +132,7 @@ keyTerms:
   - concept-as-built-drawings
   - concept-special-inspection
   - concept-bim-execution-plan
+  - concept-rfi
 relatedIds:
   - concept-shop-drawings
   - concept-submittal
@@ -147,4 +148,5 @@ relatedIds:
   - career-project-engineer
   - interview-project-operations
   - exam-cdt
+  - concept-rfi
 ---

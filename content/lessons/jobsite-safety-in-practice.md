@@ -13,7 +13,7 @@ sections:
       [[concept-competent-person|competent person]], the person [[concept-osha|OSHA]]
       specifically requires to inspect trench conditions and make the judgment calls, walk
       through a written [[concept-job-hazard-analysis|Job Hazard Analysis (JHA)]] together:
-      soil type, trench depth, where the shoring goes, what happens if a utility line
+      soil type, trench depth, where the [[concept-shoring|shoring]] goes, what happens if a utility line
       turns up somewhere the drawings didn't show it.
 
       A JHA isn't a form filled out once and reused. Copy yesterday's JHA for today's
@@ -41,7 +41,7 @@ sections:
       With the trench hazards briefed, the crew gears up, and not with a
       single standard kit. [[concept-personal-protective-equipment|PPE]] gets
       matched to the actual task: hard hats and high-visibility vests for
-      everyone near the excavator, plus a specific trench box the competent
+      everyone near the excavator, plus a specific [[concept-trench-box-protective-system|trench box]] the competent
       person confirmed is rated for this soil type. PPE sits deliberately last
       in [[concept-hierarchy-of-controls|OSHA's hierarchy of controls]],
       behind eliminating or engineering the hazard out entirely, but for a
@@ -105,7 +105,7 @@ sections:
       Back in the office that afternoon, the near miss gets documented in the project's
       internal near-miss tracking log, not the OSHA injury and illness log itself, since
       no one was actually hurt and nothing here meets OSHA's specific criteria for a
-      recordable incident. What connects the two records is the underlying hazard: a
+      [[concept-osha-recordable-incident|recordable incident]]. What connects the two records is the underlying hazard: a
       shifted piece of shoring that goes uninvestigated today has a real chance of
       causing an actual injury the next time it happens, and an actual injury is exactly
       what does get logged on the OSHA record and rolls up into the company's
@@ -197,6 +197,9 @@ keyTerms:
   - concept-total-recordable-incident-rate
   - concept-hierarchy-of-controls
   - concept-prequalification
+  - concept-trench-box-protective-system
+  - concept-shoring
+  - concept-osha-recordable-incident
 relatedIds:
   - concept-job-hazard-analysis
   - concept-toolbox-talk
@@ -222,6 +225,9 @@ relatedIds:
   - lesson-a-day-as-a-laborer
   - concept-hierarchy-of-controls
   - software-mitti
+  - concept-trench-box-protective-system
+  - concept-shoring
+  - concept-osha-recordable-incident
 recommendedIds:
   - concept-job-hazard-analysis
   - concept-toolbox-talk

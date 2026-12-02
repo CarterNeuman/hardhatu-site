@@ -96,7 +96,7 @@ sections:
 
   - content: >
       There's more than one way to actually price the changed work, and which
-      one gets used matters. The simplest is lump sum: the contractor quotes
+      one gets used matters. The simplest is [[concept-lump-sum-contract|lump sum]]: the contractor quotes
       one total number for the change, the owner accepts or negotiates it, and
       that's the price, fast, but it puts the estimating risk on the
       contractor if they under-price it. Unit pricing works well for anything
@@ -143,7 +143,7 @@ sections:
       sides genuinely can't agree on what was promised, or one side believes a change
       order should have been issued and never was. That's when it escalates from a
       conversation into a formal claim, often reconstructed from every RFI, email, and
-      daily report on the project to establish what actually happened and when. This is a
+      [[concept-daily-report|daily report]] on the project to establish what actually happened and when. This is a
       large part of why construction disputes can drag on for months: piecing together
       intent after the fact from scattered records is slow and expensive, compared to
       having had a signed change order in the first place. It's also exactly the kind of
@@ -208,6 +208,8 @@ keyTerms:
   - concept-change-order
   - concept-rfi
   - concept-time-and-materials-contract
+  - concept-lump-sum-contract
+  - concept-daily-report
 relatedIds:
   - concept-change-order
   - concept-rfi
@@ -216,4 +218,6 @@ relatedIds:
   - interview-project-operations
   - concept-time-and-materials-contract
   - career-commercial-manager-construction
+  - concept-lump-sum-contract
+  - concept-daily-report
 ---

@@ -17,12 +17,12 @@ sections:
       purpose, even with minor items still outstanding.
 
       It's tempting to treat substantial completion as a formality to push through
-      quickly, since it's usually when a big milestone payment releases and the warranty
+      quickly, since it's usually when a big [[concept-milestone|milestone]] payment releases and the warranty
       clock starts counting down. But the date isn't just paperwork. The
       [[career-superintendent|Superintendent]] has to actually be confident the building
       is safe and usable before agreeing to it, not just confident the schedule needs it
       to happen. A team that pressures the architect into certifying substantial
-      completion before the fire alarm system is fully functional finds out the hard way
+      completion before the [[concept-fire-alarm-system|fire alarm system]] is fully functional finds out the hard way
       that the date doesn't hold up once someone else, like a fire marshal, actually
       checks.
     quiz:
@@ -99,7 +99,7 @@ sections:
   - content: >
       With the certificate of occupancy corrected and issued, the real work of
       [[concept-closeout|closeout]] begins: not a single event, but a phase, finishing the
-      punch list, handing over warranties and as-built drawings, training the owner's
+      punch list, handing over warranties and [[concept-as-built-drawings|as-built drawings]], training the owner's
       staff on new equipment, and collecting the final payment. The project manager
       assembles a closeout binder covering everything the owner will need long after the
       contractor is gone: equipment manuals, [[concept-warranty|warranty]] documentation
@@ -180,6 +180,9 @@ keyTerms:
   - concept-closeout
   - concept-warranty
   - concept-turnover
+  - concept-as-built-drawings
+  - concept-fire-alarm-system
+  - concept-milestone
 relatedIds:
   - concept-substantial-completion
   - concept-punch-list
@@ -194,4 +197,7 @@ relatedIds:
   - exam-ccm
   - interview-project-operations
   - career-document-control-specialist
+  - concept-as-built-drawings
+  - concept-fire-alarm-system
+  - concept-milestone
 ---

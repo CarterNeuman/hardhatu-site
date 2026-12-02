@@ -45,7 +45,7 @@ sections:
       out into the outside air, and that chilled water then gets pumped out to
       [[concept-air-handling-unit|air handling units]] throughout the building,
       each one using it to cool the air it pushes into the ductwork. Heating
-      usually runs on a parallel hot-water loop from a boiler instead. A
+      usually runs on a parallel hot-water loop from a [[concept-boiler|boiler]] instead. A
       technician troubleshooting a comfort complaint has to know which
       architecture they're actually looking at, since a rooftop unit's
       self-contained refrigerant circuit and a central plant's water-side
@@ -155,6 +155,7 @@ keyTerms:
   - concept-commissioning
   - concept-hvac-balancing
   - concept-epa-608-certification
+  - concept-boiler
 relatedIds:
   - concept-rooftop-unit
   - concept-chiller
@@ -170,5 +171,6 @@ relatedIds:
   - interview-field-trades
   - exam-nate-ready-to-work
   - concept-epa-608-certification
+  - concept-boiler
 minutes: 13
 ---

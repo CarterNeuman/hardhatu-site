@@ -81,7 +81,7 @@ sections:
       A statute of limitations runs from when a defect is discovered, or reasonably
       should have been, so a crack found this year would normally still be within that
       window. A statute of repose is different and far less forgiving: it runs from a
-      fixed event, typically substantial completion, and cuts off construction claims
+      fixed event, typically [[concept-substantial-completion|substantial completion]], and cuts off construction claims
       entirely after a set number of years regardless of when the defect is actually
       discovered. A crack found in year eight, in a state with a seven-year repose
       period, can be completely barred from any legal claim, no matter how clearly it
@@ -175,6 +175,7 @@ keyTerms:
   - concept-design-defect-vs-construction-defect
   - concept-sub-consultant
   - concept-negligence-claim
+  - concept-substantial-completion
 relatedIds:
   - concept-spearin-doctrine
   - concept-statute-of-limitations-repose
@@ -187,4 +188,5 @@ relatedIds:
   - concept-design-defect-vs-construction-defect
   - concept-sub-consultant
   - concept-negligence-claim
+  - concept-substantial-completion
 ---

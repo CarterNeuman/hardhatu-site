@@ -94,7 +94,7 @@ sections:
       sharp shards, is required near doors, stairways, and low sills where
       someone could plausibly fall into it, while ordinary glass is acceptable
       elsewhere. Before the whole order of curtain wall is released for
-      fabrication, a mockup panel is typically built and
+      fabrication, a [[concept-mock-up|mockup]] panel is typically built and
       [[concept-water-penetration-testing|field-tested for water penetration under ASTM E1105]],
       spraying water at the panel under pressure for a sustained period while
       checking the interior for any sign of leakage. Passing that single
@@ -151,6 +151,7 @@ keyTerms:
   - concept-tempered-laminated-glass
   - concept-water-penetration-testing
   - concept-parapet
+  - concept-mock-up
 relatedIds:
   - concept-curtain-wall
   - concept-joint-sealants
@@ -168,6 +169,7 @@ relatedIds:
   - concept-parapet
   - career-waterproofing-installer
   - career-insulation-installer
+  - concept-mock-up
 recommendedIds:
   - concept-curtain-wall
   - concept-joint-sealants

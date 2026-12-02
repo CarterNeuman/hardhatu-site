@@ -6,10 +6,10 @@ minutes: 14
 sections:
   - content: >
       Picture yourself as a [[career-procurement-manager|Procurement Manager]]
-      staring at a structural steel [[concept-purchase-order|purchase order]]
+      staring at a [[concept-structural-steel|structural steel]] [[concept-purchase-order|purchase order]]
       you placed four months ago, cross-checking it against a fabricator's
       update that just landed in your inbox. The steel is still on schedule,
-      barely, but a separate line for the building's custom curtain wall
+      barely, but a separate line for the building's custom [[concept-curtain-wall|curtain wall]]
       glazing has slipped two weeks at the factory, and that slip is about to
       collide with a concrete pour the superintendent has already locked into
       next month's schedule. Nothing on this project is late yet.
@@ -138,6 +138,8 @@ keyTerms:
   - concept-procurement-log
   - concept-laydown-yard
   - concept-material-delivery-log
+  - concept-curtain-wall
+  - concept-structural-steel
 relatedIds:
   - concept-purchase-order
   - concept-long-lead-item
@@ -147,4 +149,6 @@ relatedIds:
   - career-procurement-manager
   - career-estimator
   - interview-business
+  - concept-curtain-wall
+  - concept-structural-steel
 ---

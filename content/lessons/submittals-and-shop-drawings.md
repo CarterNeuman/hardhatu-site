@@ -6,12 +6,12 @@ minutes: 14
 sections:
   - content: >
       Six weeks before a hotel's grand opening, a general contractor's project
-      engineer gets a call from the millwork fabricator: the custom lobby
+      engineer gets a call from the [[concept-architectural-woodwork|millwork]] fabricator: the custom lobby
       reception desk is finished and ready for delivery. There's just one
       problem. The [[concept-shop-drawings|shop drawings]] for that desk are
       still sitting in the architect's review queue, stamped, as of yesterday,
       "revise and resubmit," over a dimension that doesn't actually match the
-      electrical rough-in behind it. The fabricator built the whole thing
+      [[concept-rough-in-electrical|electrical rough-in]] behind it. The fabricator built the whole thing
       anyway, betting the drawings would get approved as submitted. They
       didn't, and now an expensive, custom piece of millwork needs to be
       reworked, or worse, rebuilt, on a schedule with no slack left in it.
@@ -176,6 +176,8 @@ keyTerms:
   - concept-long-lead-item
   - concept-submittal-log
   - concept-fabricating-at-risk
+  - concept-architectural-woodwork
+  - concept-rough-in-electrical
 relatedIds:
   - concept-shop-drawings
   - concept-submittal
@@ -188,4 +190,6 @@ relatedIds:
   - exam-cdt
   - concept-fabricating-at-risk
   - career-field-engineer
+  - concept-architectural-woodwork
+  - concept-rough-in-electrical
 ---
