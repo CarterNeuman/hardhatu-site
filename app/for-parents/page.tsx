@@ -275,7 +275,7 @@ export default function ForParentsPage() {
         <ol className="mt-4 space-y-3">
           {[
             { t: "Take the career quiz side by side.", d: "A few minutes, and it ends with their top matches.", href: "/quizzes/find-your-career", l: "Career quiz" },
-            { t: "Read the hard parts of their top match.", d: "Every career page lists the downsides next to the pay. Talk about which ones they could live with.", href: "/careers", l: "All careers" },
+            { t: "Read the hard parts of their top match.", d: "Each trade in your state's field guide lists its downsides right beside the pay. Talk about which ones they could live with.", href: "/states", l: "State field guides" },
             { t: "Build a plan for the next few weeks.", d: "The Action Plan turns a career into small steps: who to call, what to take, what to try first.", href: "/action-plan", l: "Action Plan" },
           ].map((s, i) => (
             <li key={s.t} className="flex gap-4 rounded-lg border border-hairline bg-white p-4">

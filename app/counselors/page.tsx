@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { getAllContent, urlFor } from "@/lib/content";
 import { FOUNDATION_COURSE, CTE_PATHWAYS, type CounselorPathway } from "@/lib/counselor-pathways";
+import { COUNSELOR_LESSONS } from "@/lib/counselor-lessons";
 import { STATE_GUIDES } from "@/lib/state-guides";
 import { PrintButton } from "@/components/PrintButton";
 import { SchoolLinkMaker } from "@/components/SchoolLinkMaker";
@@ -17,7 +18,7 @@ import {
 export const metadata: Metadata = {
   title: "For Counselors and Teachers",
   description:
-    "A free, ad-free construction careers resource for school counselors and CTE teachers in every state: a construction pathway map, a ready-to-run 45-minute class session, and printable handouts.",
+    "A free, ad-free construction careers resource for school counselors and CTE teachers in every state: a construction pathway map, ready-to-teach lesson plans with standards and worksheets, and printable handouts.",
 };
 
 type Ref = { href: string; label: string };
@@ -84,44 +85,6 @@ function GuideCell({ guide, extras }: { guide: { slug: string; label: string }[]
   return <PathwayGuideLinks guides={GUIDES} trades={guide} extras={extras} />;
 }
 
-// href "state-guide" = the chosen state's field guide, filled in the browser.
-const SESSION: { time: string; title: string; body: string; href: string; link: string }[] = [
-  {
-    time: "0-5 min",
-    title: "Open with the money question",
-    body: "Put the College vs. Trades page on the board and compare the cost of a four-year degree with what a trade pays over the same years. Ask: what surprised you?",
-    href: "/student-loan-roi",
-    link: "College vs. Trades",
-  },
-  {
-    time: "5-15 min",
-    title: "Everyone takes the career quiz",
-    body: "Students take the career quiz on their own device. It takes a few minutes and ends with their top career matches.",
-    href: "/quizzes/find-your-career",
-    link: "Career quiz",
-  },
-  {
-    time: "15-30 min",
-    title: "Look up the top match in your state",
-    body: "Students open their top match in your state's field guide and find three things: starting pay, what the work is really like, and one way in (school, apprenticeship or straight to work).",
-    href: "state-guide",
-    link: "field guide",
-  },
-  {
-    time: "30-40 min",
-    title: "Find a real next step",
-    body: "Students search the program directory for training that leads to their match, or build a step-by-step action plan.",
-    href: "/programs",
-    link: "Find a Program",
-  },
-  {
-    time: "40-45 min",
-    title: "Exit ticket",
-    body: "On paper: my top career, what it pays to start in our state, one way in, and one thing I will do this month. Collect them, they make a great follow-up list.",
-    href: "/counselors/parent-handout",
-    link: "Send the parent handout home",
-  },
-];
 
 export default function CounselorsPage() {
   const foundation = resolve(FOUNDATION_COURSE);
@@ -186,7 +149,7 @@ export default function CounselorsPage() {
         <ol className="mt-4 grid gap-4 sm:grid-cols-3">
           {[
             { n: "1", t: "In a one-on-one", d: "Look up the student's CTE pathway below and send them the matching career and state guide pages.", href: "#pathways", l: "Pathway map" },
-            { n: "2", t: "With a whole class", d: "Run the 45-minute session. Students leave with a career match, pay in your state and a next step.", href: "#session", l: "Class session" },
+            { n: "2", t: "With a whole class", d: "Pick a ready-to-teach lesson plan: one for grades 9-10, two for grades 11-12, each with a worksheet.", href: "#lessons", l: "Lesson plans" },
             { n: "3", t: "On the wall or the fridge", d: "Print the career-center poster and the parent handout.", href: "#printables", l: "Printables" },
           ].map((w) => (
             <li key={w.n} className="rounded-lg border border-hairline bg-white p-5">
@@ -297,45 +260,40 @@ export default function CounselorsPage() {
         </p>
       </section>
 
-      {/* Class session */}
-      <section id="session" aria-labelledby="session-h" className="mt-12 scroll-mt-24">
-        <div className="flex flex-wrap items-end justify-between gap-3">
-          <div>
-            <h2 id="session-h" className="font-display text-2xl font-bold text-ink">
-              A 45-minute class session
-            </h2>
-            <p className="mt-2 max-w-3xl leading-relaxed text-steel">
-              No prep needed. Works for an advisement period, a CTE class or a career day. Students need a phone or laptop.
-            </p>
-          </div>
-          <div className="print:hidden">
-            <PrintButton label="Print this page" />
-          </div>
-        </div>
-        <ol className="mt-5 space-y-3">
-          {SESSION.map((s) => (
-            <li key={s.time} className="grid gap-2 rounded-lg border border-hairline bg-white p-5 sm:grid-cols-[110px_1fr]">
-              <span className="font-mono text-sm font-semibold text-clay">{s.time}</span>
-              <div>
-                <p className="font-semibold text-ink">{s.title}</p>
-                <p className="mt-1 text-sm leading-relaxed text-steel">{s.body}</p>
-                {s.href === "state-guide" ? (
-                  <MyStateGuideLink
-                    guides={GUIDES}
-                    className="mt-2 inline-block text-sm font-semibold text-navy hover:underline"
-                    label={`{state} ${s.link}`}
-                    fallback={`Choose your state's ${s.link}`}
-                    arrow
-                  />
-                ) : (
-                  <Link href={s.href} className="mt-2 inline-block text-sm font-semibold text-navy hover:underline">
-                    {s.link} &rarr;
-                  </Link>
-                )}
-              </div>
+      {/* Lesson plans */}
+      <section id="lessons" aria-labelledby="lessons-h" className="mt-12 scroll-mt-24">
+        <span id="session" aria-hidden="true" />
+        <h2 id="lessons-h" className="font-display text-2xl font-bold text-ink">
+          Ready-to-teach lesson plans
+        </h2>
+        <p className="mt-2 max-w-3xl leading-relaxed text-steel">
+          No prep beyond a quick look. Each plan has goals, the standards it covers, minute-by-minute steps, tips, an exit ticket
+          with a sample answer, and a printable student worksheet. Works for an advisement period, a CTE class or a career day.
+        </p>
+        <ul className="mt-5 grid gap-4 md:grid-cols-3">
+          {COUNSELOR_LESSONS.map((l) => (
+            <li key={l.slug}>
+              <Link
+                href={`/counselors/lessons/${l.slug}`}
+                className="group flex h-full flex-col rounded-lg border border-hairline bg-white p-5 hover:border-navy"
+              >
+                <span className={`self-start rounded-sm px-2 py-0.5 text-xs font-bold ${l.band === "explore" ? "bg-amber-soft text-ink" : "bg-ink text-paper"}`}>
+                  {l.grades} &middot; {l.minutes} min
+                </span>
+                <span className="mt-3 font-display text-xl font-bold leading-tight text-ink group-hover:text-navy group-hover:underline">{l.title}</span>
+                <span className="mt-2 text-sm leading-relaxed text-steel">{l.oneLine}</span>
+                <span className="mt-3 text-xs leading-relaxed text-steel">
+                  <span className="font-semibold text-ink">Standards:</span> {[...l.asca, ...l.crp].join(", ")}
+                </span>
+                <span className="mt-auto pt-3 text-sm font-semibold text-navy">Open the lesson plan &rarr;</span>
+              </Link>
             </li>
           ))}
-        </ol>
+        </ul>
+        <p className="mt-3 text-xs text-steel">
+          Standards: ASCA Student Standards (American School Counselor Association, 2021) and the CTE Career Ready Practices
+          (Advance CTE). Each plan lists only the standards it actually practices.
+        </p>
       </section>
 
       {/* Printables */}

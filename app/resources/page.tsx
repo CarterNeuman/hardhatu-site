@@ -93,7 +93,7 @@ export default function ResourcesIndexPage() {
       href: "/counselors",
       kind: "lesson",
       title: "For Counselors & Teachers",
-      description: "A construction CTE pathway map for any state, a 45-minute class session, and printable handouts.",
+      description: "A construction CTE pathway map for any state, ready-to-teach lesson plans, and printable handouts.",
       count: "Classroom-ready",
       pin: "clay",
       rotate: "-1.4deg",

@@ -57,7 +57,7 @@ export default function ParentHandoutPage() {
         <h2 className="mt-7 font-display text-xl font-bold text-ink">The honest part</h2>
         <p className="mt-2 leading-relaxed text-ink">
           Much of the field work is physical and outdoors, the day often starts early, and apprenticeships take years to finish. Our
-          career pages spell out the hard parts of each job so your student can decide with eyes open.
+          state field guides list the hard parts of each trade beside the pay, so your student can decide with eyes open.
         </p>
 
         <h2 className="mt-7 font-display text-xl font-bold text-ink">Three things to do together</h2>
