@@ -21,19 +21,30 @@ function escapeIcsText(text: string): string {
 }
 
 function foldLine(line: string): string {
-  // iCalendar lines are supposed to wrap at 75 octets per line, and that
-  // budget includes the leading space RFC 5545 requires on a continuation
-  // line -- so each continuation carries 74 octets of content, not 75.
-  // Most calendar apps tolerate a line that runs one octet over, but
-  // folding at the spec-correct width keeps stricter importers happy.
-  if (line.length <= 75) return line;
-  let result = line.slice(0, 75);
-  let rest = line.slice(75);
-  while (rest.length > 0) {
-    result += "\r\n " + rest.slice(0, 74);
-    rest = rest.slice(74);
+  // iCalendar lines wrap at 75 octets (bytes), and that budget includes
+  // the leading space RFC 5545 requires on a continuation line, so each
+  // continuation carries 74 octets of content. Counted in UTF-8 bytes,
+  // not characters: a curly apostrophe or an accented letter is 2-3
+  // bytes, so counting characters let some lines run over. Splits only
+  // between whole characters, never inside a multi-byte one.
+  const encoder = new TextEncoder();
+  const parts: string[] = [];
+  let current = "";
+  let bytes = 0;
+  let limit = 75;
+  for (const ch of line) {
+    const size = encoder.encode(ch).length;
+    if (bytes + size > limit) {
+      parts.push(current);
+      current = "";
+      bytes = 0;
+      limit = 74;
+    }
+    current += ch;
+    bytes += size;
   }
-  return result;
+  parts.push(current);
+  return parts.join("\r\n ");
 }
 
 // `origin` (e.g. "https://www.breakgroundu.com") turns each step's site
