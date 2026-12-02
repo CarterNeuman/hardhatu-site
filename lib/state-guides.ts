@@ -10,6 +10,7 @@
 // always link the agency. Never imply a rule is nationwide.
 
 import { resolveProgramSlug } from "@/lib/program-slugs";
+import { LOCAL_BRANCHES } from "@/lib/states/local-branches";
 import { FLORIDA } from "@/lib/states/florida";
 import { ALABAMA } from "@/lib/states/alabama";
 import { SOUTH_CAROLINA } from "@/lib/states/south-carolina";
@@ -1405,7 +1406,14 @@ function withProgramLinks(g: StateGuide): StateGuide {
     ...g,
     trades: g.trades.map((t) => ({
       ...t,
-      training: t.training.map((o) => ({ ...o, programSlug: resolveProgramSlug(o) })),
+      training: t.training.flatMap((o) => {
+        const programSlug = resolveProgramSlug(o);
+        // Placeholder for a national program ("Check the union's site...")
+        // becomes the named local training centers, when we have them.
+        const locals = programSlug && /^Check the/i.test(o.where) ? LOCAL_BRANCHES[programSlug]?.[g.code] : undefined;
+        if (locals?.length) return locals.map((b) => ({ ...o, name: b.name, where: b.where, url: b.url, programSlug }));
+        return [{ ...o, programSlug }];
+      }),
     })),
   };
 }

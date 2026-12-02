@@ -1,6 +1,7 @@
 import fs from "fs";
 import path from "path";
 import { STATE_GUIDES, HIDDEN_STATE_GUIDES } from "@/lib/state-guides";
+import { LOCAL_BRANCHES } from "@/lib/states/local-branches";
 
 // Build-time guard: every state-guide training entry that links to a
 // national program page (programSlug, after lib/program-slugs.ts resolves
@@ -23,9 +24,19 @@ export function assertProgramLinks(): void {
       }
     }
   }
+  // The named-locals data (lib/states/local-branches.ts) must point at real
+  // program pages and real state codes, with absolute links.
+  const codes = new Set([...STATE_GUIDES, ...HIDDEN_STATE_GUIDES].map((g) => g.code));
+  for (const [slug, byState] of Object.entries(LOCAL_BRANCHES)) {
+    if (!pages.has(slug)) bad.push(`local-branches: program "${slug}" has no page`);
+    for (const [code, list] of Object.entries(byState)) {
+      if (!codes.has(code)) bad.push(`local-branches: ${slug} / unknown state "${code}"`);
+      for (const b of list) if (!/^https?:\/\/[^\s]+$/.test(b.url)) bad.push(`local-branches: ${slug} / ${code} / "${b.name}" has a bad url "${b.url}"`);
+    }
+  }
   if (bad.length > 0) {
     throw new Error(
-      `State guides link to ${bad.length} program page(s) that don't exist:\n  ${bad.join("\n  ")}\n` +
+      `Program links are broken (${bad.length}):\n  ${bad.join("\n  ")}\n` +
         `Fix: correct the programSlug in the state file, add an alias in lib/program-slugs.ts, or add the page in content/programs.`
     );
   }
