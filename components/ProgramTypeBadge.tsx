@@ -9,6 +9,8 @@
 const PROGRAM_TYPE_STYLES: Record<string, string> = {
   "Registered Apprenticeship": "bg-amber-soft text-amber",
   "Union Program": "bg-clay text-paper",
+  "Pre-Apprenticeship": "bg-[#1B5E3B] text-paper",
+  "Student Program": "border border-[#1B5E3B] bg-[#1B5E3B]/10 text-[#1B5E3B]",
   "Trade School": "bg-navy text-paper",
   "Certificate Program": "border border-steel text-steel bg-white/50",
   "Online Course": "bg-hairline text-ink",

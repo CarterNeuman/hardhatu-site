@@ -40,6 +40,8 @@ const KIND_FILTERS: { id: string; label: string; kinds: StateProgramKind[] }[] =
 const PROGRAM_TYPE_ORDER = [
   "Registered Apprenticeship",
   "Union Program",
+  "Pre-Apprenticeship",
+  "Student Program",
   "Trade School",
   "Certificate Program",
   "Online Course",
@@ -174,7 +176,11 @@ function StateListingCard({ l, state }: { l: StateProgramListing; state: Directo
         <span className="text-right text-[12px] font-semibold uppercase tracking-wide text-steel">{state.name}</span>
       </div>
       <div>
-        <h3 className="break-words font-display text-lg font-semibold leading-snug text-ink">{l.name}</h3>
+        <h3 className="break-words font-display text-lg font-semibold leading-snug text-ink">
+          <Link href={`/states/${state.slug}#${l.trades[0].slug}`} className="hover:text-navy hover:underline">
+            {l.name}
+          </Link>
+        </h3>
         <p className="mt-0.5 text-sm font-semibold text-clay">{l.where}</p>
       </div>
       <p className="text-sm leading-snug text-steel">{l.detail}</p>
@@ -199,6 +205,9 @@ function StateListingCard({ l, state }: { l: StateProgramListing; state: Directo
           Visit their site &rarr;
         </TrackedLink>
       )}
+      <Link href={`/states/${state.slug}#${l.trades[0].slug}`} className={`text-sm font-semibold text-[#1B5E3B] hover:underline ${l.url ? "" : "mt-auto"}`}>
+        More in the {state.name} guide &rarr;
+      </Link>
     </div>
   );
 }

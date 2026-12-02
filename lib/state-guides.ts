@@ -9,6 +9,7 @@
 // describe what the state agency requires per its own rules or forms, and
 // always link the agency. Never imply a rule is nationwide.
 
+import { resolveProgramSlug } from "@/lib/program-slugs";
 import { FLORIDA } from "@/lib/states/florida";
 import { ALABAMA } from "@/lib/states/alabama";
 import { SOUTH_CAROLINA } from "@/lib/states/south-carolina";
@@ -1394,13 +1395,28 @@ export const GEORGIA: StateGuide = {
 
 // PUBLISHED guides: everything on the live site (index, sitemap, nav, quizzes,
 // Action Plan, ROI page, counselor hub) reads STATE_GUIDES, so only these show.
-export const STATE_GUIDES: StateGuide[] = [GEORGIA, FLORIDA, ALABAMA, SOUTH_CAROLINA, NORTH_CAROLINA, TENNESSEE, MISSISSIPPI, LOUISIANA, ARKANSAS, KENTUCKY, VIRGINIA, WEST_VIRGINIA, TEXAS, OKLAHOMA, MISSOURI, KANSAS, NEW_MEXICO, COLORADO, NEBRASKA, IOWA, NORTH_DAKOTA, SOUTH_DAKOTA, MINNESOTA, WISCONSIN, ILLINOIS, MICHIGAN, INDIANA, OHIO, PENNSYLVANIA, MARYLAND, DELAWARE, NEW_JERSEY, CONNECTICUT, MASSACHUSETTS, RHODE_ISLAND, MAINE, NEW_HAMPSHIRE, VERMONT, NEW_YORK, MONTANA, IDAHO, WYOMING, UTAH, NEVADA, ARIZONA, CALIFORNIA, OREGON, WASHINGTON, ALASKA, HAWAII];
+// Every training entry's programSlug is resolved once here (old
+// spellings, untagged IEC/MC3/NCCCO entries, unknown slugs dropped), so
+// the guide's "How this kind of program works" links, the Find a Program
+// state filter and each program's "Where it runs" all agree. See
+// lib/program-slugs.ts.
+function withProgramLinks(g: StateGuide): StateGuide {
+  return {
+    ...g,
+    trades: g.trades.map((t) => ({
+      ...t,
+      training: t.training.map((o) => ({ ...o, programSlug: resolveProgramSlug(o) })),
+    })),
+  };
+}
+
+export const STATE_GUIDES: StateGuide[] = [GEORGIA, FLORIDA, ALABAMA, SOUTH_CAROLINA, NORTH_CAROLINA, TENNESSEE, MISSISSIPPI, LOUISIANA, ARKANSAS, KENTUCKY, VIRGINIA, WEST_VIRGINIA, TEXAS, OKLAHOMA, MISSOURI, KANSAS, NEW_MEXICO, COLORADO, NEBRASKA, IOWA, NORTH_DAKOTA, SOUTH_DAKOTA, MINNESOTA, WISCONSIN, ILLINOIS, MICHIGAN, INDIANA, OHIO, PENNSYLVANIA, MARYLAND, DELAWARE, NEW_JERSEY, CONNECTICUT, MASSACHUSETTS, RHODE_ISLAND, MAINE, NEW_HAMPSHIRE, VERMONT, NEW_YORK, MONTANA, IDAHO, WYOMING, UTAH, NEVADA, ARIZONA, CALIFORNIA, OREGON, WASHINGTON, ALASKA, HAWAII].map(withProgramLinks);
 
 // HIDDEN guides: fully researched, not launched. They don't exist on the live
 // site (404). Set SHOW_HIDDEN_STATES=1 (local dev or a Vercel preview) to
 // render /states/<slug> for review; they stay out of every list and the
 // sitemap and are marked noindex. To launch one, move it into STATE_GUIDES.
-export const HIDDEN_STATE_GUIDES: StateGuide[] = [];
+export const HIDDEN_STATE_GUIDES: StateGuide[] = ([] as StateGuide[]).map(withProgramLinks);
 
 export const SHOW_HIDDEN_STATES = process.env.SHOW_HIDDEN_STATES === "1";
 
