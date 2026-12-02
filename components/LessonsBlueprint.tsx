@@ -363,12 +363,12 @@ export function LessonsBlueprint({ lessons }: { lessons: BlueprintLesson[] }) {
         aria-label="The Learning Blueprint: a winding road connecting all 22 main lessons, grouped into four tiers from orientation basics to advanced practice, with 8 themed branches running their own short side roads out to 17 more lessons."
       >
         <defs>
-          <pattern id="hhu-grid" width={40} height={40} patternUnits="userSpaceOnUse">
+          <pattern id="bgu-grid" width={40} height={40} patternUnits="userSpaceOnUse">
             <path d="M40 0H0V40" fill="none" stroke="rgba(207,232,242,.06)" strokeWidth={1} />
           </pattern>
         </defs>
         <rect x={0} y={0} width={CANVAS_W} height={SHEET_H} fill="var(--blue)" />
-        <rect x={0} y={0} width={CANVAS_W} height={SHEET_H} fill="url(#hhu-grid)" />
+        <rect x={0} y={0} width={CANVAS_W} height={SHEET_H} fill="url(#bgu-grid)" />
         <rect
           x={14}
           y={14}

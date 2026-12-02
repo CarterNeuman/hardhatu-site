@@ -38,15 +38,30 @@
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import { useUser } from "@clerk/nextjs";
 import { SignInDialogButton } from "@/components/SignInDialog";
-import { HardHatMark } from "@/components/Header";
+import { BrandMark } from "@/components/BrandMark";
 
 // Dismissing the gate ("No thanks, keep reading") hides it for this
 // browser -- only reachable when allowGuest is true.
-const STORAGE_KEY = "hhu_gate_dismissed";
+const STORAGE_KEY = "bgu_gate_dismissed";
 // Per-source clock start time for the "timed" variant (see the comment
 // above) -- keyed by `source` so each lesson/page gets its own fresh
 // delay the first time it's seen, but reloading that same page doesn't.
-const TIMER_KEY_PREFIX = "hhu_gate_started:";
+const TIMER_KEY_PREFIX = "bgu_gate_started:";
+// Keys from before the rename (hhu_ = the site's old name). Read once and
+// carried over so returning visitors who already dismissed the prompt
+// don't see it again. Safe to delete after mid-2027.
+const LEGACY_STORAGE_KEY = "hhu_gate_dismissed";
+const LEGACY_TIMER_KEY_PREFIX = "hhu_gate_started:";
+function readWithLegacy(key: string, legacyKey: string): string | null {
+  const value = localStorage.getItem(key);
+  if (value !== null) return value;
+  const old = localStorage.getItem(legacyKey);
+  if (old !== null) {
+    localStorage.setItem(key, old);
+    localStorage.removeItem(legacyKey);
+  }
+  return old;
+}
 
 export function EmailGate({
   source,
@@ -91,7 +106,7 @@ export function EmailGate({
     let dismissed = false;
     if (allowGuest) {
       try {
-        dismissed = localStorage.getItem(STORAGE_KEY) === "1";
+        dismissed = readWithLegacy(STORAGE_KEY, LEGACY_STORAGE_KEY) === "1";
       } catch {
         // Private browsing / storage blocked: fall back to showing the
         // gate like a first-time visitor rather than crashing.
@@ -108,7 +123,7 @@ export function EmailGate({
     const timerKey = `${TIMER_KEY_PREFIX}${source}`;
     let startedAt: number;
     try {
-      const stored = localStorage.getItem(timerKey);
+      const stored = readWithLegacy(timerKey, `${LEGACY_TIMER_KEY_PREFIX}${source}`);
       const parsed = stored ? Number(stored) : NaN;
       if (Number.isFinite(parsed)) {
         startedAt = parsed;
@@ -167,7 +182,7 @@ export function EmailGate({
                 header, so the gate reads as unmistakably this site's own
                 even when someone lands on it mid-article from a link. */}
             <div className="flex items-center gap-2">
-              <HardHatMark size={22} />
+              <BrandMark size={22} />
               <span className="font-display text-[17px] font-extrabold text-ink">
                 breakground<span className="text-amber">U</span>
               </span>

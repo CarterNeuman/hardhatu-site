@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { BrandMark } from "@/components/BrandMark";
 
 // Site-wide fallback social preview image, picked up automatically by
 // every page that doesn't define its own more specific opengraph-image
@@ -34,7 +35,7 @@ export default function Image() {
         }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: 22 }}>
-          <div style={{ width: 18, height: 70, backgroundColor: "#8C6217" }} />
+          <BrandMark size={76} />
           <div style={{ fontSize: 42, fontWeight: 700, color: "#1C2B33", letterSpacing: -1 }}>
             BreakGroundU
           </div>

@@ -349,7 +349,7 @@ export default function HomePage() {
 }
 
 // Thin-stroke ("blueprint line-art") icons for the hero tiles, same visual
-// language as Icon.tsx / HardHatMark: 1.6px strokes, currentColor,
+// language as Icon.tsx / BrandMark: 1.6px strokes, currentColor,
 // rounded caps/joins, minimal fill. Kept local to this page since they're
 // specific to these four options, not a reusable content-type icon.
 function PathIconHands({ className }: { className?: string }) {

@@ -1,4 +1,4 @@
-// The "Blueprint" badge -- same tile-badge treatment as HardHatMark
+// The "Blueprint" badge -- same tile-badge treatment as BrandMark
 // (components/Header.tsx): a rounded navy tile, paper-colored flourish,
 // amber tool laid diagonally across it. Here the flourish is the
 // blueprint sheet itself (two ruled plan lines plus a sketched floor-plan

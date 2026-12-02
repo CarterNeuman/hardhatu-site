@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { HardHatMark } from "./Header";
+import { BrandMark } from "@/components/BrandMark";
 import { CATEGORY_SLUG } from "@/lib/content-client";
 import type { Career } from "@/lib/types";
 
@@ -17,7 +17,7 @@ export function Footer({
       <div className="mx-auto grid max-w-6xl grid-cols-2 gap-8 px-6 py-10 md:grid-cols-5">
         <div className="col-span-2">
           <div className="flex items-center gap-2 font-display text-lg font-bold text-paper">
-            <HardHatMark size={28} />
+            <BrandMark size={28} />
             <span>
               breakground<span className="text-amber-soft">U</span>
             </span>

@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { BrandMark } from "@/components/BrandMark";
 
 // Twitter Card counterpart to app/opengraph-image.tsx -- same image,
 // kept as its own file (Next.js's file-based convention) rather than
@@ -32,7 +33,7 @@ export default function Image() {
         }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: 22 }}>
-          <div style={{ width: 18, height: 70, backgroundColor: "#8C6217" }} />
+          <BrandMark size={76} />
           <div style={{ fontSize: 42, fontWeight: 700, color: "#1C2B33", letterSpacing: -1 }}>
             BreakGroundU
           </div>

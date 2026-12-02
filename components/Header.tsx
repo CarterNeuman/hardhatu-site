@@ -9,6 +9,7 @@ import { urlFor, CATEGORY_SLUG } from "@/lib/content-client";
 import type { Career, Concept, GetHired } from "@/lib/types";
 import { useMyState } from "@/lib/my-state";
 import { trackEvent } from "@/lib/analytics";
+import { BrandMark } from "@/components/BrandMark";
 
 // Header navigation clicks (to-do: "Track clicks on the 5 header
 // buttons"), logged as nav_click to GA4 and our own analytics_events:
@@ -23,29 +24,6 @@ function trackNav(href: string, source: string, from: string, category?: string)
   trackEvent("nav_click", { content_id: href, source, category, from });
 }
 
-// The "Solid Mark, Tile Badge" logo: a rounded navy tile holding a
-// shovel breaking a cracked ground line, amber handle, amber knob where
-// it meets the blade. Colors are fixed rather than currentColor since
-// the mark is its own self-contained badge, unlike the old thin-stroke icon.
-// (Component name kept as HardHatMark to avoid touching its import sites;
-// it no longer draws a hard hat.)
-export function HardHatMark({ size = 22, className = "" }: { size?: number; className?: string }) {
-  return (
-    <svg viewBox="0 0 200 200" width={size} height={size} className={className} aria-hidden="true">
-      <rect x="2" y="2" width="196" height="196" rx="28" fill="#1F3F52" />
-      <polygon points="20,130 82,130 70,137 86,144 20,144" fill="#EFEDE6" />
-      <polygon points="180,130 118,130 130,137 114,144 180,144" fill="#EFEDE6" />
-      <g transform="translate(-6,-6)">
-        <g transform="translate(100,100) scale(0.95) rotate(-25) translate(-100,-100)">
-          <line x1="100" y1="35" x2="100" y2="118" stroke="#B67F1E" strokeWidth={10} strokeLinecap="round" />
-          <path d="M78,105 L122,105 L114,142 A6,6 0 0 1 108,148 L92,148 A6,6 0 0 1 86,142 Z" fill="#EFEDE6" />
-          <line x1="100" y1="112" x2="100" y2="140" stroke="#1F3F52" strokeWidth={2} />
-          <circle cx="100" cy="100" r="7" fill="#B67F1E" />
-        </g>
-      </g>
-    </svg>
-  );
-}
 
 // Header is a client component rendered by the root layout, so whatever
 // it's handed is serialized into EVERY page on the site. app/layout.tsx
@@ -129,7 +107,7 @@ export function Header({
       <header className="sticky top-0 z-40 border-b border-hairline bg-paper print:hidden">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-5 py-3 xl:gap-4 xl:px-6">
           <Link href="/" onClick={() => trackNav("/", "logo", pathname)} className="flex shrink-0 items-center gap-2 font-display text-[1.7rem] font-bold tracking-tight text-ink lg:text-[1.45rem] xl:text-[1.7rem]">
-            <HardHatMark size={32} />
+            <BrandMark size={32} />
             <span>
               breakground<span className="text-amber">U</span>
             </span>

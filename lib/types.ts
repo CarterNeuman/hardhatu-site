@@ -179,7 +179,7 @@ export const PhaseSchema = z.object({
   whatCanGoWrong: z.string().optional(),
   // Four "big picture" fields added so Phases teaches real industry
   // intuition, not just a summary of activities. All optional and meant to
-  // be used selectively (see hardhatu-overview notes): not every phase will
+  // be used selectively (see the platform overview notes): not every phase will
   // have a strong fit for all four, e.g. Operations & Maintenance won't have
   // much of a costOfChangeCurve story since it's the cheapest phase to
   // change things in.

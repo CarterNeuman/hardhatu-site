@@ -15,7 +15,7 @@ import styles from "./SoftwareDeskIntro.module.css";
 // its links. Real content is now ALWAYS rendered in normal flow, with the
 // animation as a purely decorative, always-aria-hidden overlay on top of
 // it that fades away — never the only copy of the content.
-const SESSION_KEY = "hhu-software-intro-seen";
+const SESSION_KEY = "bgu-software-intro-seen";
 
 export type SoftwarePreviewGroup = { category: string; tools: string[] };
 

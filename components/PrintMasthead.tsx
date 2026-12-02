@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { HardHatMark } from "@/components/Header";
+import { BrandMark } from "@/components/BrandMark";
 
 // The branded top of every printed BreakGroundU page. Hidden on screen.
 //  - Pages with their own print layout render <PrintMasthead> with a title
@@ -45,7 +45,7 @@ export function PrintMasthead({
     <div data-print-masthead={site ? "site" : "page"} className="bgu-print-masthead hidden print:block">
       <div className="flex items-end justify-between gap-6">
         <div className="flex items-center gap-2 font-display text-[19pt] font-bold leading-none tracking-tight text-black">
-          <HardHatMark size={22} />
+          <BrandMark size={22} />
           <span>
             breakground<span className="text-amber">U</span>
           </span>

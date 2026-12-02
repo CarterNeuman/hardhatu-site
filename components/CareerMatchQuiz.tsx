@@ -25,7 +25,7 @@ const MAX_MATCHES_COMPACT = 3;
 // reload (OAuth redirect included) picks up right where it left off.
 // sessionStorage, not localStorage, deliberately: this should survive a
 // same-tab reload, not persist indefinitely across visits.
-const PENDING_RESULT_KEY = "hhu_quiz_pending_result";
+const PENDING_RESULT_KEY = "bgu_quiz_pending_result";
 
 type StoredQuizResult = {
   result: string;
