@@ -169,8 +169,8 @@ export default function PrivacyPage() {
           <p className="mt-3">
             We also keep our own log of a few specific actions: clicking through to an outside
             program, employer or job listing (so we can tell a partner how many clicks their
-            listing got), opening a state guide, and using the site&apos;s main menus (so we know
-            which pages people look for). Each entry holds only what was clicked, where on the
+            listing got), opening a state guide, using the site&apos;s main menus, and the background
+            you pick on the career changers page (so we know which pages and paths people look for). Each entry holds only what was clicked, where on the
             site, and when. It never holds your name, email or IP address. If you&apos;re signed in,
             the entry also carries your account&apos;s ID so we can count how many accounts are active;
             we only ever look at these in totals.

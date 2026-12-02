@@ -343,6 +343,7 @@ function buildColumns({
         { href: "/action-plan/my-plans", label: "Your saved plans", signedIn: true },
         { href: "/counselors", label: "For counselors & teachers", note: "Classroom-ready tools" },
         { href: "/for-parents", label: "For parents", note: "Is construction right for my teen?" },
+        { href: "/career-changers", label: "Switching careers", note: "Changing jobs or just out of college" },
         { href: "/resources", label: "All resources", note: "Everything on one board" },
         { href: "/about", label: "About BreakGroundU" },
         { href: "/contact", label: "Contact" },

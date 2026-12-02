@@ -107,6 +107,15 @@ export default function ResourcesIndexPage() {
       pin: "amber",
       rotate: "0.9deg",
     },
+    {
+      href: "/career-changers",
+      kind: "lesson",
+      title: "Switching Careers",
+      description: "Changing jobs or just out of college? What your work carries over to, what switching costs, and help paying for training.",
+      count: "Adults and grads",
+      pin: "clay",
+      rotate: "-0.8deg",
+    },
   ];
 
   return (
