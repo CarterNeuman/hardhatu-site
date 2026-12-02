@@ -13,6 +13,8 @@ import { EmailGate } from "@/components/EmailGate";
 import { JobHuntRail } from "@/components/JobHuntRail";
 import { StateGuideLinks } from "@/components/StateGuideLinks";
 import { TrackedLink } from "@/components/TrackedLink";
+import { ProgramWhereItRuns } from "@/components/ProgramWhereItRuns";
+import { getProgramBranches } from "@/lib/state-programs";
 
 export function generateStaticParams() {
   const { programs } = getAllContent();
@@ -103,6 +105,16 @@ export default async function ProgramPage({
                 </div>
               </div>
             )}
+
+            <ProgramWhereItRuns
+              programId={program.id}
+              rows={getProgramBranches(program.slug).map((r) => ({
+                code: r.code,
+                name: r.name,
+                slug: r.slug,
+                branches: r.branches.map((b) => ({ name: b.name, where: b.where, url: b.url, generic: b.generic })),
+              }))}
+            />
 
             <StateGuideLinks programSlug={program.slug} />
 
