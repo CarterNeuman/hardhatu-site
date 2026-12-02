@@ -11,6 +11,10 @@ import { StateGuidePrint } from "@/components/StateGuidePrint";
 import { ViewTracker } from "@/components/ViewTracker";
 import { getAllContent, getBySlug, getRelated, getProgramsForCareer, getJobHuntGuides, urlFor } from "@/lib/content";
 import type { AnyContent, Career } from "@/lib/types";
+import { assertProgramLinks } from "@/lib/program-links-check";
+
+// Fails the build if a state guide links to a program page that doesn't exist.
+assertProgramLinks();
 
 // /states/[slug]: a hand-researched state field guide, written for school
 // counselors, CTAE teachers, parents and students. Facts live in

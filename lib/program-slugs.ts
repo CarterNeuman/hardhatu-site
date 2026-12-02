@@ -22,8 +22,7 @@ const ALIASES: Record<string, string | null> = {
   "iuoe-equipment-operator-apprenticeship": "iuoe-heavy-equipment-operator-apprenticeship",
   "ibew-electrician-apprenticeship": "ibew-neca-electrical-apprenticeship",
   "iupat-glaziers-apprenticeship": "iupat-glazier-apprenticeship",
-  "ua-sprinkler-fitter-apprenticeship": null,
-  "ua-669-sprinkler-fitter-apprenticeship": null,
+  "ua-669-sprinkler-fitter-apprenticeship": "ua-sprinkler-fitter-apprenticeship",
   "finishing-trades-institute-apprenticeship": null,
   "re-jatc-solar-apprenticeship": null,
   "hfiaw-insulator-apprenticeship": null,
@@ -43,6 +42,10 @@ const BY_NAME: [RegExp, string][] = [
   [/Home Builders Institute|\bHBI\b|BuildStrong/, "hbi-pre-apprenticeship"],
   [/Path to Pro/i, "home-depot-path-to-pro"],
   [/Job Corps/i, "job-corps-construction-trades"],
+  // Union sprinkler locals (669 nationally, plus metro locals like 550,
+  // 696, 821). Capital F on purpose: "Sprinkler fitters" alone is a trade
+  // name, not a program.
+  [/Sprinkler Fitters (JATC|Local|union)|UA Sprinkler Fitters|Road Sprinkler Fitters/, "ua-sprinkler-fitter-apprenticeship"],
 ];
 
 export function resolveProgramSlug(o: Pick<TrainingOption, "name" | "programSlug">): string | undefined {

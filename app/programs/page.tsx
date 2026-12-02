@@ -3,6 +3,10 @@ import Link from "next/link";
 import { getAllContent } from "@/lib/content";
 import { ProgramsDirectory, type SearchableProgram } from "@/components/ProgramsDirectory";
 import { STATE_GUIDES } from "@/lib/state-guides";
+import { assertProgramLinks } from "@/lib/program-links-check";
+
+// Fails the build if a state guide links to a program page that doesn't exist.
+assertProgramLinks();
 
 export const metadata: Metadata = {
   title: "Find a Program",

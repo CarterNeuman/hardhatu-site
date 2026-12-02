@@ -1,6 +1,10 @@
 import { NextResponse } from "next/server";
 import { STATE_GUIDES } from "@/lib/state-guides";
 import { getStatePrograms } from "@/lib/state-programs";
+import { assertProgramLinks } from "@/lib/program-links-check";
+
+// Fails the build if a state guide links to a program page that doesn't exist.
+assertProgramLinks();
 
 // One state's programs for the Find a Program state filter, prebuilt at
 // build time (one static JSON file per state) so the directory page stays
