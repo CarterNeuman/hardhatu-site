@@ -26,7 +26,7 @@ export default function ParentHandoutPage() {
         <PrintButton />
       </div>
 
-      <article className="rounded-lg border-2 border-ink bg-white p-8 print:rounded-none print:border-0 print:p-0">
+      <article className="rounded-lg border-2 border-ink bg-white p-8 print:rounded-none print:border-0 print:p-0 print:break-inside-auto">
         <p className="text-xs font-semibold uppercase tracking-[0.2em] text-clay">For parents and families</p>
         <h1 className="mt-2 font-display text-4xl font-bold leading-tight text-ink">Is construction a real option for my kid?</h1>
         <p className="mt-3 text-lg leading-relaxed text-steel">
@@ -76,14 +76,10 @@ export default function ParentHandoutPage() {
           </li>
         </ol>
 
-        <p className="mt-6 leading-relaxed text-ink">
-          More for parents, including the questions families ask most and warning signs to check before signing up for any program:{" "}
-          <strong>breakgroundu.com/for-parents</strong>
-        </p>
-
         <p className="mt-8 border-t border-hairline pt-4 text-sm text-steel">
           BreakGroundU is a free construction careers guide with no ads. Pay figures come from the U.S. Bureau of Labor Statistics;
-          licensing and training details come from state agencies. Questions: contact@breakgroundu.com
+          licensing and training details come from state agencies. More for parents: breakgroundu.com/for-parents. Questions:
+          contact@breakgroundu.com
         </p>
       </article>
     </div>

@@ -68,8 +68,7 @@ const WORRIES: { q: string; a: React.ReactNode }[] = [
     q: "Is it safe?",
     a: (
       <>
-        It carries real risk: construction had 1,034 deaths in 2024, and falls are the leading cause. Good employers train for it
-        (the{" "}
+        The work has real risks, and good employers take them seriously: new workers get safety training (the{" "}
         <Link href="/concepts/osha-10-30-training" className="font-semibold text-navy hover:underline">OSHA 10</Link> course is
         common), and federal rules keep workers under 18 off roofs and out of trenches unless they&rsquo;re in a registered
         apprenticeship or school work program. Ask any employer how they train new people.
@@ -321,9 +320,7 @@ export default function ForParentsPage() {
       </section>
 
       <p className="mt-8 text-xs leading-relaxed text-steel">
-        Sources: pay from the U.S. Bureau of Labor Statistics (May 2025); tuition from the College Board (2025-26); construction
-        deaths from{" "}
-        <a href="https://www.osha.gov/stopfalls/fatfacts" className="underline">OSHA</a> (2024 data); rules for workers under 18 from
+        Sources: pay from the U.S. Bureau of Labor Statistics (May 2025); tuition from the College Board (2025-26); rules for workers under 18 from
         the{" "}
         <a href="https://www.dol.gov/agencies/whd/child-labor/faq" className="underline">U.S. Department of Labor</a>; apprenticeship
         facts from{" "}
