@@ -167,10 +167,13 @@ export default function PrivacyPage() {
             from, so we can report total visits back to them. It never identifies a student.
           </p>
           <p className="mt-3">
-            We also log when a visitor clicks through to an outside program, employer, or job
-            listing, so we can tell a partner how many clicks their own listing got. That log is
-            just the listing and category clicked, no visitor-identifying information, and it is
-            never tied to your account.
+            We also keep our own log of a few specific actions: clicking through to an outside
+            program, employer or job listing (so we can tell a partner how many clicks their
+            listing got), opening a state guide, and using the site&apos;s main menus (so we know
+            which pages people look for). Each entry holds only what was clicked, where on the
+            site, and when. It never holds your name, email or IP address. If you&apos;re signed in,
+            the entry also carries your account&apos;s ID so we can count how many accounts are active;
+            we only ever look at these in totals.
           </p>
         </section>
 

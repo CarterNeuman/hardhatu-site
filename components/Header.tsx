@@ -8,6 +8,20 @@ import { Icon, type IconKind } from "@/components/Icon";
 import { urlFor, CATEGORY_SLUG } from "@/lib/content-client";
 import type { Career, Concept, GetHired } from "@/lib/types";
 import { useMyState } from "@/lib/my-state";
+import { trackEvent } from "@/lib/analytics";
+
+// Header navigation clicks (to-do: "Track clicks on the 5 header
+// buttons"), logged as nav_click to GA4 and our own analytics_events:
+//  - content_id: the page the link goes to
+//  - source: where the link sits ("header" = the desktop Start-here row,
+//    "tab_bar" = the phone tab bar, "explore" / "explore_mobile" = the
+//    Explore menu, "logo")
+//  - category: the Explore column, when there is one
+//  - from: the page the click happened on
+// Opening the Explore or mobile menu logs nav_menu_open.
+function trackNav(href: string, source: string, from: string, category?: string) {
+  trackEvent("nav_click", { content_id: href, source, category, from });
+}
 
 // The "Solid Mark, Tile Badge" logo: a rounded navy tile holding a
 // shovel breaking a cracked ground line, amber handle, amber knob where
@@ -114,7 +128,7 @@ export function Header({
     <>
       <header className="sticky top-0 z-40 border-b border-hairline bg-paper print:hidden">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-5 py-3 xl:gap-4 xl:px-6">
-          <Link href="/" className="flex shrink-0 items-center gap-2 font-display text-[1.7rem] font-bold tracking-tight text-ink lg:text-[1.45rem] xl:text-[1.7rem]">
+          <Link href="/" onClick={() => trackNav("/", "logo", pathname)} className="flex shrink-0 items-center gap-2 font-display text-[1.7rem] font-bold tracking-tight text-ink lg:text-[1.45rem] xl:text-[1.7rem]">
             <HardHatMark size={32} />
             <span>
               breakground<span className="text-amber">U</span>
@@ -131,6 +145,7 @@ export function Header({
                 <Link
                   key={item.href}
                   href={item.href}
+                  onClick={() => trackNav(item.href, "header", pathname)}
                   aria-current={active ? "page" : undefined}
                   className={
                     plan
@@ -150,7 +165,10 @@ export function Header({
             <div ref={exploreRef} className="relative ml-1">
               <button
                 type="button"
-                onClick={() => setExploreOpen((v) => !v)}
+                onClick={() => {
+                  if (!exploreOpen) trackEvent("nav_menu_open", { source: "explore", from: pathname });
+                  setExploreOpen((v) => !v);
+                }}
                 aria-expanded={exploreOpen}
                 aria-controls="explore-panel"
                 className={`inline-flex items-center gap-1.5 whitespace-nowrap border px-3 py-1.5 text-[0.95rem] font-semibold transition-colors ${
@@ -167,7 +185,14 @@ export function Header({
                 >
                   <div className="grid grid-cols-4 gap-8">
                     {columns.map((col) => (
-                      <ExploreColumn key={col.title} col={col} onNavigate={() => setExploreOpen(false)} />
+                      <ExploreColumn
+                        key={col.title}
+                        col={col}
+                        onNavigate={(href) => {
+                          trackNav(href, "explore", pathname, col.title);
+                          setExploreOpen(false);
+                        }}
+                      />
                     ))}
                   </div>
                 </div>
@@ -196,7 +221,10 @@ export function Header({
               Start-here pages are in the bottom tab bar instead. */}
           <button
             type="button"
-            onClick={() => setMobileOpen((v) => !v)}
+            onClick={() => {
+              if (!mobileOpen) trackEvent("nav_menu_open", { source: "explore_mobile", from: pathname });
+              setMobileOpen((v) => !v);
+            }}
             className="inline-flex items-center gap-2 border border-ink px-3 py-1.5 text-[0.96rem] font-medium text-ink lg:hidden"
             aria-expanded={mobileOpen}
             aria-controls="mobile-explore"
@@ -229,7 +257,14 @@ export function Header({
             </div>
             <div className="mt-5 grid gap-7 sm:grid-cols-2">
               {columns.map((col) => (
-                <ExploreColumn key={col.title} col={col} onNavigate={() => setMobileOpen(false)} />
+                <ExploreColumn
+                  key={col.title}
+                  col={col}
+                  onNavigate={(href) => {
+                    trackNav(href, "explore_mobile", pathname, col.title);
+                    setMobileOpen(false);
+                  }}
+                />
               ))}
             </div>
           </nav>
@@ -316,10 +351,10 @@ function buildColumns({
   ];
 }
 
-function ExploreColumn({ col, onNavigate }: { col: ExploreCol; onNavigate: () => void }) {
+function ExploreColumn({ col, onNavigate }: { col: ExploreCol; onNavigate: (href: string) => void }) {
   const link = (l: ExploreLink) => (
     <li key={l.href}>
-      <Link href={l.href} onClick={onNavigate} className="group block py-1">
+      <Link href={l.href} onClick={() => onNavigate(l.href)} className="group block py-1">
         <span className="text-sm font-semibold leading-snug text-ink group-hover:text-navy group-hover:underline">{l.label}</span>
         {l.note && <span className="block text-xs leading-snug text-steel">{l.note}</span>}
       </Link>
@@ -358,6 +393,7 @@ function MobileTabBar({ pathname }: { pathname: string }) {
             <li key={item.href}>
               <Link
                 href={item.href}
+                onClick={() => trackNav(item.href, "tab_bar", pathname)}
                 aria-current={active ? "page" : undefined}
                 aria-label={item.label}
                 className={`flex h-20 flex-col items-center justify-center gap-0.5 border-t-2 px-1 text-center leading-[1.05] text-[12px] font-semibold ${
