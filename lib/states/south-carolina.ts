@@ -351,10 +351,10 @@ export const SOUTH_CAROLINA: StateGuide = {
     {
       title: "Work-based learning that counts",
       detail:
-        "The SC Department of Education counts registered youth apprenticeships as a work-based learning experience, often run with a technical college through dual enrollment.",
+        "The SC Department of Education counts youth apprenticeships, open to students 16 and older who earn while they learn, as a work-based learning experience.",
       source: {
-        label: "SC Department of Education, 2025-26 work-based learning guidelines",
-        url: "https://findyourfuture.sc.gov/sites/dewwop/files/Documents/Images/2025-26%20Work-Based%20Learning%20Implementation%20Guidelines%20(1).docx",
+        label: "SC Department of Education, work-based learning definitions (youth apprenticeship)",
+        url: "https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/business-and-industry/sc-cte-engagement-opportunities/",
       },
     },
   ],
