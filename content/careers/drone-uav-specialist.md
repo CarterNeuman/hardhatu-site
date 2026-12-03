@@ -8,16 +8,16 @@ isEntryRole: false
 payTimeline:
   unit: annual
   entry:
-    low: 37520
-    high: 45430
+    low: 42000
+    high: 55000
   fiveYear:
-    low: 54240
-    high: 66700
+    low: 60000
+    high: 79000
   tenYear:
-    low: 66700
-    high: 81630
-  source: "U.S. Bureau of Labor Statistics, Occupational Employment and Wage Statistics (OEWS), Surveying and Mapping Technicians (SOC 17-3031), national data; no BLS code exists specifically for drone/UAV operation; this is the closest classification given how much of the role's field data-collection work overlaps with ground survey crews"
-  asOf: "May 2025"
+    low: 85000
+    high: 105000
+  source: "Payscale, Drone Pilot (2026: hourly median $29.39, about $61,000 a year, 10th to 90th percentile about $40,000 to $101,000; experienced drone pilots median $79,000, 75th percentile $85,000) and ZipRecruiter, Drone Operations (June 2026 average $54,588), cross-checked against 2026 construction postings (Kiewit, McCarthy). ZipRecruiter's general Drone Pilot average (about $131,000) is left out because it is dominated by defense and aerospace roles"
+  asOf: "2026"
 whatIs: >
   A Drone/UAV Specialist operates unmanned aircraft to capture aerial
   photos, video, and survey-grade topographic data for a construction

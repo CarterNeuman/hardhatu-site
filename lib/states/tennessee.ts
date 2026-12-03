@@ -377,8 +377,8 @@ export const TENNESSEE: StateGuide = {
     {
       title: "Union and open-shop training centers",
       detail:
-        "Electrical JATCs in Nashville, Memphis, Chattanooga, Knoxville and Oak Ridge, Plumbers & Pipefitters Local 572 in Nashville, and ABC Greater Tennessee's academies in Nashville and Knoxville all train while you work.",
-      source: { label: "ServiceTitan, Tennessee electrician apprenticeships", url: "https://servicetitan.com/blog/electrician-schools-in-tennessee" },
+        "Union electrical JATCs in Nashville, Memphis, Chattanooga, Knoxville and Oak Ridge train apprentices while they work.",
+      source: { label: "electrical training ALLIANCE (IBEW/NECA), find a training center", url: "https://www.electricaltrainingalliance.org/locateaTrainingCenter/Inside" },
     },
   ],
   sources: [

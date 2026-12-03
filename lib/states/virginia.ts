@@ -37,7 +37,7 @@ const IBEW_666: TrainingOption = {
   kind: "union",
   where: "Richmond / North Chesterfield",
   detail: "Paid union electrical apprenticeship run by IBEW and NECA contractors.",
-  url: "https://tradecolleges.org/apprenticeships-in/virginia/electrician",
+  url: "https://www.rjatc.org/",
   programSlug: "ibew-neca-electrical-apprenticeship",
 };
 const IBEW_1340: TrainingOption = { ...IBEW_666, name: "IBEW Local 1340 / Hampton Roads Electrical Industry JATC", where: "Newport News (Hampton Roads region)" };
@@ -372,7 +372,7 @@ export const VIRGINIA: StateGuide = {
     FASTFORWARD,
     YRA_SRC,
     ABC_VA_SRC,
-    { label: "Virginia Business, Northern Virginia data center construction and electrician demand", url: "https://virginiabusiness.com/" },
+    { label: "Virginia JLARC, Data Centers in Virginia (Dec. 2024): most of the industry's economic impact comes from construction", url: "https://jlarc.virginia.gov/landing-2024-data-centers-in-virginia.asp" },
     { label: "BEA Regional Price Parities by state, 2024", url: "https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area" },
   ],
 };

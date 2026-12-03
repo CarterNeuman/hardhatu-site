@@ -7,16 +7,16 @@ import { trade, ol, LEARN_ON_JOB, UA_669, NEIEP, national, type Spec, type Trade
 const S = "Arkansas";
 
 const ACLB: SourceRef = {
-  label: "Levelset, Arkansas contractor licensing ($50,000 commercial, $2,000 residential; Contractors Licensing Board)",
-  url: "https://www.levelset.com/blog/arkansas-contractor-licensing-guide",
+  label: "Arkansas Contractors Licensing Board, when a license is required ($50,000 commercial, over $2,000 residential)",
+  url: "https://labor.arkansas.gov/licensing/arkansas-contractors-licensing-board/apply-for-contractors-license-registration/",
 };
 const ELECTRICAL: SourceRef = {
   label: "Arkansas Department of Labor and Licensing, Electrical Inspection and Licensing (Board of Electrical Examiners)",
   url: "https://labor.arkansas.gov/labor/code-enforcement/electrical-inspection-and-licensing/",
 };
 const ELECTRICAL_HOURS: SourceRef = {
-  label: "Workiz, Arkansas electrical license requirements (8,000 hours journeyman, 2,000 more for master)",
-  url: "https://www.workiz.com/blog/tips-tricks/arkansas-electrical-license-requirements/",
+  label: "Arkansas Board of Electrical Examiners, experience requirements (journeyman 8,000 hours OJT, master 12,000 hours)",
+  url: "https://labor.arkansas.gov/wp-content/uploads/Employment_Verification-AR-2.0.pdf",
 };
 const PLUMBING: SourceRef = {
   label: "Arkansas Department of Health, rules for master, journeyman and apprentice plumber licenses",
@@ -32,12 +32,12 @@ const SPRINKLER: SourceRef = {
   url: "https://labor.arkansas.gov/licensing/fire-protection-licensing-board/licensing-information/",
 };
 const ACEF_SRC: SourceRef = {
-  label: "Arkansas Money & Politics, ACEF training programs (over 15,000 apprentices since 1994)",
-  url: "https://workhands.com/news/building-tomorrow-acef-training-programs-making-progress-in-filling-state-s-labor-gap-arkansas-money-politics",
+  label: "Arkansas Construction Education Foundation (ACEF), apprenticeship training",
+  url: "https://myacef.org/",
 };
 const YOUTH_ELECTRICAL: SourceRef = {
-  label: "Staley Electric, Arkansas youth electrical apprenticeship for 16- and 17-year-olds",
-  url: "https://staleyelectric.applytojob.com/apply/hkVT7I6by1/Youth-Apprenticeship-Program",
+  label: "Arkansas electrician apprenticeship rules (apprentices at least 16; 8,000 hours toward the journeyman exam)",
+  url: "https://codeofarrules.arkansas.gov/Rules/PartDocument?partID=673",
 };
 const WORKFORCE_CHALLENGE: SourceRef = { label: "Arkansas Division of Higher Education, Arkansas Workforce Challenge Scholarship", url: "https://sams.adhe.edu/Scholarship/Details/AWC" };
 
@@ -46,30 +46,30 @@ const ACEF: TrainingOption = {
   kind: "open-shop",
   where: "Little Rock, with classes in other cities around the state",
   detail:
-    "The state's largest construction apprenticeship program, using NCCER curriculum: two- and four-year apprenticeships while you work for a sponsoring employer. ACEF has trained over 15,000 apprentices since 1994.",
-  url: "https://workhands.com/news/building-tomorrow-acef-training-programs-making-progress-in-filling-state-s-labor-gap-arkansas-money-politics",
+    "A Little Rock nonprofit that runs construction apprenticeships: you work full time for a sponsoring employer, take classes at ACEF and earn nationally recognized certifications.",
+  url: "https://myacef.org/",
 };
 const ABC_AR: TrainingOption = {
   name: "ABC Arkansas, Arkansas Construction Trades Academy",
   kind: "open-shop",
   where: "North Little Rock",
   detail: "Registered apprenticeships run by the Associated Builders and Contractors of Arkansas, including electrical, plumbing, masonry and HVAC.",
-  url: "https://www.constructionexec.com/article/filling-a-void-in-arkansas",
+  url: "https://www.abcark.org/",
 };
 const AR_JATCS: TrainingOption = {
   name: "IBEW electrical JATCs",
   kind: "union",
   where: "Little Rock (Local 295), El Dorado (Local 436), Fort Smith and Jonesboro",
   detail: "Paid union electrical apprenticeships run by IBEW locals and NECA contractors.",
-  url: "https://tradecolleges.org/apprenticeships-in/arkansas/electrician",
+  url: "https://www.electricaltrainingalliance.org/locateaTrainingCenter/Inside",
   programSlug: "ibew-neca-electrical-apprenticeship",
 };
 const AR_COLLEGES: TrainingOption = {
   name: "Arkansas two-year colleges",
   kind: "college",
   where: "Campuses including UA-Pulaski Tech (North Little Rock) and ASU-Beebe",
-  detail: "Technical certificates in electrical, HVAC, welding and construction, and evening classes for registered apprentices. Many short programs qualify for the Workforce Challenge Scholarship.",
-  url: "https://www.servicetitan.com/blog/electrician-schools-in-arkansas",
+  detail: "Technical certificates in electrical, HVAC, welding and construction. Many short programs qualify for the Workforce Challenge Scholarship.",
+  url: "https://adhe.edu/institutions",
 };
 
 const t = (slug: TradeSlug, s: Spec) => trade(slug, S, s);
@@ -93,12 +93,12 @@ export const ARKANSAS: StateGuide = {
   quickTakeaways: [
     "These trades employ about 60,000 people in Arkansas, and the state projects about 5,700 openings a year across them through 2034.",
     "Arkansas licenses electricians, plumbers and HVAC workers statewide. A journeyman electrician license takes 8,000 hours, about four years, of supervised work.",
-    "Students can start early: Arkansas youth electrical apprenticeships let 16- and 17-year-olds log hours toward a license before they graduate.",
+    "Students can start early: Arkansas electrical apprentices can register at 16 and log hours toward a license before they graduate.",
     "Home jobs over just $2,000 need a state contractor license, so almost any paid home job counts. Commercial jobs need one at $50,000.",
     "The Arkansas Construction Education Foundation, the state's largest construction apprenticeship program, has trained over 15,000 apprentices since 1994.",
     "Most of these jobs pay hourly with overtime on top, and many tradespeople later start their own business. That can pay well, but most new businesses don't last 10 years.",
   ],
-  costMarker: { label: "Youth electrical apprentices", value: "Age 16", note: "Start logging hours toward a license in high school" },
+  costMarker: { label: "Youth electrical apprentices", value: "Age 16", note: "Electrical apprentices can register at 16 and start logging hours in high school" },
   licensingOverview:
     "Arkansas licenses individual tradespeople, not just companies, in three big trades. The Board of Electrical Examiners licenses apprentice, journeyman and master electricians; the Department of Health licenses apprentice, journeyman and master plumbers; and the HVACR Licensing Board issues Class A to E licenses and registers the workers under them. The Contractors Licensing Board requires a license on commercial jobs of $50,000 and home jobs over $2,000. Elevator mechanics and fire sprinkler companies are licensed through the Department of Labor and Licensing.",
   overtimeNote:
@@ -128,7 +128,7 @@ export const ARKANSAS: StateGuide = {
       { label: "BLS: 34.7% of business establishments born in 2013 were still operating in 2023", url: "https://www.bls.gov/opub/ted/2024/34-7-percent-of-business-establishments-born-in-2013-were-still-operating-in-2023.htm" },
       { label: "BLS: Entrepreneurship and the U.S. economy (survival by industry)", url: "https://www.bls.gov/bdm/entrepreneurship/entrepreneurship.htm" },
       ACLB,
-      { label: "Housecall Pro, Arkansas home improvement licenses (limited under $50,000)", url: "https://www.housecallpro.com/licensing/handyman/arkansas/" },
+      { label: "Arkansas Contractors Licensing Board, home improvement license application (limited license under $50,000)", url: "https://labor.arkansas.gov/wp-content/uploads/NEW-Home-Imp-App-1-2025.pdf" },
     ],
   },
   trades: [
@@ -144,7 +144,7 @@ export const ARKANSAS: StateGuide = {
       licenseSummary:
         "Arkansas licenses electricians statewide through the Board of Electrical Examiners. Apprentices register with the board, a journeyman license takes 8,000 hours (about four years) of supervised work plus an exam, and a master license needs about 2 years (around 4,000 hours) as a licensed journeyman, as part of 6 years of total construction experience. Licensed electricians take 8 hours of continuing education each code cycle.",
       licenseSteps: [
-        { title: "Registered apprentice", detail: "Register with the board and work under a licensed journeyman or master. Youth apprenticeships start at 16." },
+        { title: "Registered apprentice", detail: "Register with the board and work under a licensed journeyman or master. Apprentices can register at 16." },
         { title: "Journeyman electrician", detail: "8,000 hours of supervised work, usually through a registered apprenticeship, plus the state exam." },
         { title: "Master electrician", detail: "About 2 years as a licensed journeyman, as part of 6 years of total construction experience, plus the master exam." },
         { title: "Residential licenses (optional)", detail: "Arkansas also has residential journeyman and residential master licenses for home wiring only." },
@@ -339,14 +339,14 @@ export const ARKANSAS: StateGuide = {
     {
       title: "Youth electrical apprenticeships",
       detail:
-        "Arkansas lets 16- and 17-year-olds join a youth electrical apprenticeship and log on-the-job hours toward their electrical license before graduating. Contractors such as Staley Electric in Little Rock hire for it.",
+        "Arkansas electrical apprentices can register at 16, so a high school student hired by an electrical contractor can start logging the 8,000 on-the-job hours that lead to the journeyman exam.",
       source: YOUTH_ELECTRICAL,
     },
     {
       title: "Certified pre-apprenticeships at career centers",
       detail:
         "Through the Arkansas Certified Pre-Apprenticeship Program, career centers partner with industry. At Arkansas Tech Career Center, students can finish 80 construction credit hours with ABC Arkansas that transfer into electrical, HVAC, plumbing, ironworker and other registered apprenticeships.",
-      source: { label: "Arkansas Tech News, new pre-apprenticeship opportunity for ATCC students", url: "https://www.arkansastechnews.com/?p=93165" },
+      source: { label: "Arkansas Tech University news, new pre-apprenticeship opportunity for ATCC students", url: "https://www.arkansastechnews.com/?p=93165" },
     },
     {
       title: "College credit in high school",
@@ -355,8 +355,8 @@ export const ARKANSAS: StateGuide = {
     },
     {
       title: "Be Pro Be Proud",
-      detail: "Arkansas launched Be Pro Be Proud in 2016, and its mobile workshops bring hands-on trade simulators to schools. Other states have since copied it.",
-      source: { label: "Arkansas State Chamber, Be Pro Be Proud mobile workshop (Oct. 2019)", url: "https://www.movinout.com/magazine/arkansas-state-chamber-of-commerce-unveils-second-generation-be-pro-be-proud-mobile-workshop" },
+      detail: "Arkansas announced Be Pro Be Proud in 2016, and its mobile workshops tour schools so students can try out trades. Several other states have since launched their own versions.",
+      source: { label: "Be Pro Be Proud (Arkansas State Chamber of Commerce), program history", url: "https://beprobeproud.org/" },
     },
   ],
   adults: [
@@ -374,7 +374,7 @@ export const ARKANSAS: StateGuide = {
     {
       title: "Union electrical apprenticeships",
       detail: "IBEW training centers in Little Rock, El Dorado, Fort Smith and Jonesboro run paid electrical apprenticeships.",
-      source: { label: "ServiceTitan, Arkansas electrician schools and JATCs", url: "https://www.servicetitan.com/blog/electrician-schools-in-arkansas" },
+      source: { label: "electrical training ALLIANCE (IBEW/NECA), find a training center", url: "https://www.electricaltrainingalliance.org/locateaTrainingCenter/Inside" },
     },
   ],
   sources: [

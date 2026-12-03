@@ -8,16 +8,16 @@ isEntryRole: false
 payTimeline:
   unit: annual
   entry:
-    low: 62000
-    high: 82000
+    low: 68000
+    high: 85000
   fiveYear:
-    low: 85000
-    high: 125000
+    low: 86000
+    high: 115000
   tenYear:
-    low: 130000
+    low: 125000
     high: 170000
-  source: "A UK construction claims and disputes salary guide's forensic-schedule-analyst ladder, adjusted for the US market and cross-checked against Construction Claims Consultant postings; no large-sample US survey exists for this exact specialty, so this sits a notch below Construction Claims Consultant at comparable seniority"
-  asOf: "May 2024, adjusted 2026"
+  source: "ZipRecruiter, Forensic Delay Analysis (May 2026 average $86,474, range about $45,000 to $134,000) and 2026 job postings: entry consultant roles at DBI Consultants ($75,000 to $85,000) and Secretariat ($85,000 to $95,000), Rimkus Forensic Delay Analysis Consultant ($80,000 to $110,000), and an MWH Forensic Scheduler role needing 8+ years ($125,000 to $165,000). Kept a notch below Construction Claims Consultant at the top of scale"
+  asOf: "2026"
 whatIs: >
   A Scheduling & Delay Consultant provides specialized schedule analysis
   for construction disputes, determining the cause, responsibility, and

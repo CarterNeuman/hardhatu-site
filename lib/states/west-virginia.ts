@@ -44,8 +44,8 @@ const IRONWORKERS_549: TrainingOption = {
   name: "Ironworkers Local 549 JATC",
   kind: "union",
   where: "Wheeling",
-  detail: "Paid union apprenticeship in structural and reinforcing ironwork, with a recent federally-funded training center expansion.",
-  url: "https://www.heraldstaronline.com/news/business/2024/10/ironworkers-local-549-plans-3-5-million-expansion-in-wheeling/",
+  detail: "Paid union apprenticeship in structural and reinforcing ironwork.",
+  url: "https://www.ironworkers.org/s/directory",
 };
 const INSULATORS_80: TrainingOption = {
   name: "Heat & Frost Insulators Local 80 JATC",
@@ -66,7 +66,7 @@ const SMART_PARKERSBURG: TrainingOption = {
   kind: "union",
   where: "Parkersburg",
   detail: "Paid union apprenticeship for ductwork and architectural sheet metal.",
-  url: "https://www.gudsy.org/nonprofits/west-virginia-sheet-metal-workers-joint-apprenticeship-training-parkersburg-wv",
+  url: "https://www.sheetmetal-iti.org/find-a-training-center",
 };
 const DC_ELEVATOR: TrainingOption = {
   ...NEIEP,
@@ -84,8 +84,7 @@ const ABC_APPALACHIA: TrainingOption = {
   name: "ABC Appalachia",
   kind: "open-shop",
   where: "Headquartered in Charleston",
-  detail: "The merit-shop Associated Builders and Contractors chapter covering West Virginia, running open-shop apprenticeships across several trades.",
-  url: "https://www.constructionowners.com/parent-association/abc-appalachia-chapter",
+  detail: "The merit-shop Associated Builders and Contractors chapter for West Virginia (formerly ABC of West Virginia), whose member contractors hire and train open-shop apprentices.",
 };
 
 const t = (slug: TradeSlug, s: Spec) => trade(slug, S, s);
@@ -370,8 +369,8 @@ export const WEST_VIRGINIA: StateGuide = {
     },
     {
       title: "ABC Appalachia",
-      detail: "The merit-shop Associated Builders and Contractors chapter, headquartered in Charleston, runs open-shop apprenticeships across several trades statewide.",
-      source: { label: "ABC Appalachia chapter", url: "https://www.constructionowners.com/parent-association/abc-appalachia-chapter" },
+      detail: "The merit-shop Associated Builders and Contractors chapter for West Virginia, headquartered in Charleston, took the ABC Appalachia name in 2025. Its member contractors hire and train open-shop apprentices.",
+      source: { label: "West Virginia Secretary of State, business record for the West Virginia Chapter of ABC (ABC Appalachia trade name, 2025)", url: "https://apps.sos.wv.gov/business/corporations/organization.aspx?org=119406" },
     },
   ],
   sources: [

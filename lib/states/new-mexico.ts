@@ -21,7 +21,7 @@ const DUAL_CREDIT_REPORT: SourceRef = { label: "New Mexico Higher Education Depa
 const OPPORTUNITY: SourceRef = { label: "New Mexico Higher Education Department, Opportunity Scholarship (free college)", url: "https://hed.nm.gov/free-college-nm" };
 const APPRENTICESHIP_RULE: SourceRef = { label: "11.2.3 NMAC, New Mexico apprenticeship (minimum age 16)", url: "https://www.srca.nm.gov/parts/title11/11.002.0003.html" };
 const DWS_PRESENTATION: SourceRef = { label: "NM Department of Workforce Solutions, pre-apprenticeship and apprenticeship (legislative presentation, Nov. 2024)", url: "https://nmlegis.gov/handouts/ERDPC%20111324%20Item%202%20Pre-Apprenticeship%20and%20Apprenticeship.pdf" };
-const YOUTH_APPRENTICESHIP: SourceRef = { label: "Rio Rancho Observer, New Mexico launches first-ever youth apprenticeship program (2024)", url: "https://www.rrobserver.com/news/new-mexico-launches-first-ever-youth-apprenticeship-program/212346" };
+const YOUTH_APPRENTICESHIP: SourceRef = { label: "NM Department of Workforce Solutions, the state's first youth apprenticeship (ages 16 to 24)", url: "https://www.dws.state.nm.us/en-us/Apprenticeship-Programs/Project-Management-Specialist" };
 const CNM_WIOA: SourceRef = { label: "CNM, WIOA tuition assistance through New Mexico Workforce Connection", url: "https://www.cnm.edu/depts/financial-aid/scholarships/wioa" };
 
 const NM_JATC: TrainingOption = {
@@ -64,8 +64,8 @@ const IRONWORKERS_495: TrainingOption = {
   name: "Iron Workers Local 495",
   kind: "union",
   where: "New Mexico",
-  detail: "Union ironworker apprenticeships with their own training facility.",
-  url: "https://www.impact-net.org/news/2022/05/23/the-governor-of-new-mexico-visits-iron-workers-local-495",
+  detail: "Union ironworker apprenticeships in structural and reinforcing ironwork.",
+  url: "https://www.ironworkers.org/s/directory",
 };
 
 const t = (slug: TradeSlug, s: Spec) => trade(slug, S, s);
@@ -375,7 +375,7 @@ export const NEW_MEXICO: StateGuide = {
     },
     {
       title: "Youth apprenticeships",
-      detail: "New Mexico apprenticeships start at age 16, and the state approved its first youth apprenticeship program, for ages 16 to 24, in 2024.",
+      detail: "New Mexico apprenticeships start at age 16, and the state's first youth apprenticeship program is open to ages 16 to 24.",
       source: YOUTH_APPRENTICESHIP,
     },
   ],

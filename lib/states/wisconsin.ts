@@ -23,7 +23,7 @@ const MILWAUKEE_ELECTRICAL_JATC: TrainingOption = {
   kind: "union",
   where: "Milwaukee",
   detail: "A paid Inside Wireman apprenticeship run by the Milwaukee Electrical Joint Apprenticeship and Training Committee, in partnership with IBEW Local 494 and NECA.",
-  url: "https://explore.skillup.org/milwaukee/training/milwauke-electrical-jatc/milwaukee-inside-apprenticeship",
+  url: "https://www.electricaltrainingalliance.org/locateaTrainingCenter/Inside",
   programSlug: "ibew-neca-electrical-apprenticeship",
 };
 const MATC: TrainingOption = {

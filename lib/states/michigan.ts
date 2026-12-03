@@ -9,7 +9,7 @@ const S = "Michigan";
 const LARA_ELECTRICAL: SourceRef = { label: "Michigan LARA, electrician licensing (MCL 339.5701 et seq.)", url: "https://www.michigan.gov/lara/bureau-list/bcc/sections/licensing-section/pathway-to-licensure" };
 const LARA_PLUMBING: SourceRef = { label: "Michigan LARA, plumber licensing (State Plumbing Act, 2002 PA 733)", url: "https://www.michigan.gov/lara/bureau-list/bcc/Sections/Licensing-Section/exam-lic/plumbing-examination-licensing-registration-application-information" };
 const LARA_MECHANICAL: SourceRef = { label: "Michigan LARA, Mechanical Contractor licensing (HVAC, piping, fire suppression classifications)", url: "https://www.michigan.gov/en/lara/bureau-list/bcc/Sections/Licensing-Section/exam-lic/mechanical-examination-licensing-registration-application-information" };
-const LARA_MA_CONTRACTOR: SourceRef = { label: "Michigan LARA, Maintenance and Alteration Contractor licensing (MCL 339.2404(3))", url: "https://codes.findlaw.com/mi/chapter-339-occupational-code/mi-comp-laws-339-2404/" };
+const LARA_MA_CONTRACTOR: SourceRef = { label: "Michigan LARA, residential maintenance and alteration contractor license (MCL 339.2404(3), Michigan Legislature text)", url: "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-339-2404" };
 const LARA_RESIDENTIAL_BUILDER: SourceRef = { label: "Michigan LARA, Residential Builder and Maintenance and Alteration Contractor licensing", url: "https://www.michigan.gov/lara/bureau-list/bcc/Sections/Licensing-Section/residential-builders" };
 const LARA_ELEVATOR: SourceRef = { label: "Michigan LARA, elevator licensing (Elevator Safety Board)", url: "https://www.michigan.gov/lara/bureau-list/bcc/sections/licensing-section/exam-lic/elevator-examination-licensing-registration-application-information" };
 const MI_RECONNECT: SourceRef = { label: "Michigan Reconnect, free community college tuition for adults", url: "https://www.michigan.gov/reconnect" };
@@ -21,7 +21,7 @@ const DETROIT_ELECTRICAL_JATC: TrainingOption = {
   kind: "union",
   where: "Warren (Detroit metro)",
   detail: "A paid 3- or 5-year electrical apprenticeship serving metro Detroit, jointly run by IBEW Local 58 and the Southeastern Michigan Chapter of NECA.",
-  url: "https://hirevets.shrm.org/employer/profile/654d261f746e85001a53403d/detroit-electrical-industry-training-center",
+  url: "https://www.detroiteitc.org/",
   programSlug: "ibew-neca-electrical-apprenticeship",
 };
 const UA_190: TrainingOption = {

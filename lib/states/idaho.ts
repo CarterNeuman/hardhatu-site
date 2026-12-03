@@ -12,7 +12,7 @@ const ID_HVAC: SourceRef = { label: "Idaho DOPL, HVAC Board licensing (apprentic
 const ID_ELEVATOR: SourceRef = { label: "Idaho DOPL, Elevator Program", url: "https://dopl.idaho.gov/elev/" };
 const ID_SPRINKLER: SourceRef = { label: "Idaho Dept. of Insurance, State Fire Marshal: Fire Protection Sprinkler Fitters License (voluntary) and Sprinkler Contractor License (mandatory)", url: "https://doi.idaho.gov/?p=1469" };
 const ID_CONTRACTOR: SourceRef = { label: "Idaho Contractor Registration Act, administered by DOPL", url: "https://dopl.idaho.gov/con/con-faq/" };
-const ID_NO_LICENSE: SourceRef = { label: "Harbor Compliance, 50-State Construction Licensing Compliance Guide: Idaho", url: "https://harborcompliance.com/information/idaho-construction-license" };
+const ID_NO_LICENSE: SourceRef = { label: "Idaho Division of Occupational and Professional Licenses, contractor registration FAQ (registration, not a trade license)", url: "https://dopl.idaho.gov/con/con-faq/" };
 const ID_ADVANCED_OPPS: SourceRef = { label: "Idaho State Dept. of Education, Advanced Opportunities program", url: "https://www.sde.idaho.gov/about-us/departments/student-engagement/advanced-opportunities/advanced-opportunities-public-school/" };
 
 const t = (slug: TradeSlug, s: Spec) => trade(slug, S, s);

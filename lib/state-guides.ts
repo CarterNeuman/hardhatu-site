@@ -1289,14 +1289,14 @@ export const GEORGIA: StateGuide = {
     {
       title: "Carpentry can count as Geometry",
       detail:
-        "Starting with the 2025-26 school year, students who complete and pass every course in the Carpentry pathway fulfill the Geometry graduation requirement.",
-      source: { label: "Georgia Department of Education, Construction for Geometry (July 2025)", url: "https://valdostatoday.com/?p=148331" },
+        "Starting with the 2025-26 school year, students who complete and pass every course in the Carpentry pathway fulfill the Geometry graduation requirement. The state says this meets admission requirements for Georgia's technical colleges (TCSG).",
+      source: { label: "Georgia Department of Education, superintendents' update on Construction for Geometry (July 16, 2025)", url: "https://georgiainsights.gadoe.org/?p=3375" },
     },
     {
       title: "Trade courses can count as math credit",
       detail:
-        "Through CTAE+, completing the Electrical, HVACR, HVACR Electrical, Sheet Metal or Welding pathway can satisfy the fourth math requirement for graduation.",
-      source: { label: "Georgia Department of Education, CTAE+ expansion", url: "https://valdostatoday.com/?p=144068" },
+        "Through CTAE+, completing the Electrical, HVACR, HVACR Electrical, Sheet Metal or Welding pathway can satisfy the fourth math requirement for graduation. This option is only for students going on to one of Georgia's technical colleges (TCSG).",
+      source: { label: "Hall County Schools 2026-27 planning guide, CTAE+ Mathematics pathways from the state course list", url: "https://www.hallco.org/web/wp-content/uploads/2026/03/26-27-HCSD-Planning-Guide.pdf" },
     },
     {
       title: "Free college courses through Dual Enrollment",

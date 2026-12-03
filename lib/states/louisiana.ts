@@ -11,8 +11,8 @@ const LSLBC: SourceRef = {
   url: "https://lslbc.louisiana.gov/types-of-licenses/",
 };
 const NO_JOURNEYMAN: SourceRef = {
-  label: "ServiceTitan, Louisiana electricians: journeyman licenses are local; JATCs and ABC programs",
-  url: "https://www.servicetitan.com/blog/electrician-schools-in-louisiana",
+  label: "City of New Orleans, Class D journeyman electrical license (journeyman licenses are issued locally, not by the state)",
+  url: "https://nola.gov/class-d-journeyman-electrical-license/",
 };
 const PLUMBING_BOARD: SourceRef = { label: "State Plumbing Board of Louisiana", url: "https://spbla.com/" };
 const PLUMBING_TRANSFER: SourceRef = { label: "Louisiana State Licensing Board for Contractors, plumbing licensing transfer (Act 908 of 2026)", url: "https://lslbc.gov/wp-content/uploads/Open-Meeting-Oct-27-and-Nov-24-2026.pdf" };
@@ -36,23 +36,23 @@ const LCTCS: TrainingOption = {
 const ABC_PELICAN: TrainingOption = {
   name: "ABC Pelican Chapter training centers",
   kind: "open-shop",
-  where: "Baton Rouge and Southwest Louisiana (Lake Charles)",
-  detail: "NCCER craft training and registered apprenticeships in electrical, instrumentation, millwright, pipefitting, welding, heavy equipment and crane, mostly for industrial and plant work.",
-  url: "https://www.1012industryreport.com/?p=123770",
+  where: "Baton Rouge and Westlake (near Lake Charles)",
+  detail: "Craft training and registered apprenticeships in electrical, instrumentation, millwright, pipefitting, welding, heavy equipment and mobile crane.",
+  url: "https://www.abctraining.org/",
 };
 const ABC_BAYOU: TrainingOption = {
   name: "ABC New Orleans/Bayou Chapter",
   kind: "open-shop",
-  where: "6-acre training campus in St. Rose, serving 12 parishes of Southeast Louisiana",
-  detail: "One of the largest apprenticeship and craft training programs in the state, including welding, electrical and pipefitting.",
-  url: "https://bizneworleans.com/training-the-next-generation-of-builders/",
+  where: "St. Rose, serving the 12-parish Greater New Orleans/Bayou region",
+  detail: "Craft training and registered apprenticeships in carpentry, electrical, plumbing, sheet metal and sprinkler fitting.",
+  url: "https://www.abcbayou.com/",
 };
 const LA_JATCS: TrainingOption = {
   name: "IBEW electrical JATCs",
   kind: "union",
   where: "New Orleans (Local 130), Baton Rouge (Local 995), Shreveport (Local 194), Monroe (Local 446) and Lake Charles",
-  detail: "Paid union electrical apprenticeships run by IBEW locals and NECA contractors, about 8,000 hours on the job.",
-  url: "https://www.servicetitan.com/blog/electrician-schools-in-louisiana",
+  detail: "Paid union electrical apprenticeships run by IBEW locals and NECA contractors.",
+  url: "https://www.electricaltrainingalliance.org/locateaTrainingCenter/Inside",
   programSlug: "ibew-neca-electrical-apprenticeship",
 };
 const ACADIANA_PLUMBERS: TrainingOption = {
@@ -60,12 +60,11 @@ const ACADIANA_PLUMBERS: TrainingOption = {
   kind: "open-shop",
   where: "Lafayette",
   detail: "Registered plumbing apprenticeship sponsored by area plumbing contractors.",
-  url: "https://tradecolleges.org/apprenticeships-in/louisiana/plumbing",
 };
 
 const t = (slug: TradeSlug, s: Spec) => trade(slug, S, s);
 const noTradeLicense = (what: string) =>
-  `Louisiana has no license for ${what}. Contractors need a state license on commercial jobs of $50,000 or more, and home improvement contractors must register on home jobs over $7,500.`;
+  `Louisiana has no license for ${what}. Contractors need a state license on commercial jobs of $50,000 or more, and home improvement contractors must register on home jobs of $7,500 or more.`;
 
 export const LOUISIANA: StateGuide = {
   // Louisiana ZIP codes run 700xx-714xx.
@@ -132,16 +131,16 @@ export const LOUISIANA: StateGuide = {
       outlook: ol([11920, 13150, 10, 1190]),
       stateLicense: "contractor",
       licenseSummary:
-        "Louisiana has no statewide journeyman or master electrician license; parishes and cities issue those. The State Licensing Board for Contractors licenses electrical contractors on commercial jobs of $10,000 or more.",
+        "Louisiana has no statewide journeyman or master electrician license; parishes and cities issue those. The State Licensing Board for Contractors licenses electrical contractors on commercial jobs over $10,000.",
       licenseSteps: [
         { title: "Apprentice or helper", detail: "Work under a licensed electrician or contractor. No state license needed to start." },
         { title: "Local journeyman license", detail: "Your parish or city sets its own experience and exam rules." },
         { title: "Local master license", detail: "Lets you pull permits where you work." },
-        { title: "State electrical contractor (optional)", detail: "Trade and business exams at the contractors board for commercial jobs of $10,000 or more." },
+        { title: "State electrical contractor (optional)", detail: "Trade and business exams at the contractors board for commercial jobs over $10,000." },
       ],
       licenseAgency: NO_JOURNEYMAN,
       training: [LA_JATCS, ABC_PELICAN, ABC_BAYOU, LCTCS],
-      businessNote: "Contracting electrical work in Louisiana takes your parish or city license, plus the state electrical classification on commercial jobs of $10,000 or more.",
+      businessNote: "Contracting electrical work in Louisiana takes your parish or city license, plus the state electrical classification on commercial jobs over $10,000.",
     }),
     t("equipment-operator", {
       outlook: ol([7630, 7960, 4, 660]),
@@ -159,23 +158,23 @@ export const LOUISIANA: StateGuide = {
       outlook: ol([5390, 5800, 8, 500]),
       stateLicense: "contractor",
       licenseSummary:
-        "Louisiana licenses mechanical (HVAC) contractors through the State Licensing Board for Contractors on commercial jobs of $10,000 or more. Home jobs follow the home improvement rules and any local licenses. Technicians work under a licensed contractor.",
+        "Louisiana licenses mechanical (HVAC) contractors through the State Licensing Board for Contractors on commercial jobs over $10,000. Home jobs follow the home improvement rules and any local licenses. Technicians work under a licensed contractor.",
       licenseSteps: [
         { title: "Helper or apprentice", detail: "Work for an HVAC company. EPA 608 certification is required to handle refrigerants." },
         { title: "Technician", detail: "Install and service systems on your own." },
         { title: "Local license (small jobs)", detail: "Some parishes and cities require their own mechanical license to pull permits." },
-        { title: "State mechanical contractor (optional)", detail: "Trade and business exams for commercial jobs of $10,000 or more." },
+        { title: "State mechanical contractor (optional)", detail: "Trade and business exams for commercial jobs over $10,000." },
       ],
       licenseAgency: LSLBC,
       training: [LCTCS, ABC_BAYOU],
-      businessNote: "Running an HVAC business in Louisiana takes the state mechanical classification for commercial jobs of $10,000 or more, plus home improvement registration on home jobs over $7,500.",
+      businessNote: "Running an HVAC business in Louisiana takes the state mechanical classification for commercial jobs over $10,000, plus home improvement registration on home jobs of $7,500 or more.",
     }),
     t("carpenter", {
       outlook: ol([12300, 12960, 5, 960]),
       stateLicense: "none",
       licenseSummary: noTradeLicense("carpenters"),
       training: [ABC_BAYOU, LCTCS, national("Carpenters union (UBC) training", "ubc-carpenter-apprenticeship", "Union carpentry apprenticeships.")],
-      businessNote: "Building new homes, or doing home improvement work on an existing home, worth $50,000 or more takes a Louisiana residential license.",
+      businessNote: "Building new homes, or doing home improvement work on an existing home, worth more than $50,000 takes a Louisiana residential license.",
     }),
     t("plumber", {
       outlook: ol([10050, 10640, 6, 900]),
@@ -191,7 +190,7 @@ export const LOUISIANA: StateGuide = {
       licenseAgency: PLUMBING_BOARD,
       extraCredentials: ["Louisiana journeyman or master plumber license"],
       training: [ACADIANA_PLUMBERS, ABC_BAYOU, national("Plumbers and pipefitters union (UA)", "ua-plumber-pipefitter-apprenticeship", "Five-year paid union apprenticeships in plumbing and pipefitting.")],
-      ownBusiness: "Running a plumbing business in Louisiana takes a master plumber license, plus the state plumbing contractor classification on commercial jobs of $10,000 or more.",
+      ownBusiness: "Running a plumbing business in Louisiana takes a master plumber license, plus the state plumbing contractor classification on commercial jobs over $10,000.",
     }),
     t("painter", {
       outlook: ol([6200, 6460, 4, 510]),
@@ -265,7 +264,7 @@ export const LOUISIANA: StateGuide = {
     }),
     t("pipefitter", {
       stateLicense: "none",
-      licenseSummary: "Louisiana has no license for individual pipefitters. Mechanical and piping contractors need a state license on commercial jobs of $10,000 or more.",
+      licenseSummary: "Louisiana has no license for individual pipefitters. Mechanical and piping contractors need a state license on commercial jobs over $10,000.",
       training: [ABC_PELICAN, ABC_BAYOU, national("Plumbers and pipefitters union (UA)", "ua-plumber-pipefitter-apprenticeship", "Five-year paid union apprenticeships in pipefitting.")],
     }),
     t("plasterer-stucco-mason", {
@@ -325,11 +324,6 @@ export const LOUISIANA: StateGuide = {
         "Jump Start is Louisiana's high school career program, where students earn industry credentials alongside a diploma. Jump Start graduates who earn a credential and plan to enroll full-time in an LCTCS construction program or ABC training can apply for a $1,000 Jump Start Construction Connect Scholars award (the application deadline moves year to year, typically in the spring).",
       source: JUMP_START,
     },
-    {
-      title: "Build Your Future events",
-      detail: "ABC chapters host hands-on career days. ABC Pelican holds two Build Your Future Days a year, one in Baton Rouge and one in Southwest Louisiana, where high schoolers try hands-on demonstrations from local contractors.",
-      source: { label: "BIC Magazine, ABC Pelican on its Build Your Future Days", url: "https://www.bicmagazine.com/departments/engineering-construction/favorite-time-year/" },
-    },
   ],
   adults: [
     {
@@ -340,13 +334,13 @@ export const LOUISIANA: StateGuide = {
     },
     {
       title: "ABC training centers",
-      detail: "ABC Pelican (Baton Rouge and Lake Charles) and ABC New Orleans/Bayou (St. Rose) run some of the state's largest craft training programs, mostly at night while you work.",
-      source: { label: "ABC Pelican Baton Rouge Training Center graduation", url: "https://www.1012industryreport.com/?p=123770" },
+      detail: "ABC Pelican (Baton Rouge and Westlake, near Lake Charles) and ABC New Orleans/Bayou (St. Rose) run craft training and registered apprenticeships. ABC Pelican says it has trained more than 30,000 people.",
+      source: { label: "ABC Pelican craft training", url: "https://www.abctraining.org/" },
     },
     {
       title: "Union electrical apprenticeships",
       detail: "IBEW training centers in New Orleans, Baton Rouge, Shreveport, Monroe and Lake Charles run paid electrical apprenticeships.",
-      source: NO_JOURNEYMAN,
+      source: { label: "electrical training ALLIANCE (IBEW/NECA), find a training center", url: "https://www.electricaltrainingalliance.org/locateaTrainingCenter/Inside" },
     },
   ],
   sources: [

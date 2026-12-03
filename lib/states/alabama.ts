@@ -23,7 +23,7 @@ const AL_HACR: SourceRef = {
 };
 const AL_ELEVATOR: SourceRef = {
   label: "Code of Ala. 25-13-8, elevator mechanic license (Department of Workforce)",
-  url: "https://law.justia.com/codes/alabama/title-25/chapter-13/section-25-13-8/",
+  url: "https://alaleg.gov/code-of-alabama?section=25-13-8",
 };
 const AL_SPRINKLER: SourceRef = {
   label: "Alabama State Fire Marshal, fire protection sprinkler law (Code of Ala. 34-33)",
@@ -34,8 +34,8 @@ const AL_HBLB: SourceRef = {
   url: "https://hblb.alabama.gov/",
 };
 const AL_GC: SourceRef = {
-  label: "Code of Ala. 34-8-1, general contractor license for commercial work of $50,000 or more",
-  url: "https://law.justia.com/codes/alabama/title-34/chapter-8/section-34-8-1/",
+  label: "Code of Ala. 34-8-1, general contractor license for commercial work of $100,000 or more (raised from $50,000 by Act 2024-277, Oct. 2024)",
+  url: "https://alaleg.gov/code-of-alabama?section=34-8-1",
 };
 const AL_DUAL: SourceRef = {
   label: "Alabama Community College System, Dual Enrollment handbook (CTE Dual Enrollment Scholarship)",
@@ -46,8 +46,8 @@ const AL_AOA: SourceRef = {
   url: "https://www.revenue.alabama.gov/wp-content/uploads/2022/03/Act2019-506.pdf",
 };
 const GO_BUILD: SourceRef = {
-  label: "Go Build Alabama training page launch (WSFA, April 2025)",
-  url: "https://www.fox10tv.com/2025/04/29/go-build-alabama-launches-training-page-meet-skilled-trade-demands/?outputType=amp",
+  label: "Go Build Alabama (Alabama Construction Recruitment Institute), training page",
+  url: "https://gobuildalabama.com/the-training/",
 };
 
 const ACCS: TrainingOption = {
@@ -79,7 +79,7 @@ const HOMEBUILDING_ACADEMIES: TrainingOption = {
   where: "North Alabama, and Mobile (South Alabama)",
   detail:
     "Short, hands-on training in residential trades. The South Alabama academy began tuition-free classes with Goodwill Gulf Coast in January 2026 for people 17 and older.",
-  url: "https://www.constructionowners.com/ca/news/tuition-free-construction-training-launches-in-mobile",
+  url: "https://www.nahb.org/blog/2026/04/tuition-free-alabama-trades-academy-backed-by-key-community-support",
 };
 const UA_AL: TrainingOption = {
   name: "UA plumbing and pipefitting apprenticeships",
@@ -116,7 +116,7 @@ export const ALABAMA: StateGuide = {
   ],
   costMarker: { label: "Youth apprenticeships", value: "Ages 16-18", note: "Registered with the state, paid work during high school" },
   licensingOverview:
-    "Alabama has a separate board for each licensed trade. The Electrical Contractors Board licenses journeyman electricians and electrical contractors. The Plumbers and Gas Fitters Examining Board certifies apprentices, journeymen and masters. The Board of Heating, Air Conditioning and Refrigeration Contractors certifies HVAC contractors. Elevator mechanics are licensed by the Department of Workforce, and fire sprinkler contractors need a State Fire Marshal permit. Builders need a Home Builders Licensure Board license for residential jobs over $10,000, and a general contractor license for commercial jobs of $50,000 or more.",
+    "Alabama has a separate board for each licensed trade. The Electrical Contractors Board licenses journeyman electricians and electrical contractors. The Plumbers and Gas Fitters Examining Board certifies apprentices, journeymen and masters. The Board of Heating, Air Conditioning and Refrigeration Contractors certifies HVAC contractors. Elevator mechanics are licensed by the Department of Workforce, and fire sprinkler contractors need a State Fire Marshal permit. Builders need a Home Builders Licensure Board license for residential jobs over $10,000, and a general contractor license for commercial jobs of $100,000 or more.",
   overtimeNote:
     "Most of these jobs pay by the hour, and federal law requires time-and-a-half for hourly workers past 40 hours in a week. Overtime is common across these trades, and the pay figures on this page leave it out, so many workers earn more than shown. How much depends on the employer, the season and the project.",
   overtimeSource: { label: "U.S. Department of Labor, overtime pay under the Fair Labor Standards Act", url: "https://www.dol.gov/agencies/whd/overtime" },
@@ -130,7 +130,7 @@ export const ALABAMA: StateGuide = {
       "Owning your own shop is a real path in every one of these trades, and it's how some tradespeople earn far more than any wage on this page. It's also where the most risk lives.",
     upside: [
       "Owners set their own prices and schedules. The pay figures on this page leave out the self-employed entirely, so they say nothing about what owners earn.",
-      "In Alabama, small jobs often need no contractor license: the home builders license starts at residential jobs over $10,000, and the general contractor license at commercial jobs of $50,000. Electrical, plumbing and HVAC work need their trade license at any size.",
+      "In Alabama, small jobs often need no contractor license: the home builders license starts at residential jobs over $10,000, and the general contractor license at commercial jobs of $100,000. Electrical, plumbing and HVAC work need their trade license at any size.",
       "You can start small. Many owners begin with one truck and side jobs before going full-time.",
     ],
     risks: [
@@ -169,7 +169,7 @@ export const ALABAMA: StateGuide = {
       credentials: ["OSHA 10", "Flagger or traffic control certification (common on road jobs)", "NCCER Core (optional)"],
       overtime: "Laborers are usually paid hourly, with overtime common when a project is behind or a concrete pour runs long. Rain days can cut a week short.",
       ownBusiness:
-        "Some laborers grow into small cleanup or site-prep businesses. Residential jobs over $10,000 need a home builders license, and commercial jobs of $50,000 or more need a general contractor license.",
+        "Some laborers grow into small cleanup or site-prep businesses. Residential jobs over $10,000 need a home builders license, and commercial jobs of $100,000 or more need a general contractor license.",
       hardParts: [
         "The most physical job on site: lifting, digging and on your feet all day.",
         "Outdoor work through Alabama heat, with early starts.",
@@ -325,7 +325,7 @@ export const ALABAMA: StateGuide = {
       outlook: { base: 7930, projected: 8460, growthPct: 7, openingsPerYear: 640 },
       stateLicense: "none",
       licenseSummary:
-        "Alabama has no license for carpenters. Contractors need a home builders license for residential jobs over $10,000 and a general contractor license for commercial jobs of $50,000 or more.",
+        "Alabama has no license for carpenters. Contractors need a home builders license for residential jobs over $10,000 and a general contractor license for commercial jobs of $100,000 or more.",
       licenseSteps: [
         { title: "Apprentice or helper", detail: "Start on a framing, forming or finish crew." },
         { title: "Carpenter", detail: "Work on your own: framing, forms, doors, trim." },
@@ -391,7 +391,7 @@ export const ALABAMA: StateGuide = {
       outlook: { base: 2730, projected: 2800, growthPct: 3, openingsPerYear: 220 },
       stateLicense: "none",
       licenseSummary:
-        "Alabama has no state painting license. Painting contracts only need a state license when they pass the home builders ($10,000 residential) or general contractor ($50,000 commercial) limits.",
+        "Alabama has no state painting license. Painting contracts only need a state license when they pass the home builders ($10,000 residential) or general contractor ($100,000 commercial) limits.",
       licenseSteps: [
         { title: "Helper", detail: "Prep work: masking, sanding, patching and cleanup." },
         { title: "Painter", detail: "Spray, brush and roll on your own." },
@@ -432,7 +432,7 @@ export const ALABAMA: StateGuide = {
       outlook: { base: 2060, projected: 2090, growthPct: 1, openingsPerYear: 140 },
       stateLicense: "none",
       licenseSummary:
-        "Alabama has no license for concrete finishers. Concrete contractors need a home builders license for residential jobs over $10,000 or a general contractor license for commercial jobs of $50,000 or more.",
+        "Alabama has no license for concrete finishers. Concrete contractors need a home builders license for residential jobs over $10,000 or a general contractor license for commercial jobs of $100,000 or more.",
       licenseSteps: [
         { title: "Laborer or helper", detail: "Set forms, move concrete and learn the finish." },
         { title: "Finisher", detail: "Screed, float and trowel slabs on your own." },
@@ -466,7 +466,7 @@ export const ALABAMA: StateGuide = {
       outlook: { base: 820, projected: 850, growthPct: 3, openingsPerYear: 60 },
       stateLicense: "none",
       licenseSummary:
-        "Alabama has no drywall license. Drywall contracts only need a state license when they pass the home builders ($10,000 residential) or general contractor ($50,000 commercial) limits.",
+        "Alabama has no drywall license. Drywall contracts only need a state license when they pass the home builders ($10,000 residential) or general contractor ($100,000 commercial) limits.",
       licenseSteps: [
         { title: "Helper", detail: "Carry board, cut and screw sheets, learn taping." },
         { title: "Hanger or finisher", detail: "Hang board or tape and mud on your own." },
@@ -570,7 +570,7 @@ export const ALABAMA: StateGuide = {
       outlook: { base: 480, projected: 470, growthPct: -1, openingsPerYear: 40 },
       stateLicense: "none",
       licenseSummary:
-        "Alabama has no glazier license. Glass contractors need a state contractor license only above the home builders ($10,000 residential) or general contractor ($50,000 commercial) limits.",
+        "Alabama has no glazier license. Glass contractors need a state contractor license only above the home builders ($10,000 residential) or general contractor ($100,000 commercial) limits.",
       licenseSteps: [
         { title: "Apprentice or helper", detail: "Carry and set glass, learn sealants and framing." },
         { title: "Glazier", detail: "Install storefronts, windows and curtain wall on your own." },
@@ -643,7 +643,7 @@ export const ALABAMA: StateGuide = {
       oneLine: "Raise the steel skeleton of stadiums, bridges and high-rises, and place the rebar inside concrete.",
       outlook: { base: 1210, projected: 1260, growthPct: 4, openingsPerYear: 100 },
       stateLicense: "none",
-      licenseSummary: "Alabama has no license for ironworkers. Steel erection companies need a general contractor license for commercial jobs of $50,000 or more.",
+      licenseSummary: "Alabama has no license for ironworkers. Steel erection companies need a general contractor license for commercial jobs of $100,000 or more.",
       licenseSteps: [
         { title: "Apprentice", detail: "Rebar, rigging and connecting steel under journey workers." },
         { title: "Journey ironworker", detail: "Structural, reinforcing or ornamental work on your own." },
@@ -678,7 +678,7 @@ export const ALABAMA: StateGuide = {
       outlook: { base: 520, projected: 510, growthPct: -1, openingsPerYear: 40 },
       stateLicense: "none",
       licenseSummary:
-        "Alabama has no mason license. Masonry contractors need a state license only above the home builders ($10,000 residential) or general contractor ($50,000 commercial) limits.",
+        "Alabama has no mason license. Masonry contractors need a state license only above the home builders ($10,000 residential) or general contractor ($100,000 commercial) limits.",
       licenseSteps: [
         { title: "Mason tender or helper", detail: "Mix mortar, stock materials and build scaffold." },
         { title: "Apprentice mason", detail: "Lay brick and block under a journey mason." },
@@ -768,7 +768,7 @@ export const ALABAMA: StateGuide = {
         "BLS counts plumbers, pipefitters and steamfitters as one occupation, so this pay matches plumbers' and there is no separate Alabama job count for pipefitters.",
       sharedStatsWith: "plumber",
       overtime: "Pipefitters are usually paid hourly, with heavy overtime during plant shutdowns and big industrial builds.",
-      ownBusiness: "Mechanical and piping contractors need crews, insurance and, above $50,000 on commercial work, a general contractor license.",
+      ownBusiness: "Mechanical and piping contractors need crews, insurance and, above $100,000 on commercial work, a general contractor license.",
       hardParts: [
         "Heavy pipe, hot work and confined spaces.",
         "Industrial jobs can mean travel and long shutdown shifts.",
@@ -818,7 +818,7 @@ export const ALABAMA: StateGuide = {
       outlook: { base: 1230, projected: 1280, growthPct: 4, openingsPerYear: 90 },
       stateLicense: "contractor",
       licenseSummary:
-        "Alabama's Home Builders Licensure Board licenses residential roofing contractors for jobs over $10,000, and commercial roofing of $50,000 or more needs a general contractor license. Roofers who work for a contractor need no license.",
+        "Alabama's Home Builders Licensure Board licenses residential roofing contractors for jobs over $10,000, and commercial roofing of $100,000 or more needs a general contractor license. Roofers who work for a contractor need no license.",
       licenseSteps: [
         { title: "Helper", detail: "Tear-off, carrying material and cleanup." },
         { title: "Roofer", detail: "Install shingle, metal or flat roofs on your own." },
@@ -1050,7 +1050,7 @@ export const ALABAMA: StateGuide = {
         "The Alabama Office of Apprenticeship certifies high school pre-apprenticeships. In 2025, Deshler High School in Tuscumbia launched north Alabama's first youth pre-apprenticeship in HVAC.",
       source: {
         label: "Alabama Department of Workforce, Deshler High School HVAC pre-apprenticeship (Aug. 2025)",
-        url: "https://pubt.io/view/184DEEE6B5CD9CB9DF0D446E6F0A473B68732C53",
+        url: "https://workforce.alabama.gov/news/2025/08/deshler-high-school-launches-first-youth-pre-apprenticeship-in-hvac-for-north-alabama/",
       },
     },
     {
@@ -1065,7 +1065,7 @@ export const ALABAMA: StateGuide = {
       title: "Alabama Office of Apprenticeship",
       detail:
         "Alabama runs its own state apprenticeship agency, now part of the Department of Workforce. It registers apprenticeship programs and helps employers start new ones.",
-      source: { label: "EdNC, how Alabama built its apprenticeship system (2025)", url: "https://www.ednc.org/?p=283560" },
+      source: { label: "Alabama Department of Workforce, Alabama Office of Apprenticeship as the registration agency (March 2026)", url: "https://workforce.alabama.gov/news/2026/03/alabama-office-of-apprenticeship-partners-with-vectorply-corporation-to-expand-youth-pathways-into-registered-apprenticeship/" },
     },
     {
       title: "Community and technical colleges",
@@ -1078,8 +1078,8 @@ export const ALABAMA: StateGuide = {
       detail:
         "The South Alabama Homebuilding Academy in Mobile began tuition-free trades classes in January 2026, and the state's craft training board funds discounted training listed through Go Build Alabama.",
       source: {
-        label: "Construction Owners, tuition-free construction training launches in Mobile (Dec. 2025)",
-        url: "https://www.constructionowners.com/ca/news/tuition-free-construction-training-launches-in-mobile",
+        label: "National Association of Home Builders, South Alabama Homebuilding Academy (April 2026)",
+        url: "https://www.nahb.org/blog/2026/04/tuition-free-alabama-trades-academy-backed-by-key-community-support",
       },
     },
   ],
@@ -1099,7 +1099,7 @@ export const ALABAMA: StateGuide = {
     AL_PGFB,
     AL_PGFB_RULE,
     AL_HACR,
-    { label: "Code of Ala. 34-31-28, HVAC certified contractor exam eligibility", url: "https://law.justia.com/codes/alabama/2012/title-34/chapter-31/section-34-31-28/" },
+    { label: "Code of Ala. 34-31-28, HVAC certified contractor exam eligibility", url: "https://alaleg.gov/code-of-alabama?section=34-31-28" },
     AL_ELEVATOR,
     AL_SPRINKLER,
     AL_HBLB,

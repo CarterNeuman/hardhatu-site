@@ -8,12 +8,12 @@ const S = "Mississippi";
 
 const MSBOC: SourceRef = { label: "Mississippi State Board of Contractors", url: "https://www.msboc.us/" };
 const MSBOC_GUIDE: SourceRef = {
-  label: "Housecall Pro, Mississippi contractor thresholds ($50,000 commercial, $10,000 residential remodeling)",
-  url: "https://www.housecallpro.com/licensing/general-contractor/mississippi/",
+  label: "Mississippi State Board of Contractors, FAQ: license thresholds ($50,000 commercial, $10,000 residential remodeling and roofing)",
+  url: "https://www.msboc.us/general-info/frequently-asked-questions/",
 };
 const NO_JOURNEYMAN: SourceRef = {
-  label: "ServiceTitan, Mississippi electricians: journeyman licenses are local",
-  url: "https://www.servicetitan.com/blog/electrician-schools-in-mississippi",
+  label: "Miss. Code 17-25-5, city and county competency exams for electrical and other trades (no state journeyman license)",
+  url: "https://law.justia.com/codes/mississippi/title-17/chapter-25/section-17-25-5/",
 };
 const ELEVATOR: SourceRef = {
   label: "Mississippi Insurance Department, Elevator Safety Division: licensing requirements (CET or IUEC card)",
@@ -24,8 +24,8 @@ const SPRINKLER: SourceRef = {
   url: "https://www.msboc.us/licensing/fire-sprinkler-work",
 };
 const MCEF_SRC: SourceRef = {
-  label: "Red Hills MS News, MCEF trains tomorrow's workforce",
-  url: "https://www.redhillsmsnews.com/communities-local-content/construction-education-foundation-trains-tomorrows-workforce-today",
+  label: "Build Mississippi (Mississippi Construction Education Foundation), training programs",
+  url: "https://buildmississippi.com/training/",
 };
 
 const BUILD_MS: TrainingOption = {
@@ -33,22 +33,22 @@ const BUILD_MS: TrainingOption = {
   kind: "open-shop",
   where: "Training in Jackson (Pearl) and Gulfport",
   detail:
-    "Registered apprenticeships for adults 18 and over in carpentry, electrical, HVAC and plumbing, with NCCER credentials. You work for a sponsoring employer and take night classes. Enrollment hit a record 190 in Jackson and 71 in Gulfport in 2024.",
-  url: "https://www.starherald.net/most-recent/workforce-development-meeting-needs-magnolia-states-burgeoning-construction-industry-66e8a6df2c357",
+    "Four-year apprenticeships taught by NCCER-certified instructors while you earn a paycheck, plus paid 8-week KickStart classes that teach in-demand skills and industry credentials.",
+  url: "https://buildmississippi.com/training/",
 };
 const MS_CC: TrainingOption = {
   name: "Mississippi community colleges",
   kind: "college",
   where: "15 community colleges, including Hinds, Jones and Pearl River",
   detail: "Career certificates and short workforce training in electrical, HVAC, plumbing, pipefitting, carpentry and welding, many with NCCER credentials.",
-  url: "https://siteselection.com/hinds-community-college-preparing-workers-for-in-demand-jobs/",
+  url: "https://www.mccb.edu/colleges",
 };
 const MS_JATCS: TrainingOption = {
   name: "IBEW electrical JATCs",
   kind: "union",
   where: "Jackson (Byram), Gulfport, Meridian and Corinth-Tupelo",
   detail: "Paid union electrical apprenticeships run by IBEW locals and signatory contractors.",
-  url: "https://electricianschooledu.org/mississippi/",
+  url: "https://www.electricaltrainingalliance.org/locateaTrainingCenter/Inside",
   programSlug: "ibew-neca-electrical-apprenticeship",
 };
 const ABC_MS: TrainingOption = {
@@ -56,7 +56,7 @@ const ABC_MS: TrainingOption = {
   kind: "open-shop",
   where: "Member contractors statewide",
   detail: "Open-shop contractors' association whose members hire and train apprentices.",
-  url: "https://www.servicetitan.com/blog/electrician-schools-in-mississippi",
+  url: "https://www.abcmississippi.org/",
 };
 
 const t = (slug: TradeSlug, s: Spec) => trade(slug, S, s);
@@ -321,18 +321,18 @@ export const MISSISSIPPI: StateGuide = {
     {
       title: "NCCER construction programs at CTE centers",
       detail:
-        "Through a partnership between the Mississippi Department of Education and the Mississippi Construction Education Foundation, over 5,000 students a year train in 184 construction and manufacturing programs at 112 high school career and technical centers, earning portable NCCER credentials.",
+        "Mississippi has almost 300 high school construction programs and career and technical centers, with almost 6,000 students enrolled. Nearly all of the training is NCCER certified, so students earn portable industry credentials.",
       source: MCEF_SRC,
     },
     {
       title: "Dual credit with your community college",
       detail: "Several districts partner with their local community college to offer dual credit career and technical courses that line up with college trade programs.",
-      source: { label: "Magnolia Tribune, Mississippi CTE programs (June 2024)", url: "https://magnoliatribune.com/?p=117212" },
+      source: { label: "Miss. Code 37-15-38, dual enrollment and dual credit, including career and technical courses", url: "https://law.justia.com/codes/mississippi/title-37/chapter-15/section-37-15-38/" },
     },
     {
       title: "Construction scholarships for CTE seniors",
       detail: "MCEF awards $1,000 scholarships to high school seniors in career and technical programs who continue in a construction or manufacturing field.",
-      source: { label: "MCEF scholarship winners (Connections, Summer 2023)", url: "https://issuu.com/rcumedia/docs/connections_summer_23/s/37346201" },
+      source: { label: "Mississippi State University Research and Curriculum Unit, Connections (Summer 2023): MCEF scholarship winners", url: "https://issuu.com/rcumedia/docs/connections_summer_23/s/37346201" },
     },
   ],
   adults: [
@@ -343,13 +343,13 @@ export const MISSISSIPPI: StateGuide = {
     },
     {
       title: "Community college workforce training",
-      detail: "MCEF provides NCCER training and credentials in all 15 community college workforce programs, where over 1,700 adults a year earn skilled-trade credentials.",
+      detail: "MCEF partners with community colleges across Mississippi to offer NCCER-certified trade classes, from welding to lineworker training.",
       source: MCEF_SRC,
     },
     {
       title: "Union electrical apprenticeships",
-      detail: "IBEW training centers in Jackson, Gulfport, Meridian and Corinth-Tupelo run paid four- and five-year electrical apprenticeships.",
-      source: { label: "Electrician School EDU, Mississippi JATCs", url: "https://electricianschooledu.org/mississippi/" },
+      detail: "IBEW training centers in Jackson, Gulfport, Meridian and Corinth-Tupelo run paid electrical apprenticeships.",
+      source: { label: "electrical training ALLIANCE (IBEW/NECA), find a training center", url: "https://www.electricaltrainingalliance.org/locateaTrainingCenter/Inside" },
     },
   ],
   sources: [

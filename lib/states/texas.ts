@@ -84,7 +84,7 @@ const MC3: TrainingOption = {
   kind: "free-training",
   where: "Houston",
   detail: "A free three-week pre-apprenticeship run by the Houston Gulf Coast Building and Construction Trades Council that prepares people to apply to union apprenticeships.",
-  url: "https://www.fox26houston.com/news/program-expanding-prepare-more-candidates-paid-apprenticeships-skilled-trades",
+  url: "https://www.arpmc3.com/",
 };
 
 const t = (slug: TradeSlug, s: Spec) => trade(slug, S, s);
@@ -401,7 +401,7 @@ export const TEXAS: StateGuide = {
     {
       title: "Free pre-apprenticeship in Houston",
       detail: "The MC3 program is a free three-week course that prepares people to apply to Houston-area union apprenticeships.",
-      source: { label: "Fox 26 Houston, MC3 apprenticeship readiness program (Feb. 2026)", url: "https://www.fox26houston.com/news/program-expanding-prepare-more-candidates-paid-apprenticeships-skilled-trades" },
+      source: { label: "Workforce Solutions Gulf Coast, free 3-week ARP/MC3 Apprenticeship Readiness Program", url: "https://wrksolutions.com/news/train-for-in-demand-skilled-trades-careers" },
     },
   ],
   sources: [

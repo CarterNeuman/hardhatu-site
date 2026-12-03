@@ -8,16 +8,16 @@ isEntryRole: false
 payTimeline:
   unit: annual
   entry:
-    low: 68000
-    high: 80000
+    low: 66000
+    high: 82000
   fiveYear:
-    low: 102000
-    high: 132000
+    low: 99000
+    high: 125000
   tenYear:
-    low: 135000
-    high: 172000
-  source: "Derived from the Civil Engineer data (Payscale, ASCE 2026 Salary Survey) with a modest differentiation at the mid and senior bands (confidence: low-medium, pending a dedicated NCSEA/ACEC survey search), reflecting the SE-licensed structural-engineer pay premium reported in industry compensation surveys; BLS has no separate code for this occupation, so the site previously just copied Civil Engineer's figures verbatim"
-  asOf: "2026, partial independent verification"
+    low: 127000
+    high: 175000
+  source: "Payscale, Structural Engineer by experience (2026: early-career median $77,147; experienced median $103,625; late-career median $126,807 and 90th percentile $182,000); Salary.com, Structural Engineer I to IV ($76,628 / $99,562 / $124,353 / $149,431, Feb. 2026); ASCE 2026 Civil Engineering Salary Report (structural engineering median $130,000)"
+  asOf: "2026"
 ownerPayHighlight: >
   Making Principal at a structural firm means your stamp (and your firm's
   liability exposure) backs every calculation the firm signs off on; the

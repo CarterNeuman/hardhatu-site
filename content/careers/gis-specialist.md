@@ -8,16 +8,16 @@ isEntryRole: false
 payTimeline:
   unit: annual
   entry:
-    low: 53740
-    high: 65670
+    low: 45000
+    high: 58000
   fiveYear:
-    low: 81390
-    high: 101960
+    low: 62000
+    high: 81000
   tenYear:
-    low: 101960
-    high: 126950
-  source: "U.S. Bureau of Labor Statistics, Occupational Employment and Wage Statistics (OEWS), Cartographers and Photogrammetrists (SOC 17-1021), national data"
-  asOf: "May 2025"
+    low: 88000
+    high: 110000
+  source: "Payscale, GIS Specialist (2026: entry-level median $49,000; median about $66,000; experienced and late-career ranges topping out near $97,000 to $109,000) and Senior GIS Specialist ($88,500); Glassdoor, GIS Analyst (average $70,858, 90th percentile $111,175); Salary.com, GIS Specialist ($80,969, July 2026). Replaces the earlier BLS Cartographers and Photogrammetrists figures, which ran well above what GIS specialists report"
+  asOf: "2026"
 whatIs: >
   A GIS (Geographic Information Systems) Specialist manages and analyzes
   spatial data, turning survey data, drone-captured photogrammetry, and

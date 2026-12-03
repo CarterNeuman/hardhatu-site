@@ -7,7 +7,7 @@ import { trade, ol, LEARN_ON_JOB, national, type Spec, type TradeSlug } from "@/
 const S = "Illinois";
 
 const IDPH_PLUMBING: SourceRef = { label: "Illinois Dept. of Public Health, plumber licensing (225 ILCS 320)", url: "https://dph.illinois.gov/topics-services/environmental-health-protection/plumbing.html" };
-const IL_NO_LICENSE: SourceRef = { label: "Illinois has no statewide license for most construction trades; regulation, where it exists at all, happens city by city", url: "https://www.housecallpro.com/licensing/general-contractor/illinois/" };
+const IL_NO_LICENSE: SourceRef = { label: "Illinois Attorney General: state law does not require general contractors to be licensed; municipalities may (May 2022)", url: "https://illinoisattorneygeneral.gov/News-Room/2022-Press-Release-Archive/202205-03%20FILES%20LAWSUIT%20OVER%20HOME%20REPAIR%20SCAMS%20DEFRAUDING%20DOZENS.pdf" };
 const CHICAGO_ELECTRICAL: SourceRef = { label: "City of Chicago, Supervising Electrician and Electrical Contractor licenses", url: "https://chicago.gov/city/en/depts/bldgs/supp_info/TLdetails/SupvEL.html" };
 const OSFM_ELEVATOR: SourceRef = { label: "Office of the Illinois State Fire Marshal, elevator mechanic licensing (225 ILCS 312)", url: "https://sfm.illinois.gov/content/dam/soi/en/web/sfm/sfmdocuments/documents/mechanicappwithrenewal.pdf" };
 const OSFM_SPRINKLER: SourceRef = { label: "Office of the Illinois State Fire Marshal, Fire Sprinkler Contractor Licensing Act (225 ILCS 317)", url: "https://sfm.illinois.gov/content/dam/soi/en/web/sfm/sfmdocuments/documents/osfm-fscla-fact-sheet-nov-2021.pdf" };
@@ -28,8 +28,8 @@ const UA_130: TrainingOption = {
   name: "Plumbers' Joint Apprenticeship Committee, UA Local 130 (Chicago)",
   kind: "union",
   where: "Chicago, Volo and Joliet",
-  detail: "One of the largest plumbing apprenticeships in the country: a paid 5-year program, roughly 150 spots out of about 2,500 applicants per session, with training centers in Chicago, Volo and a recently renovated Joliet facility.",
-  url: "https://explore.skillup.org/all/training/ua-local-130/plumber-apprenticeship",
+  detail: "A paid 5-year plumbing apprenticeship run by Chicago Journeymen Plumbers Local 130, with training centers in Chicago, Volo and Joliet.",
+  url: "https://plumberslu130ua.com/",
   programSlug: "ua-plumber-pipefitter-apprenticeship",
 };
 const ABC_ILLINOIS: TrainingOption = {

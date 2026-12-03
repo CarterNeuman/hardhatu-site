@@ -11,7 +11,7 @@ const MT_PLUMBING: SourceRef = { label: "Montana Board of Plumbers, journeyman a
 const MT_ELEVATOR: SourceRef = { label: "Montana Elevator Contractors, Mechanics, and Inspectors Licensing Program", url: "https://boards.bsd.dli.mt.gov/elevator-contractors/license-information" };
 const MT_FIRE_PROTECTION: SourceRef = { label: "Montana Fire Protection License Program (business entity license plus individual endorsement)", url: "https://boards.bsd.dli.mt.gov/fire-protection/license-information/" };
 const MT_CCL: SourceRef = { label: "Montana Construction Contractor License (CCL) Program, Dept. of Labor and Industry", url: "https://boards.bsd.dli.mt.gov/construction-contractor/" };
-const MT_NO_LICENSE: SourceRef = { label: "Harbor Compliance, 50-State Construction Licensing Compliance Guide: Montana", url: "https://www.harborcompliance.com/montana-construction-license" };
+const MT_NO_LICENSE: SourceRef = { label: "Montana Dept. of Labor and Industry, Construction Contractor License program (no separate trade license)", url: "https://boards.bsd.dli.mt.gov/construction-contractor/" };
 const MT_ONE_TWO_FREE: SourceRef = { label: "Montana University System, One-Two-Free dual enrollment program", url: "https://mus.edu/Perkins/" };
 
 const MT_ELECTRICAL_JATC: TrainingOption = {

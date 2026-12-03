@@ -7,11 +7,11 @@ import { trade, ol, LEARN_ON_JOB, UA_669, NEIEP, national, type Spec, type Trade
 const S = "Kentucky";
 
 const DHBC: SourceRef = { label: "Kentucky Department of Housing, Buildings and Construction (DHBC), division directory", url: "https://dhbc.ky.gov/div_directory.aspx?menuid=88" };
-const ELECTRICAL: SourceRef = { label: "KRS 227A.060 and 815 KAR 35:060, Kentucky electrician, master electrician and electrical contractor licenses", url: "https://codes.findlaw.com/ky/title-xix-public-safety-and-morals/ky-rev-st-sect-227a-060/" };
+const ELECTRICAL: SourceRef = { label: "KRS 227A.060 and 815 KAR 35:060, Kentucky electrician, master electrician and electrical contractor licenses", url: "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=55092" };
 const HVAC: SourceRef = { label: "815 KAR 8:010 and KRS 198B.658, Kentucky journeyman HVAC mechanic and master HVAC contractor licenses", url: "https://apps.legislature.ky.gov/Law/KAR/815/008/010.pdf" };
 const PLUMBING: SourceRef = { label: "815 KAR 20:030 and KRS 318.040, Kentucky journeyman and master plumber licenses", url: "https://apps.legislature.ky.gov/Law/KAR/815/020/030.pdf" };
-const ELEVATOR: SourceRef = { label: "KRS 198B.4013, Kentucky elevator mechanic and accessibility/residential elevator mechanic licenses", url: "https://codes.findlaw.com/ky/title-xvii-economic-security-and-public-welfare/ky-rev-st-sect-198b-4013/" };
-const SPRINKLER: SourceRef = { label: "KRS 198B.550-198B.630, Kentucky fire sprinkler system certification", url: "https://law.justia.com/codes/kentucky/2022/chapter-198b/section-198b-610/" };
+const ELEVATOR: SourceRef = { label: "KRS 198B.4013, Kentucky elevator mechanic and accessibility/residential elevator mechanic licenses", url: "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=41874" };
+const SPRINKLER: SourceRef = { label: "KRS 198B.550-198B.630, Kentucky fire sprinkler system certification", url: "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=46931" };
 const CE_RULE: SourceRef = { label: "815 KAR 2:010, continuing education for Kentucky DHBC licenses", url: "https://apps.legislature.ky.gov/Law/KAR/815/002/010.pdf" };
 const TRACK_SRC: SourceRef = { label: "Kentucky Department of Education, TRACK (Tech Ready Apprentices for Careers in Kentucky)", url: "https://education.ky.gov/CTE/cter/Documents/TRACK_Process.pdf" };
 const WORK_READY: SourceRef = { label: "Work Ready Kentucky Scholarship (KCTCS)", url: "https://hopkinsville.kctcs.edu/affording-college/paying-for-college/work-ready-kentucky.aspx" };
@@ -28,59 +28,59 @@ const KCTCS: TrainingOption = {
 const KY_ELECTRICAL_JATC: TrainingOption = {
   name: "IBEW electrical JATCs",
   kind: "union",
-  where: "IBEW Local 369 (Louisville) and the Paducah Electricians JATC (5-year program)",
+  where: "IBEW Local 369 (Louisville) and the Paducah Electrical JATC",
   detail: "Paid union electrical apprenticeships run by IBEW locals and NECA contractors.",
-  url: "https://skillplum.com/apprenticeship/paducah-electricians-jatc-5yrs-paducah-ky",
+  url: "https://www.electricaltrainingalliance.org/locateaTrainingCenter/Inside",
   programSlug: "ibew-neca-electrical-apprenticeship",
 };
 const ABC_KY: TrainingOption = {
   name: "ABC of Indiana/Kentucky",
   kind: "open-shop",
   where: "Serves Kentucky employers, including Louisville",
-  detail: "Registered open-shop apprenticeships, including HVAC and carpentry, run by the Associated Builders and Contractors.",
-  url: "https://explore.skillup.org/all/training/associated-builders-and-contractors-of-indiana-kentucky/hvac-apprenticeship",
+  detail: "Registered open-shop apprenticeships run by the Associated Builders and Contractors, with offices in Louisville, Lexington and Bowling Green.",
+  url: "https://www.abcindianakentucky.org/",
 };
 const UA_502: TrainingOption = {
   name: "UA Local 502, Plumbers, Pipefitters & Service Technicians",
   kind: "union",
   where: "Louisville",
   detail: "Paid union apprenticeship covering plumbing, pipefitting and HVAC service work together.",
-  url: "https://skillplum.com/apprenticeship/plumbers-pipefitters-loc-502-louisville-ky/plumbers-pipefitters-loc-502-louisville-ky-plumber-pipefitter",
+  url: "https://www.lu502.com/",
 };
 const IKORCC: TrainingOption = {
-  name: "Indiana/Kentucky/Ohio Regional Council of Carpenters (IKORCC)",
+  name: "Central Midwest Carpenters (formerly the Indiana/Kentucky/Ohio Regional Council of Carpenters)",
   kind: "union",
   where: "Louisville Training Center",
   detail: "Paid union apprenticeships for carpenters and millwrights.",
-  url: "https://hirevets.shrm.org/jobs/64be85eee69c52001cdc4e30",
+  url: "https://www.cmwcarpenters.com/",
 };
 const KY_IRONWORKERS: TrainingOption = {
   name: "Ironworkers union locals",
   kind: "union",
   where: "Local 70 (Louisville), Local 44 (Hebron, Northern Kentucky) and Local 782 (Paducah)",
   detail: "Paid union apprenticeships in structural and reinforcing ironwork.",
-  url: "https://skillplum.com/apprenticeship/iron-workers-local-70-jatc-louisville-ky",
+  url: "https://www.ironworkerslocal70.com/",
 };
 const KY_WELDERS_769: TrainingOption = {
-  name: "Ironworkers Local 769 welder apprenticeship",
+  name: "Ironworkers Local 769 apprenticeship",
   kind: "union",
-  where: "Serves Kentucky",
-  detail: "A union apprenticeship built specifically around structural and pipe welding.",
-  url: "https://explore.skillup.org/all/training/ironworkers-local-769/welder-apprenticeship-program",
+  where: "Ashland (Kentucky-Ohio-West Virginia Tri-State)",
+  detail: "Union ironworker apprenticeship; Local 769 members erect structural steel and install reinforcing steel across the Tri-State.",
+  url: "https://ironworkerslocal769.com/",
 };
 const KY_SHEET_METAL: TrainingOption = {
-  name: "Kentucky Sheet Metal JATC",
+  name: "SMART Local 110 / Kentucky Sheet Metal JATC",
   kind: "union",
-  where: "Louisville",
+  where: "Louisville (Middletown)",
   detail: "Paid union apprenticeship affiliated with SMART, for ductwork and architectural metal.",
-  url: "https://skillplum.com/apprenticeship/kentucky-sheet-metal-jatc-louisville-ky",
+  url: "https://www.sheetmetal-iti.org/find-a-training-center",
 };
 const BAC_LOCAL_4: TrainingOption = {
   name: "Bricklayers & Allied Craftworkers (BAC) Local 4",
   kind: "union",
   where: "Indiana/Kentucky zone",
   detail: "Paid union apprenticeship for brick, block and stone masons.",
-  url: "https://hirevets.shrm.org/jobs/bricklayers-local-4-indianakentucky/64a81f635f681b001c80e0f4",
+  url: "https://imtef.org/imtef-training-directory/",
 };
 const KLTF: TrainingOption = {
   name: "Kentucky Laborers Training Fund",

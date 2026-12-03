@@ -7,8 +7,8 @@ import { trade, ol, LEARN_ON_JOB, national, type Spec, type TradeSlug } from "@/
 const S = "Wyoming";
 
 const WY_ELECTRICAL: SourceRef = { label: "Wyoming Dept. of Fire Prevention and Electrical Safety, State Electrical Board licensing", url: "https://wsfm.wyo.gov/electrical-safety/licensing" };
-const WY_NO_LICENSE: SourceRef = { label: "Harbor Compliance / jaspector.com, Wyoming construction licensing overview", url: "https://www.jaspector.com/contractor-license-requirements/wyoming/" };
-const WY_FIRE: SourceRef = { label: "Wyoming Dept. of Fire Prevention and Electrical Safety, fire-protection plan review", url: "https://contractorlicenserequirements.com/wyoming/fire-sprinkler-license-requirements/" };
+const WY_NO_LICENSE: SourceRef = { label: "W.S. 16-6-1101, contractor licenses in Wyoming are issued by cities, towns and counties (local reciprocity law)", url: "https://law.justia.com/codes/wyoming/title-16/chapter-6/article-11/section-16-6-1101/" };
+const WY_FIRE: SourceRef = { label: "Wyoming State Fire Marshal (Dept. of Fire Prevention and Electrical Safety), fire-protection plan review", url: "https://wsfm.wyo.gov/" };
 const WY_HATHAWAY: SourceRef = { label: "University of Wyoming / Wyoming Dept. of Education, Hathaway Scholarship", url: "https://www.uwyo.edu/sfa/scholarships/hathaway/index.html" };
 
 const t = (slug: TradeSlug, s: Spec) => trade(slug, S, s);

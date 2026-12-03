@@ -25,8 +25,8 @@ const SPRINKLER: SourceRef = {
 };
 const ELEVATOR_FAQ: SourceRef = { label: "SC Office of Elevators and Amusement Rides, FAQ", url: "https://llr.sc.gov/elevators/elvfaq.aspx" };
 const MASC: SourceRef = {
-  label: "ServiceTitan, SC electrician training (MASC journeyman and master certification)",
-  url: "https://servicetitan.com/blog/electrician-schools-in-south-carolina",
+  label: "SC Contractor's Licensing Board, trade certifications (Carolinas AGC took over the SC Mechanical Trades Certification Program from MASC on Jan. 1, 2026)",
+  url: "https://www.llr.sc.gov/clb/clb_licensure.aspx",
 };
 const WINS: SourceRef = { label: "SC Technical College System, SC WINS / Workforce Scholarships", url: "https://sctechsystem.edu/sc-wins/" };
 
@@ -137,10 +137,10 @@ export const SOUTH_CAROLINA: StateGuide = {
       outlook: ol([9560, 10620, 11, 970]),
       stateLicense: "contractor",
       licenseSummary:
-        "South Carolina has no statewide journeyman electrician license. Electrical work on homes over $500 needs a residential electrical license, and commercial work over $10,000 needs a mechanical contractor license with the electrical classification. Some cities require a journeyman or master certification from the Municipal Association of South Carolina.",
+        "South Carolina has no statewide journeyman electrician license. Electrical work on homes over $500 needs a residential electrical license, and commercial work over $10,000 needs a mechanical contractor license with the electrical classification. Some cities require a journeyman or master certification from the SC Trades Certification Program (run by Carolinas AGC since January 2026, previously by the Municipal Association of South Carolina).",
       licenseSteps: [
         { title: "Apprentice or helper", detail: "Work under a licensed contractor. No state license needed to start." },
-        { title: "Local certification (if required)", detail: "Some cities and counties require journeyman or master certification through the Municipal Association of South Carolina." },
+        { title: "Local certification (if required)", detail: "Some cities and counties require journeyman or master certification through the SC Trades Certification Program, run by Carolinas AGC since January 2026." },
         { title: "Residential electrical license", detail: "Verified experience and a state exam, for home jobs over $500." },
         { title: "Mechanical contractor, electrical (optional)", detail: "For commercial jobs over $10,000, with exams and financial requirements." },
       ],
@@ -159,7 +159,7 @@ export const SOUTH_CAROLINA: StateGuide = {
       stateLicense: "none",
       licenseSummary: "South Carolina has no state welding license. Employers hire on welding tests and certifications, most often from the American Welding Society (AWS).",
       training: [
-        { ...TECH, detail: "Welding certificates are among the most in-demand programs. Midlands Tech's welding program filled up for fall 2025, so apply early. SC WINS can cover tuition for eligible residents." },
+        { ...TECH, detail: "Technical colleges across the state offer welding certificates. Programs can fill up, so apply early. SC WINS can cover tuition for eligible residents." },
         APPRENTICE_CAROLINA,
       ],
     }),
@@ -189,10 +189,10 @@ export const SOUTH_CAROLINA: StateGuide = {
       outlook: ol([6370, 6730, 6, 570]),
       stateLicense: "contractor",
       licenseSummary:
-        "South Carolina licenses plumbing contractors, not individual plumbers. Plumbing on homes over $500 needs a residential plumbing license, and commercial work over $10,000 needs a mechanical contractor license with the plumbing classification. Some cities require journeyman or master certification from the Municipal Association of South Carolina.",
+        "South Carolina licenses plumbing contractors, not individual plumbers. Plumbing on homes over $500 needs a residential plumbing license, and commercial work over $10,000 needs a mechanical contractor license with the plumbing classification. Some cities require journeyman or master certification from the SC Trades Certification Program (run by Carolinas AGC since January 2026, previously by the Municipal Association of South Carolina).",
       licenseSteps: [
         { title: "Apprentice", detail: "Work under a licensed plumbing contractor. No state license needed to start." },
-        { title: "Local certification (if required)", detail: "Some cities and counties require journeyman or master certification through the Municipal Association of South Carolina." },
+        { title: "Local certification (if required)", detail: "Some cities and counties require journeyman or master certification through the SC Trades Certification Program, run by Carolinas AGC since January 2026." },
         { title: "Residential plumbing license", detail: "Verified experience and a state exam, for home jobs over $500." },
         { title: "Mechanical contractor, plumbing (optional)", detail: "For commercial jobs over $10,000." },
       ],
@@ -389,7 +389,6 @@ export const SOUTH_CAROLINA: StateGuide = {
     ELEVATOR_FAQ,
     MASC,
     WINS,
-    { label: "SC Daily Gazette: Midlands Tech welding at capacity, SC WINS covering tuition (June 2025)", url: "https://scdailygazette.com/2025/06/02/new-tech-school-investments-to-address-increased-enrollment-ai-skills-in-manufacturing/" },
     { label: "BEA Regional Price Parities by state, 2024", url: "https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area" },
   ],
 };

@@ -12,7 +12,7 @@ const VT_ELEVATOR: SourceRef = { label: "Vermont Dept. of Fire Safety, Elevator 
 const VT_SPRINKLER_DESIGN: SourceRef = { label: "Vermont Dept. of Fire Safety, fire sprinkler system design certification", url: "https://firesafety.vermont.gov/node/260" };
 const VT_SOLAR_EXEMPTION: SourceRef = { label: "Vermont electrician licensing exemption for solar and net-metered wind installers (26 V.S.A. §910(7))", url: "https://legislature.vermont.gov/statutes/section/26/015/00910" };
 const VT_RESIDENTIAL_REGISTRY: SourceRef = { label: "Vermont Secretary of State, Residential Contractor Registry FAQ", url: "https://sos.vermont.gov/residential-contractors/residential-contractor-faqs" };
-const VT_CTE_FUND: SourceRef = { label: "Vermont Community Loan Fund tapped to administer a $15 million career and technical education construction program", url: "https://vermontbiz.com/node/224739" };
+const VT_CTE_FUND: SourceRef = { label: "Vermont Community Loan Fund, CTE Construction & Rehabilitation Revolving Loan Fund (17 CTE centers; supported by the Vermont Legislature)", url: "https://www.investinvermont.org/career-tech-ed-loan" };
 const VT_APPRENTICESHIP: SourceRef = { label: "Vermont Registered Apprenticeship, Dept. of Labor", url: "https://labor.vermont.gov/apprenticeship-program-resources" };
 
 const IBEW_300: TrainingOption = {
@@ -303,7 +303,7 @@ export const VERMONT: StateGuide = {
   highSchool: [
     {
       title: "Vermont's Career and Technical Education centers",
-      detail: "Vermont's 17 CTE centers run construction, electrical and other trade programs for high schoolers, backed by a $15 million state revolving-loan fund set aside to expand construction-focused CTE capacity.",
+      detail: "Vermont's 17 CTE centers run construction, electrical and other trade programs for high schoolers, and a state-backed revolving loan fund offers zero-interest loans for real building projects that CTE students work on.",
       source: VT_CTE_FUND,
     },
   ],

@@ -8,16 +8,16 @@ isEntryRole: false
 payTimeline:
   unit: annual
   entry:
-    low: 72000
-    high: 85000
+    low: 62000
+    high: 80000
   fiveYear:
-    low: 105000
-    high: 135000
+    low: 95000
+    high: 125000
   tenYear:
     low: 135000
-    high: 175000
-  source: "The existing Mechanical Engineers BLS code (confidence: medium, pending a dedicated follow-up search), nudged upward at the top of scale to reflect well-documented 2025-2026 demand-driven pay premiums for senior MEP engineers in data-center and semiconductor-fab markets"
-  asOf: "2026, partial independent verification"
+    high: 180000
+  source: "Payscale, MEP Engineer (2026 median $61,567, 90th percentile $87,000) and Salary.com (August 2026, about $65,000) for the lower range; Levels.fyi, MEP Engineer (U.S. average total compensation $108,376, typical $86,000 to $150,000; IMEG $98,400 to $143,000) for the typical band; ZipRecruiter, Senior MEP Engineer (2026 range up to $183,500) and 2026 senior MEP engineer postings ($98,000 to $180,000) for the top of scale"
+  asOf: "2026"
 ownerPayHighlight: >
   Making Principal at an MEP firm ties your income to the firm's own project
   fees across mechanical, electrical, and plumbing design: real upside, but

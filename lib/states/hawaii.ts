@@ -12,9 +12,9 @@ const HI_EP_BOARD: SourceRef = { label: "Hawaii Board of Electricians and Plumbe
 const HI_EP_FAQ: SourceRef = { label: "Hawaii Board of Electricians and Plumbers, Electricians & Plumbers FAQ", url: "https://cca.hawaii.gov/pvl/files/2018/09/EP-FAQs_07-18.pdf" };
 const HI_ELEVATOR: SourceRef = { label: "Hawaii Elevator Mechanics Licensing Board", url: "https://cca.hawaii.gov/pvl/boards/elevator/" };
 const HI_FIRE: SourceRef = { label: "Hawaii Contractors License Board, C-20/C-20a fire protection classifications", url: "https://cca.hawaii.gov/pvl/boards/contractor/" };
-const HI_NO_LICENSE: SourceRef = { label: "Hawaii CLB, who needs a contractor license", url: "https://www.housecallpro.com/licensing/general-contractor/hawaii/" };
+const HI_NO_LICENSE: SourceRef = { label: "Hawaii Contractors License Board (DCCA), who needs a contractor license", url: "https://cca.hawaii.gov/pvl/boards/contractor/" };
 const HI_APPRENTICE: SourceRef = { label: "Hawaii Dept. of Labor and Industrial Relations, registered construction apprenticeship programs", url: "https://labor.hawaii.gov/wdd/files/2018/04/Guide-to-Construction-Apprenticeship-Programs-2017sep.pdf" };
-const HI_CAREER_CONNECTIONS: SourceRef = { label: "Hawaii Carpenters Apprenticeship & Training Fund, Career Connections", url: "https://www.hawaiinewsnow.com/2026/07/23/21-students-graduate-hawaii-carpenters-construction-internship-program/" };
+const HI_CAREER_CONNECTIONS: SourceRef = { label: "Hawaii News Now, Hawaii Carpenters Career Connections internship graduation (July 2026)", url: "https://www.hawaiinewsnow.com/2026/07/23/21-students-graduate-hawaii-carpenters-construction-internship-program/" };
 const HI_PACT: SourceRef = { label: "Building Industry Association of Hawaii, Pre-Apprenticeship Construction Training (PACT)", url: "https://www.biahawaii.org/pact/" };
 
 const hiClass = (code: string, name: string) => ({ label: `Hawaii CLB, Class ${code} ${name}`, url: HI_CLB.url } as SourceRef);
@@ -311,7 +311,7 @@ export const HAWAII: StateGuide = {
   highSchool: [
     {
       title: "Hawaii Carpenters Career Connections",
-      detail: "A paid summer internship and training program for high school juniors, seniors and recent graduates, run by the Hawaii Carpenters Apprenticeship & Training Fund in partnership with the state Dept. of Education, now active at 26 public high schools across six islands.",
+      detail: "A paid six-week summer internship for high school seniors and recent graduates, run by the Hawaii Carpenters Apprenticeship & Training Fund. Interns work with union contractors on real job sites, and 39 high schools now teach its construction curriculum.",
       source: HI_CAREER_CONNECTIONS,
     },
   ],

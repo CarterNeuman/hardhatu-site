@@ -8,7 +8,7 @@ const S = "California";
 
 const CA_CSLB: SourceRef = { label: "California Contractors State License Board (CSLB), license classifications", url: "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/" };
 const CA_ECP: SourceRef = { label: "California DIR, Electrician Certification Program", url: "https://www.dir.ca.gov/dlse/ecu/elecat.html" };
-const CA_ECP_LAW: SourceRef = { label: "California Labor Code Section 108.2, electrician certification", url: "https://california.public.law/codes/ca_lab_code_section_108.2" };
+const CA_ECP_LAW: SourceRef = { label: "California Labor Code Section 108.2, electrician certification", url: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=108.2" };
 const CA_ELEVATOR: SourceRef = { label: "California DIR, Division of Occupational Safety and Health, Elevator Certification", url: "https://www.dir.ca.gov/dosh/ElevatorCertification.html" };
 const CA_SPRINKLER: SourceRef = { label: "California Code of Regulations, Title 19, Section 939, Fire Sprinkler Fitter Certification", url: "https://law.cornell.edu/regulations/california/19-CCR-939" };
 const CA_NO_LICENSE: SourceRef = { label: "CSLB, who needs a contractor license in California", url: "https://www.cslb.ca.gov/Consumers/Hire_A_Contractor/Why_Hire_A_Licensed_Contractor.aspx" };
