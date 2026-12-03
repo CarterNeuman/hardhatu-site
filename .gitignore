@@ -8,3 +8,10 @@
 # leftover sync tarballs, not part of the app
 *.tar.gz
 tsconfig.tsbuildinfo
+
+# Playwright signed-in session for the b-roll capture scripts (cookies --
+# never commit this)
+/.auth/
+
+# leftover link-check URL lists
+/_urls*.txt
