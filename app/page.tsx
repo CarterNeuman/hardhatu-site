@@ -218,8 +218,8 @@ export default function HomePage() {
               349,000
             </p>
             <p className="mt-2 max-w-[42ch] text-lg leading-snug text-paper md:text-xl">
-              new construction workers the industry needs to hire in 2026 alone, and that
-              number only grows in 2027. That's not a problem for you, that's room.
+              The number of new construction workers the industry needs to hire in 2026
+              alone. That number only grows in 2027, and it's not a problem for you. It's room.
             </p>
             <p className="mt-4 text-xs text-paper/60">
               Source: Associated Builders and Contractors, 2026 workforce shortage analysis
