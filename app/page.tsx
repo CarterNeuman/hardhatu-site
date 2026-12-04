@@ -156,8 +156,8 @@ export default function HomePage() {
             <span aria-hidden="true" className="h-px w-5 bg-navy" />
           </p>
           <h1 className="font-display text-4xl font-bold leading-[1.08] text-ink md:text-5xl">
-            Looking for work that's actually hiring?{" "}
-            <span className="text-amber">Start with one question.</span>
+            Construction needs people.{" "}
+            <span className="text-amber">Find where you fit.</span>
           </h1>
           <p className="mx-auto mt-4 max-w-[52ch] text-lg leading-relaxed text-ink">
             A lot of fields feel uncertain right now. Construction isn't one of them: the
