@@ -1,6 +1,6 @@
 // High school Architecture & Construction CTE pathways, mapped to the pages a
 // counselor would send a student in that pathway to. Pathway names follow
-// Georgia's cluster (GAfutures / GaDOE CTAE), which matches the trades most
+// Georgia's Construction cluster (GaDOE CTAE), which matches the trades most
 // states teach; the counselor page says so. The state-guide links aren't
 // tied to Georgia: they point at whichever state the counselor picks.
 // Every slug here is checked against real content on the counselor page, so a
@@ -94,10 +94,9 @@ export const CTE_PATHWAYS: CounselorPathway[] = [
     lessons: ["framing-and-rough-carpentry"],
   },
   {
-    name: "Machining",
-    note: "Closest construction match: millwrights, who install and align machinery.",
-    careers: ["millwright"],
-    guideTrades: ["millwright"],
+    name: "Heavy Equipment Operations",
+    careers: ["equipment-operator"],
+    guideTrades: ["equipment-operator"],
     lessons: [],
   },
 ];

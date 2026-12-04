@@ -1295,8 +1295,8 @@ export const GEORGIA: StateGuide = {
     {
       title: "Trade courses can count as math credit",
       detail:
-        "Through CTAE+, completing the Electrical, HVACR, HVACR Electrical, Sheet Metal or Welding pathway can satisfy the fourth math requirement for graduation. This option is only for students going on to one of Georgia's technical colleges (TCSG).",
-      source: { label: "Hall County Schools 2026-27 planning guide, CTAE+ Mathematics pathways from the state course list", url: "https://www.hallco.org/web/wp-content/uploads/2026/03/26-27-HCSD-Planning-Guide.pdf" },
+        "Through CTAE+, completing the Architectural Drawing and Design, Electrical, HVACR, HVACR Electrical, Sheet Metal or Welding pathway can satisfy the fourth math requirement for graduation. This option is only for students going on to one of Georgia's technical colleges (TCSG).",
+      source: { label: "Georgia Department of Education, CTAE+ construction pathways for 4th-math credit (release, via Valdosta Today)", url: "https://valdostatoday.com/?p=144068" },
     },
     {
       title: "Free college courses through Dual Enrollment",

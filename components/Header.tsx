@@ -277,21 +277,21 @@ function buildColumns({
 }): ExploreCol[] {
   return [
     {
-      title: "Explore careers",
+      title: "Explore Careers",
       icon: "career",
       links: [
         ...careerGroups.map((g) => ({ href: `/careers#${CATEGORY_SLUG[g.category] ?? ""}`, label: g.category })),
-        { href: "/careers", label: `All ${careerCount} careers` },
+        { href: "/careers", label: `All ${careerCount} Careers` },
         { href: "/concepts", label: "Concepts", note: `${conceptCount} construction terms, explained` },
         { href: "/phases", label: "Phases", note: "How a building goes up, start to finish" },
       ],
     },
     {
-      title: "Get hired",
+      title: "Get Hired",
       icon: "gethired",
       links: [
-        ...(generalGuide ? [{ href: urlFor(generalGuide), label: "How hiring works", note: "Start here if you're job hunting" }] : []),
-        { href: "/get-hired", label: "Hiring guides by career path" },
+        ...(generalGuide ? [{ href: urlFor(generalGuide), label: "How Hiring Works", note: "Start here if you're job hunting" }] : []),
+        { href: "/get-hired", label: "Hiring Guides by Career Path" },
         { href: "/resumes", label: "Resume Guide" },
         { href: "/interviews", label: "Interview Prep" },
         { href: "/exams", label: "Get Qualified", note: "Practice exams for real certifications" },
@@ -299,30 +299,30 @@ function buildColumns({
       ],
     },
     {
-      title: "By state",
+      title: "By State",
       icon: "state",
       links: [
-        { href: "/states", label: "All state guides", note: "Pay, licensing and training in all 50 states" },
+        { href: "/states", label: "All State Guides", note: "Pay, licensing and training in all 50 states" },
         // All 50 guides are live, so beyond the index this just links a
         // shortcut to the visitor's own guide (their pick, or the IP
         // guess) -- no note, so a guess-only recommendation doesn't call
         // out that we're reading their location.
         ...(recommendedState
-          ? [{ href: `/states/${recommendedState.slug}`, label: `${recommendedState.name} field guide` }]
+          ? [{ href: `/states/${recommendedState.slug}`, label: `${recommendedState.name} Field Guide` }]
           : []),
-        { href: "/student-loan-roi", label: "Trade pay in every state", note: "Part of College vs. Trades" },
+        { href: "/student-loan-roi", label: "Trade Pay in Every State", note: "Part of College vs. Trades" },
       ],
     },
     {
-      title: "For you",
+      title: "For You",
       icon: "actionplan",
       links: [
         { href: "/my-progress", label: "My Progress", signedIn: true },
-        { href: "/action-plan/my-plans", label: "Your saved plans", signedIn: true },
-        { href: "/counselors", label: "For counselors & teachers", note: "Classroom-ready tools" },
-        { href: "/for-parents", label: "For parents", note: "Is construction right for my teen?" },
-        { href: "/career-changers", label: "Switching careers", note: "Changing jobs or just out of college" },
-        { href: "/resources", label: "All resources", note: "Everything on one board" },
+        { href: "/action-plan/my-plans", label: "Your Saved Plans", signedIn: true },
+        { href: "/counselors", label: "For Counselors", note: "Classroom-ready tools" },
+        { href: "/for-parents", label: "For Parents", note: "Is construction right for my teen?" },
+        { href: "/career-changers", label: "Switching Careers", note: "Changing jobs or just out of college" },
+        { href: "/resources", label: "All Resources", note: "Everything on one board" },
         { href: "/about", label: "About BreakGroundU" },
         { href: "/contact", label: "Contact" },
       ],

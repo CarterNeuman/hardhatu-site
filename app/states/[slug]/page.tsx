@@ -454,6 +454,20 @@ export default async function StateGuidePage({ params }: { params: Promise<{ slu
         <p className="mt-2 max-w-3xl text-base leading-relaxed text-steel">
           What {g.name} already offers students before graduation. Most of it is free, and much of it counts toward a diploma.
         </p>
+        {g.slug === "georgia" && (
+          <Link
+            href="/states/georgia/pathways"
+            className="mt-5 flex flex-col gap-1 rounded-sm border-2 border-[#1B5E3B] bg-white p-5 hover:bg-[#1B5E3B]/5 sm:flex-row sm:items-center sm:justify-between print:hidden"
+          >
+            <span>
+              <span className="block font-display text-xl font-bold text-ink">See every Georgia construction pathway and how to pay</span>
+              <span className="block text-sm text-steel">
+                The courses, what each counts toward, where it leads, and the grants, free training and scholarships after it.
+              </span>
+            </span>
+            <span className="shrink-0 font-semibold text-navy">Georgia pathways &rarr;</span>
+          </Link>
+        )}
         <FactGrid items={g.highSchool} />
       </section>
 

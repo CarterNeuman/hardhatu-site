@@ -171,7 +171,7 @@ export default function CounselorsPage() {
         </h2>
         <p className="mt-2 max-w-3xl leading-relaxed text-steel">
           Student in Electrical I? Find their pathway and send them the pages beside it. These are the 11 pathways of a typical
-          high school Architecture and Construction career cluster, and the field-guide links follow the state you pick.
+          high school construction career cluster, and the field-guide links follow the state you pick.
         </p>
         <div className="mt-4 rounded-lg border border-hairline bg-white p-4 print:hidden">
           <CounselorStatePicker guides={GUIDES} />
@@ -247,7 +247,7 @@ export default function CounselorsPage() {
           </table>
         </div>
         <p className="mt-2 text-xs text-steel">
-          Pathway names follow Georgia&rsquo;s Architecture and Construction cluster (GaDOE CTAE, listed on GAfutures). Most states
+          Pathway names follow Georgia&rsquo;s Construction career cluster (GaDOE CTAE). Most states
           teach the same trades in their high school CTE programs, though course names vary. For the programs in your state, see the{" "}
           <MyStateGuideLink
             guides={GUIDES}
@@ -258,6 +258,19 @@ export default function CounselorsPage() {
           />
           .
         </p>
+        <Link
+          href="/states/georgia/pathways"
+          className="mt-5 flex flex-col gap-1 rounded-lg border-2 border-[#1B5E3B] bg-white p-5 hover:bg-[#1B5E3B]/5 sm:flex-row sm:items-center sm:justify-between"
+        >
+          <span>
+            <span className="block font-display text-xl font-bold text-ink">In Georgia? See every pathway and how to pay</span>
+            <span className="block text-sm text-steel">
+              Which pathways count as Geometry or 4th math, which jobs are on the state&rsquo;s High Demand list, and the grants, free
+              training and scholarships that come next.
+            </span>
+          </span>
+          <span className="shrink-0 font-semibold text-navy">Georgia pathways &rarr;</span>
+        </Link>
       </section>
 
       {/* Lesson plans */}
