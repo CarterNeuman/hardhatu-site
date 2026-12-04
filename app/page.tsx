@@ -42,7 +42,7 @@ const LEARN_SECTIONS = [
 // page's first move, not its fourth.
 const PATH_OPTIONS = [
   {
-    label: "Working with my hands",
+    label: "Working With My Hands",
     blurb:
       "Framing, wiring, pouring concrete, running equipment, being the reason something exists that wasn't there yesterday.",
     goesTo: "Field & Trades",
@@ -50,21 +50,21 @@ const PATH_OPTIONS = [
     icon: PathIconHands,
   },
   {
-    label: "Running the job",
+    label: "Running the Job",
     blurb: "Schedules, budgets, crews, and making sure a hundred moving pieces land on the same day.",
     goesTo: "Project & Operations",
     href: `/careers#${CATEGORY_SLUG["Project & Operations"]}`,
     icon: PathIconOrg,
   },
   {
-    label: "Numbers and planning",
+    label: "Numbers and Planning",
     blurb: "Bids, budgets, payments, and the deals that decide who gets hired and who gets paid what.",
     goesTo: "Business & Estimating",
     href: `/careers#${CATEGORY_SLUG["Business"]}`,
     icon: PathIconLedger,
   },
   {
-    label: "Tech and design",
+    label: "Tech and Design",
     blurb: "3D models, drones, and software that catches problems before they cost anyone real money.",
     goesTo: "Technology & Design",
     href: `/careers#${CATEGORY_SLUG["Technology & Design"]}`,
@@ -82,7 +82,7 @@ const PATH_OPTIONS = [
 const HOW_IT_WORKS = [
   {
     step: "01",
-    title: "See what's out there",
+    title: "See What's Out There",
     body: "Construction is a lot bigger than \"the trades.\" Estimating, project management, safety, tech, insurance, design: browse real careers and see what a normal week actually looks like in each one.",
     href: "/careers",
     cta: "Browse careers",
@@ -91,7 +91,7 @@ const HOW_IT_WORKS = [
   },
   {
     step: "02",
-    title: "Learn the basics",
+    title: "Learn the Basics",
     body: "Every career links to the terms, tools, and processes it actually touches, and those link right back. Twenty minutes here gets you more real jobsite vocabulary than most people pick up in a summer on site.",
     href: "/concepts",
     cta: "Learn the terms",
@@ -100,7 +100,7 @@ const HOW_IT_WORKS = [
   },
   {
     step: "03",
-    title: "Get a plan",
+    title: "Get a Plan",
     body: "Answer a few questions about your schedule and where you're starting from, and get a real, week-by-week plan: what to learn, which credential to chase first, and how to put yourself in front of people who are hiring.",
     href: "/action-plan",
     cta: "Build my plan",
@@ -156,8 +156,8 @@ export default function HomePage() {
             <span aria-hidden="true" className="h-px w-5 bg-navy" />
           </p>
           <h1 className="font-display text-4xl font-bold leading-[1.08] text-ink md:text-5xl">
-            Construction needs people.{" "}
-            <span className="text-amber">Find where you fit.</span>
+            Construction Needs People.{" "}
+            <span className="text-amber">Find Where You Fit.</span>
           </h1>
           <p className="mx-auto mt-4 max-w-[52ch] text-lg leading-relaxed text-ink">
             A lot of fields feel uncertain right now. Construction isn't one of them: the
@@ -237,7 +237,7 @@ export default function HomePage() {
             How it works
           </p>
           <h2 className="font-display text-2xl font-bold text-ink md:text-3xl">
-            From curious to hired, in three steps
+            From Curious to Hired, in Three Steps
           </h2>
           <div className="mt-10 flex flex-col gap-14">
             {HOW_IT_WORKS.map((item, i) => (
@@ -317,7 +317,7 @@ export default function HomePage() {
       <HomeReveal as="section" className="bg-ink text-paper" style={BLUEPRINT_GRID}>
         <div className="mx-auto max-w-3xl px-6 py-16 text-center md:py-20">
           <h2 className="font-display text-2xl font-bold text-paper md:text-3xl">
-            Not sure where you'd fit? Most people aren't.
+            Not Sure Where You'd Fit? Most People Aren't.
           </h2>
           <p className="mx-auto mt-3 max-w-[48ch] text-paper/75">
             Two minutes of questions is enough to point you somewhere real, and the plan

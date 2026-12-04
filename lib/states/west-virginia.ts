@@ -351,7 +351,7 @@ export const WEST_VIRGINIA: StateGuide = {
       source: SIMULATED_WORKPLACE,
     },
     {
-      title: "Registered apprenticeship sponsors",
+      title: "Registered Apprenticeship Sponsors",
       detail: "The state's own workforce site lists construction-relevant registered apprenticeship sponsors open to young entrants, including WVDOT on-the-job training, the WV Construction Craft Laborers Apprenticeship Program and OPCMIA's plastering and cement masonry program.",
       source: WV_JUMPSTART,
     },
@@ -363,7 +363,7 @@ export const WEST_VIRGINIA: StateGuide = {
       source: WV_INVESTS,
     },
     {
-      title: "Construction apprenticeships",
+      title: "Construction Apprenticeships",
       detail: "IBEW, UA, Ironworkers, SMART, Insulators and Bricklayers locals run paid, registered apprenticeships out of Charleston, Huntington, Wheeling and Parkersburg.",
       source: WV_JUMPSTART,
     },

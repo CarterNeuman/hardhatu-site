@@ -53,7 +53,7 @@ export function SignInOptions() {
       <section aria-labelledby="class-code-title" className="border border-hairline bg-white p-5">
         <h2 id="class-code-title" className="flex items-center gap-2 font-semibold text-ink">
           <span className="text-navy"><UsersIcon /></span>
-          Joining with your class?
+          Joining With Your Class?
         </h2>
         <p className="mt-1 text-sm text-steel">Enter the code your teacher gave you.</p>
         <form onSubmit={join} noValidate className="mt-3">
@@ -108,7 +108,7 @@ export function SignInOptions() {
       <section aria-labelledby="school-title" className="border border-hairline bg-white p-5">
         <h2 id="school-title" className="flex items-center gap-2 font-semibold text-ink">
           <span className="text-navy"><SchoolIcon /></span>
-          Signing in through your school?
+          Signing In Through Your School?
         </h2>
         <p className="mt-1 text-sm text-steel">
           Soon you&rsquo;ll be able to use your school Google or Microsoft account, or a link your school shares.

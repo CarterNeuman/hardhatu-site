@@ -17,7 +17,7 @@ export default function TermsPage() {
 
       <div className="mt-8 space-y-8 leading-relaxed text-ink">
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Using this site</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Using This Site</h2>
           <p className="mt-3">
             By reading or using BreakGroundU, you agree to these terms. BreakGroundU is a free
             educational resource about construction careers, terminology, and the building
@@ -58,7 +58,7 @@ export default function TermsPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Acceptable use</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Acceptable Use</h2>
           <p className="mt-3">
             Please use BreakGroundU the way it's meant to be used: to learn and to plan. Don't try
             to break, overload or get around the site's security or sign-in; don't scrape or bulk
@@ -68,7 +68,7 @@ export default function TermsPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Educational purpose only</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Educational Purpose Only</h2>
           <p className="mt-3">
             Everything on BreakGroundU is for general education and orientation, not
             professional, legal, safety, or career advice specific to your situation.
@@ -86,7 +86,7 @@ export default function TermsPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Free to use</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Free to Use</h2>
           <p className="mt-3">
             Careers and Concepts are free to read and will stay that way. Account sign-in for the
             rest of the site's content is also free today, there's no paid subscription or paywall
@@ -96,7 +96,7 @@ export default function TermsPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Content ownership</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Content Ownership</h2>
           <p className="mt-3">
             The text, structure, and original illustrations on BreakGroundU belong to BreakGroundU
             unless otherwise noted. You're welcome to link to any page. Copying substantial
@@ -119,7 +119,7 @@ export default function TermsPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Third parties, programs and trademarks</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Third Parties, Programs and Trademarks</h2>
           <p className="mt-3">
             Some pages link to outside websites or embed videos from services like YouTube.
             BreakGroundU doesn't control that content and isn't responsible for it. Those
@@ -143,7 +143,7 @@ export default function TermsPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">No warranty</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">No Warranty</h2>
           <p className="mt-3">
             BreakGroundU is provided "as is," with no guarantee that every fact is current or
             error-free. We make a genuine effort to keep information accurate and to fix
@@ -153,7 +153,7 @@ export default function TermsPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Limitation of liability</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Limitation of Liability</h2>
           <p className="mt-3">
             To the fullest extent permitted by law, BreakGroundU isn't liable for any decision
             made or outcome experienced based on information found on this site. This
@@ -162,7 +162,7 @@ export default function TermsPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Governing law</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Governing Law</h2>
           <p className="mt-3">
             These terms are governed by the laws of the State of Georgia, without regard to its
             conflict-of-law rules. If any part of these terms is found unenforceable, the rest

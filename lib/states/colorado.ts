@@ -332,7 +332,7 @@ export const COLORADO: StateGuide = {
   ],
   highSchool: [
     {
-      title: "Concurrent enrollment",
+      title: "Concurrent Enrollment",
       detail: "Colorado high schoolers can take college courses, including at community and technical colleges, at no tuition cost to them or their families. The school district pays the resident community college rate directly to the college under a cooperative agreement.",
       source: CONCURRENT_ENROLLMENT,
     },

@@ -3,7 +3,7 @@ import { SignUp } from "@clerk/nextjs";
 import { AuthShell, clerkAppearance } from "@/components/AuthShell";
 
 export const metadata: Metadata = {
-  title: "Create your account",
+  title: "Create Your Account",
   description: "Create a free account to save your lesson progress and Action Plan across devices.",
   robots: { index: false, follow: true },
 };

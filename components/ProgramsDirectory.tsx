@@ -363,7 +363,7 @@ export function ProgramsDirectory({ programs, states }: { programs: SearchablePr
         </section>
       )}
 
-      {state && <h2 className="mt-12 font-display text-2xl font-bold text-ink">National programs</h2>}
+      {state && <h2 className="mt-12 font-display text-2xl font-bold text-ink">National Programs</h2>}
 
       <p className="mt-3 text-sm text-steel">
         {filtered.length === programs.length

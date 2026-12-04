@@ -318,7 +318,7 @@ export const SOUTH_DAKOTA: StateGuide = {
   ],
   highSchool: [
     {
-      title: "Lake Area Technical College dual credit",
+      title: "Lake Area Technical College Dual Credit",
       detail: "High school juniors and seniors can take trades-relevant dual-credit courses, including welding, for $80.37 per credit hour; students with financial need can apply for a separate Dual Credit Scholarship to help cover the cost.",
       source: LATC_DUAL,
     },

@@ -61,14 +61,14 @@ export default async function ConceptPage({
 
       {concept.whyItMatters && (
         <>
-          <SectionLabel>Why it matters</SectionLabel>
+          <SectionLabel>Why It Matters</SectionLabel>
           <InlineProse text={concept.whyItMatters} className="mt-2 leading-relaxed text-ink" />
         </>
       )}
 
       {concept.example && (
         <>
-          <SectionLabel>On a real project</SectionLabel>
+          <SectionLabel>On a Real Project</SectionLabel>
           <InlineProse text={concept.example} className="mt-2 leading-relaxed text-ink" />
         </>
       )}
@@ -78,7 +78,7 @@ export default async function ConceptPage({
 
       {concept.typicalCost && (
         <>
-          <SectionLabel>Typical cost</SectionLabel>
+          <SectionLabel>Typical Cost</SectionLabel>
           <p className="mt-2 text-ink">
             {concept.typicalCost.range} {concept.typicalCost.unit}
             <span className="ml-2 text-xs text-steel">as of {concept.typicalCost.asOf}</span>

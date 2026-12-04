@@ -37,7 +37,7 @@ export default function PrivacyPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Information you provide to us</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Information You Provide to Us</h2>
           <p className="mt-3">
             Creating an account is optional, and only needed for the content and features listed
             above. If you create one, we collect:
@@ -62,7 +62,7 @@ export default function PrivacyPage() {
 
         <section>
           <h2 className="font-display text-2xl font-bold text-ink">
-            Information collected automatically from your account
+            Information Collected Automatically From Your Account
           </h2>
           <p className="mt-3">Once you're signed in, we store:</p>
           <ul className="mt-3 list-disc space-y-2 pl-5">
@@ -112,7 +112,7 @@ export default function PrivacyPage() {
 
         <section>
           <h2 className="font-display text-2xl font-bold text-ink">
-            Information stored in your browser
+            Information Stored in Your Browser
           </h2>
           <p className="mt-3">
             A few features remember small things in your own browser (using its local or session
@@ -124,7 +124,7 @@ export default function PrivacyPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Searches you run</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Searches You Run</h2>
           <p className="mt-3">
             If you look for live job openings from an Action Plan, the trade and location you
             searched for are sent from our server to our job-listing provider (Adzuna) to fetch
@@ -152,7 +152,7 @@ export default function PrivacyPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Traffic analytics</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Traffic Analytics</h2>
           <p className="mt-3">
             Separately from account data, the site uses Vercel Analytics and Google Analytics to
             understand aggregate traffic: which pages get read, roughly how visitors arrive, and
@@ -215,7 +215,7 @@ export default function PrivacyPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Third-party services we use</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Third-Party Services We Use</h2>
           <p className="mt-3">
             A few outside services help run BreakGroundU and process data on our behalf, each
             bound by their own privacy terms:
@@ -260,7 +260,7 @@ export default function PrivacyPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">How we protect your information</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">How We Protect Your Information</h2>
           <p className="mt-3">
             We collect as little as we need, use established providers for sign-in, hosting and
             email, keep secret keys on the server only, and limit who can see account data. No
@@ -270,7 +270,7 @@ export default function PrivacyPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Your choices and rights</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Your Choices and Rights</h2>
           <p className="mt-3">
             We keep your account, progress, quiz-result, Action Plan, visit-date and chosen-state data for as long as your
             account exists. You can delete a saved Action Plan yourself at any time. To get a copy
@@ -286,7 +286,7 @@ export default function PrivacyPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Third-party links</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Third-Party Links</h2>
           <p className="mt-3">
             Some pages, particularly the software profiles, link out to third-party websites and
             embed YouTube videos. Those sites and services have their own privacy practices, which
@@ -296,7 +296,7 @@ export default function PrivacyPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Children's privacy</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Children's Privacy</h2>
           <p className="mt-3">
             BreakGroundU is written for high school students, career changers, and the parents,
             counselors and teachers who help them. It is not directed to children under 13, and
@@ -316,7 +316,7 @@ export default function PrivacyPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Changes to this policy</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Changes to This Policy</h2>
           <p className="mt-3">
             As BreakGroundU adds features, this policy will be updated to match, and the "Last
             updated" date at the top will change whenever it does. We'll make a reasonable effort

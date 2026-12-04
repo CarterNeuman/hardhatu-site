@@ -57,7 +57,7 @@ export function ProgramWhereItRuns({ rows, programId }: { rows: WhereItRunsRow[]
   return (
     <section aria-labelledby="where-it-runs" className="mt-10 border-t border-hairline pt-6">
       <h2 id="where-it-runs" className="text-xs font-semibold uppercase tracking-wide text-steel">
-        Where it runs
+        Where It Runs
       </h2>
       <p className="mt-1 text-sm text-steel">
         Listed in our field guides for {rows.length} state{rows.length === 1 ? "" : "s"}.

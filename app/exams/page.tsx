@@ -89,7 +89,7 @@ export default function ExamsIndexPage() {
               Get Qualified
             </p>
             <h1 className="mt-4 max-w-2xl font-display text-5xl font-bold leading-[1.02] text-paper sm:text-6xl">
-              The cards that get you <span className="text-amber-soft">through the gate.</span>
+              The Cards That Get You <span className="text-amber-soft">Through the Gate.</span>
             </h1>
             <p className="mt-4 max-w-xl text-lg leading-relaxed text-paper/85">
               Plain-language study guides and practice questions for the certifications and licenses construction
@@ -148,7 +148,7 @@ export default function ExamsIndexPage() {
         {startHere.length > 0 && (
           <div className="border-t border-paper/15 px-6 py-8 sm:px-10">
             <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
-              <h2 className="font-display text-2xl font-bold text-paper">New to construction? Start with these.</h2>
+              <h2 className="font-display text-2xl font-bold text-paper">New to Construction? Start With These.</h2>
               <p className="text-sm text-paper/70">No work experience required to sit any of them.</p>
             </div>
             <ul className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-3">
@@ -177,7 +177,7 @@ export default function ExamsIndexPage() {
         .
       </p>
 
-      <JobHuntRail heading="Credential in hand? Put it to work" />
+      <JobHuntRail heading="Credential in Hand? Put It to Work" />
     </div>
   );
 }

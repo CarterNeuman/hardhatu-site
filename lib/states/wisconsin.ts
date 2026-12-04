@@ -332,12 +332,12 @@ export const WISCONSIN: StateGuide = {
   ],
   adults: [
     {
-      title: "Tools of the Trade scholarship",
+      title: "Tools of the Trade Scholarship",
       detail: "The Ascendium-funded Tools of the Trade scholarship gives $2,000 per apprentice for tools, equipment, clothing, tuition or even transportation costs at Wisconsin technical colleges. The program has given more than $8.8 million to over 5,000 apprentices over 13 years.",
       source: ASCENDIUM,
     },
     {
-      title: "DWD registered apprenticeship",
+      title: "DWD Registered Apprenticeship",
       detail: "Wisconsin employers train roughly 10,000 registered apprentices a year across about 200 occupations. In construction specifically, apprenticeships are typically run through joint labor-management programs (JATCs, ABC of Wisconsin, union locals) rather than a single employer sponsoring on its own.",
       source: DWD_APPRENTICE,
     },

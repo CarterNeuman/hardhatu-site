@@ -17,7 +17,7 @@ export function AuthShell({ mode, children }: { mode: "sign-in" | "sign-up"; chi
   const signIn = mode === "sign-in";
   return (
     <div className="mx-auto max-w-5xl px-6 py-12 sm:py-14">
-      <h1 className="font-display text-4xl font-bold text-ink">{signIn ? "Sign in" : "Create your account"}</h1>
+      <h1 className="font-display text-4xl font-bold text-ink">{signIn ? "Sign In" : "Create Your Account"}</h1>
       <p className="mt-3 max-w-2xl text-lg leading-relaxed text-steel">
         Save your lesson progress and Action Plan across devices. Browsing the site never requires an account.
       </p>

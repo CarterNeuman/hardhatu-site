@@ -302,7 +302,7 @@ export const VERMONT: StateGuide = {
   ],
   highSchool: [
     {
-      title: "Vermont's Career and Technical Education centers",
+      title: "Vermont's Career and Technical Education Centers",
       detail: "Vermont's 17 CTE centers run construction, electrical and other trade programs for high schoolers, and a state-backed revolving loan fund offers zero-interest loans for real building projects that CTE students work on.",
       source: VT_CTE_FUND,
     },

@@ -104,7 +104,7 @@ export function LessonCard({ l }: { l: CounselorLesson }) {
 export function TellUsBox() {
   return (
     <section className="mt-14 rounded-lg bg-ink p-6 text-paper sm:p-8 print:hidden">
-      <h2 className="font-display text-2xl font-bold">Tell us what would help</h2>
+      <h2 className="font-display text-2xl font-bold">Tell Us What Would Help</h2>
       <p className="mt-2 max-w-3xl leading-relaxed text-paper/85">
         This library is built for school counselors, and we would like to hear what is missing: your state&rsquo;s own pathway names, a
         different handout, a lesson you wish you had.

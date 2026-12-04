@@ -22,7 +22,7 @@ export default function StatesIndexPage() {
         <span aria-hidden="true" className="h-px w-5 bg-amber" />
         Resources · By state
       </p>
-      <h1 className="font-display text-4xl font-bold text-ink sm:text-5xl">Construction careers, state by state</h1>
+      <h1 className="font-display text-4xl font-bold text-ink sm:text-5xl">Construction Careers, State by State</h1>
       <p className="mt-3 max-w-3xl text-lg leading-relaxed text-steel">
         Licensing, pay and the ways in change at the state line. Every guide covers the same {tradeCount} trades, is
         researched from that state&rsquo;s own licensing boards, schools and workforce agencies, and is dated, so

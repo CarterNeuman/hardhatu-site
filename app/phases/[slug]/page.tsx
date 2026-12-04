@@ -53,12 +53,12 @@ export default async function PhasePage({
       {phase.image && <ContentPhoto src={phase.image} alt={phase.title} />}
 
       <EmailGate source={`phase:${phase.slug}`} variant="immediate">
-      <SectionLabel>What happens</SectionLabel>
+      <SectionLabel>What Happens</SectionLabel>
       <Prose text={phase.whatHappens} />
 
       {phase.timeline && (
         <>
-          <SectionLabel>How long this takes</SectionLabel>
+          <SectionLabel>How Long This Takes</SectionLabel>
           <Prose text={phase.timeline} />
         </>
       )}
@@ -69,7 +69,7 @@ export default async function PhasePage({
 
       {phase.whoIsInvolved.length > 0 && (
         <>
-          <SectionLabel>Who's involved</SectionLabel>
+          <SectionLabel>Who's Involved</SectionLabel>
           <div className="mt-2 flex flex-wrap gap-1.5">
             {phase.whoIsInvolved.map((who) => (
               <Tag key={who}>{who}</Tag>
@@ -84,7 +84,7 @@ export default async function PhasePage({
 
       {phase.whatCanGoWrong && (
         <>
-          <SectionLabel>What can go wrong</SectionLabel>
+          <SectionLabel>What Can Go Wrong</SectionLabel>
           <Prose text={phase.whatCanGoWrong} />
         </>
       )}

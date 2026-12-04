@@ -336,7 +336,7 @@ export const VIRGINIA: StateGuide = {
       source: YRA_SRC,
     },
     {
-      title: "ABC Virginia apprenticeship",
+      title: "ABC Virginia Apprenticeship",
       detail: "Registered apprenticeships using NCCER curriculum, with hubs in Northern Virginia, Central Virginia and Hampton Roads, open to high school-age entrants in many trades.",
       source: ABC_VA_SRC,
     },
@@ -349,7 +349,7 @@ export const VIRGINIA: StateGuide = {
       source: FASTFORWARD,
     },
     {
-      title: "Construction apprenticeships",
+      title: "Construction Apprenticeships",
       detail: "IBEW, UA, SMART, Ironworkers and ABC Virginia all run paid, registered apprenticeships out of Richmond, Hampton Roads and Northern Virginia.",
       source: ABC_VA_SRC,
     },

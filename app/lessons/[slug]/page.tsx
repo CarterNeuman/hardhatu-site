@@ -104,7 +104,7 @@ export default async function LessonPage({
               <NextLessonButton nextSlug={nextSlug} nextTitle={nextLesson?.title ?? null} />
             </div>
 
-            <ProgramsBox id={lesson.id} heading="Where to train for this work" />
+            <ProgramsBox id={lesson.id} heading="Where to Train for This Work" />
 
             <RelatedLinks items={related} />
           </div>

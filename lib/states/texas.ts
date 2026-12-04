@@ -367,29 +367,29 @@ export const TEXAS: StateGuide = {
   ],
   highSchool: [
     {
-      title: "Architecture and Construction programs of study",
+      title: "Architecture and Construction Programs of Study",
       detail: "Texas high schools offer state-approved CTE programs in carpentry, electrical, HVAC and sheet metal, masonry, and plumbing and pipefitting. Students can earn recognized certifications like NCCER, AWS welding, the Residential Wireman license and the Tradesman Plumber-Limited license.",
       source: TEA_IBC,
     },
     {
-      title: "CTE hours that count toward a license",
+      title: "CTE Hours That Count Toward a License",
       detail: "An approved career and technology education program can replace the 4,000 hours of work for a Residential Wireman electrical license, and finishing a high school CTE program replaces the hours and course for a Tradesman Plumber-Limited license.",
       source: TSBPE_RULES,
     },
     {
-      title: "Free dual credit (FAST)",
+      title: "Free Dual Credit (FAST)",
       detail: "Students who qualified for free or reduced-price lunch in the current year or any of the past four years pay no tuition, fees or book costs for dual credit at participating colleges.",
       source: FAST,
     },
   ],
   adults: [
     {
-      title: "Registered apprenticeships",
+      title: "Registered Apprenticeships",
       detail: "Texas had about 43,000 registered apprentices in 2026, most of them in construction. The Texas Workforce Commission helps pay for apprentices' classroom training.",
       source: TWC_REPORT,
     },
     {
-      title: "Workforce Solutions offices",
+      title: "Workforce Solutions Offices",
       detail: "Texas's 28 local Workforce Solutions boards run more than 170 offices and can help pay for training in high-demand jobs for eligible adults.",
       source: WORKFORCE_BOARDS,
     },
@@ -399,7 +399,7 @@ export const TEXAS: StateGuide = {
       source: TSTC_GUARANTEE,
     },
     {
-      title: "Free pre-apprenticeship in Houston",
+      title: "Free Pre-Apprenticeship in Houston",
       detail: "The MC3 program is a free three-week course that prepares people to apply to Houston-area union apprenticeships.",
       source: { label: "Workforce Solutions Gulf Coast, free 3-week ARP/MC3 Apprenticeship Readiness Program", url: "https://wrksolutions.com/news/train-for-in-demand-skilled-trades-careers" },
     },

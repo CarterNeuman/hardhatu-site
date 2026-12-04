@@ -352,7 +352,7 @@ export const TENNESSEE: StateGuide = {
       source: { label: "Tennessee Higher Education Commission, TN Promise application (Aug. 2025)", url: "https://www.tn.gov/thec/news/2025/8/1/tn-promise-application-now-open.html" },
     },
     {
-      title: "Apprenticeships that start in high school",
+      title: "Apprenticeships That Start in High School",
       detail: "Some districts run pre-apprenticeships and apprenticeships for students. Rutherford County Schools, for example, offers them in fields including plumbing.",
       source: { label: "TN Department of Labor, November 2024 apprenticeship newsletter", url: "https://www.tn.gov/workforce/newsletter/2024/november-apprenticeship.html" },
     },
@@ -375,7 +375,7 @@ export const TENNESSEE: StateGuide = {
       source: APPRENTICESHIP_TN,
     },
     {
-      title: "Union and open-shop training centers",
+      title: "Union and Open-Shop Training Centers",
       detail:
         "Union electrical JATCs in Nashville, Memphis, Chattanooga, Knoxville and Oak Ridge train apprentices while they work.",
       source: { label: "electrical training ALLIANCE (IBEW/NECA), find a training center", url: "https://www.electricaltrainingalliance.org/locateaTrainingCenter/Inside" },

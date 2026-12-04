@@ -386,18 +386,18 @@ export const OKLAHOMA: StateGuide = {
   ],
   highSchool: [
     {
-      title: "Tuition-free tech center programs",
+      title: "Tuition-Free Tech Center Programs",
       detail:
         "High school students attend Oklahoma's CareerTech technology centers tuition-free, in programs like electrical, plumbing, HVAC, carpentry and welding. Many programs are open to juniors and seniors.",
       source: TECH_CENTERS,
     },
     {
-      title: "Student electrical apprentices",
+      title: "Student Electrical Apprentices",
       detail: "Students 16 and older in high school and an approved work-ready program, working for a licensed electrical contractor, can count up to 500 hours a school year toward an electrical license.",
       source: STUDENT_APPRENTICE,
     },
     {
-      title: "Free college credit in high school",
+      title: "Free College Credit in High School",
       detail: "Oklahoma waives tuition on up to 18 concurrent enrollment college credit hours for seniors and up to 9 for juniors.",
       source: CONCURRENT,
     },
@@ -409,7 +409,7 @@ export const OKLAHOMA: StateGuide = {
   ],
   adults: [
     {
-      title: "Adult tech center programs",
+      title: "Adult Tech Center Programs",
       detail: "Adults can take the same trade programs at technology centers for low tuition. Some centers go further for recent graduates: Tulsa Tech, for example, is tuition-free through age 23 for in-district graduates.",
       source: TECH_SCHOLARSHIPS,
     },
@@ -419,7 +419,7 @@ export const OKLAHOMA: StateGuide = {
       source: APPRENTICESHIP_OK,
     },
     {
-      title: "Union apprenticeships",
+      title: "Union Apprenticeships",
       detail: "Paid union apprenticeships run in Oklahoma City and Tulsa, including electrical (IBEW Locals 1141 and 584), sheet metal (SMART Local 124) and ironwork (Ironworkers Local 584).",
       source: { label: "Apprenticeship.gov, Ironworkers Local 584 registered apprenticeship (open house listing, April 2026)", url: "https://www.apprenticeship.gov/node/805637" },
     },

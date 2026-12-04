@@ -605,7 +605,7 @@ export function CareerMatchQuiz({
         >
           <div className="rounded-[20px] bg-paper px-6 py-10 text-center sm:px-10">
             <h2 className="font-display text-3xl font-bold leading-tight text-ink sm:text-4xl">
-              Your results are ready.
+              Your Results Are Ready.
             </h2>
             <p className="mx-auto mt-3 max-w-[48ch] leading-relaxed text-ink">
               Sign in free to see which careers match your answers, plus where to start learning.

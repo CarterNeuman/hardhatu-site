@@ -333,13 +333,13 @@ export const NORTH_CAROLINA: StateGuide = {
       source: CCP,
     },
     {
-      title: "Registered youth apprenticeships",
+      title: "Registered Youth Apprenticeships",
       detail:
         "Registered apprenticeships can start at age 16, and apprentices are paid from day one. A few hazardous jobs are off-limits under 18.",
       source: YOUTH_APP,
     },
     {
-      title: "Free community college for apprentices",
+      title: "Free Community College for Apprentices",
       detail:
         "Students who start a qualifying pre-apprenticeship in high school and enter a registered apprenticeship within 120 days of graduation can get their community college tuition waived.",
       source: { label: "NGA, North Carolina degree apprenticeships (tuition waiver)", url: "https://www.nga.org/publications/building-degree-apprenticeships-in-north-carolina-a-state-led-approach-to-expanding-earn-and-learn-pathways/" },
@@ -350,7 +350,7 @@ export const NORTH_CAROLINA: StateGuide = {
       source: { label: "Office of the Governor, apprenticeship expansion (Aug. 2024)", url: "https://governor.nc.gov/news/press-releases/2024/08/19/governor-cooper-announces-4-million-grant-north-carolina-apprenticeship-expansion" },
     },
     {
-      title: "Construction apprenticeship contests at the State Fair",
+      title: "Construction Apprenticeship Contests at the State Fair",
       detail: "For more than 65 years, apprentices in the construction trades have competed at the NC State Fair each October.",
       source: { label: "NC Community College System, ApprenticeshipNC report (2019)", url: "https://webservices.ncleg.gov/ViewDocSiteFile/17106" },
     },
@@ -363,12 +363,12 @@ export const NORTH_CAROLINA: StateGuide = {
       source: { label: "NC Community College System, ApprenticeshipNC funding (2026)", url: "https://www.nccommunitycolleges.edu/businesses/apprenticeships/news/recurring-state-funding-2026/" },
     },
     {
-      title: "Community college trade programs",
+      title: "Community College Trade Programs",
       detail: "Certificates and diplomas in the building trades and welding at community colleges statewide, many with evening classes for working adults.",
       source: { label: "NC Community College System", url: "https://www.nccommunitycolleges.edu/" },
     },
     {
-      title: "Open-shop training through ABC Carolinas",
+      title: "Open-Shop Training Through ABC Carolinas",
       detail: "Get hired by a member contractor and join the chapter's four-year electrical apprenticeship in Charlotte or Raleigh, with classes two nights a week.",
       source: { label: "GroundBreak Carolinas, ABC Carolinas apprenticeship graduates", url: "https://groundbreakcarolinas.com/abc-carolinas-celebrates-graduates-of-four-year-electrical-apprenticeship-program-in-charlotte-and-triangle/" },
     },

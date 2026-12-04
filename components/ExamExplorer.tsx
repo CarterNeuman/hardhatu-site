@@ -98,7 +98,7 @@ export function ExamExplorer({ groups }: { groups: ExamGroup[] }) {
     <div>
       <div className="flex flex-col gap-4 border-b-2 border-ink pb-4 lg:flex-row lg:items-end lg:justify-between">
         <div>
-          <h2 className="font-display text-3xl font-bold text-ink">Every credential</h2>
+          <h2 className="font-display text-3xl font-bold text-ink">Every Credential</h2>
           <p className="mt-1 text-sm text-steel" aria-live="polite">
             Showing {shownCount} study guide{shownCount === 1 ? "" : "s"}, grouped by the kind of work they matter most to.
           </p>

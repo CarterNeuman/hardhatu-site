@@ -351,7 +351,7 @@ export const MISSOURI: StateGuide = {
       source: A_PLUS,
     },
     {
-      title: "Area career centers",
+      title: "Area Career Centers",
       detail: "Missouri has 61 area career centers run by high school and community college districts, where students take construction and other technical programs.",
       source: CAREER_CENTERS,
     },
@@ -361,7 +361,7 @@ export const MISSOURI: StateGuide = {
       source: RYA,
     },
     {
-      title: "Dual credit scholarship",
+      title: "Dual Credit Scholarship",
       detail: "Students with a 2.5 GPA and financial need, such as free or reduced-price lunch eligibility, can get dual credit tuition and fees covered.",
       source: DUAL_CREDIT,
     },

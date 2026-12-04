@@ -319,35 +319,35 @@ export const MISSISSIPPI: StateGuide = {
   ],
   highSchool: [
     {
-      title: "NCCER construction programs at CTE centers",
+      title: "NCCER Construction Programs at CTE Centers",
       detail:
         "Mississippi has almost 300 high school construction programs and career and technical centers, with almost 6,000 students enrolled. Nearly all of the training is NCCER certified, so students earn portable industry credentials.",
       source: MCEF_SRC,
     },
     {
-      title: "Dual credit with your community college",
+      title: "Dual Credit With Your Community College",
       detail: "Several districts partner with their local community college to offer dual credit career and technical courses that line up with college trade programs.",
       source: { label: "Miss. Code 37-15-38, dual enrollment and dual credit, including career and technical courses", url: "https://law.justia.com/codes/mississippi/title-37/chapter-15/section-37-15-38/" },
     },
     {
-      title: "Construction scholarships for CTE seniors",
+      title: "Construction Scholarships for CTE Seniors",
       detail: "MCEF awards $1,000 scholarships to high school seniors in career and technical programs who continue in a construction or manufacturing field.",
       source: { label: "Mississippi State University Research and Curriculum Unit, Connections (Summer 2023): MCEF scholarship winners", url: "https://issuu.com/rcumedia/docs/connections_summer_23/s/37346201" },
     },
   ],
   adults: [
     {
-      title: "Build Mississippi apprenticeships",
+      title: "Build Mississippi Apprenticeships",
       detail: "Registered apprenticeships for adults 18 and over in carpentry, electrical, HVAC and plumbing, run by MCEF with classes in Jackson and Gulfport.",
       source: { label: "MCEF craft training and apprenticeship (NCCER)", url: "https://pathways.nccer.org/?p=105" },
     },
     {
-      title: "Community college workforce training",
+      title: "Community College Workforce Training",
       detail: "MCEF partners with community colleges across Mississippi to offer NCCER-certified trade classes, from welding to lineworker training.",
       source: MCEF_SRC,
     },
     {
-      title: "Union electrical apprenticeships",
+      title: "Union Electrical Apprenticeships",
       detail: "IBEW training centers in Jackson, Gulfport, Meridian and Corinth-Tupelo run paid electrical apprenticeships.",
       source: { label: "electrical training ALLIANCE (IBEW/NECA), find a training center", url: "https://www.electricaltrainingalliance.org/locateaTrainingCenter/Inside" },
     },

@@ -57,7 +57,7 @@ export function StateGuidePrint({ g, trades, stats }: { g: StateGuide; trades: T
     <div className="bgu-guide-print hidden text-black print:block">
       <PrintMasthead
         kicker="State field guide · Construction trades"
-        title={`Construction careers in ${g.name}`}
+        title={`Construction Careers in ${g.name}`}
         subtitle={g.intro}
         meta={[`Updated ${stats.updated}`, `${n} trades`, "Pay, licensing and real local ways in"]}
       />
@@ -70,7 +70,7 @@ export function StateGuidePrint({ g, trades, stats }: { g: StateGuide; trades: T
           <Stat value={g.costMarker.value} label={g.costMarker.label} note={g.costMarker.note} />
         </dl>
 
-        <h2 className="pg-h2">The short version</h2>
+        <h2 className="pg-h2">The Short Version</h2>
         <ol className="pg-list pg-ol">
           {g.quickTakeaways.map((t) => (
             <li key={t}>{t}</li>
@@ -79,7 +79,7 @@ export function StateGuidePrint({ g, trades, stats }: { g: StateGuide; trades: T
       </section>
 
       <section data-print-part="trades" className="pg-section">
-        <h2 className="pg-h2">The trades</h2>
+        <h2 className="pg-h2">The Trades</h2>
         <p className="pg-note">
           Yearly pay in {g.name} for full-time work, before overtime: starting out, 5 years in and 10 years in. Ways in are real {g.name} programs;
           the full guide online lists every one.
@@ -92,7 +92,7 @@ export function StateGuidePrint({ g, trades, stats }: { g: StateGuide; trades: T
       </section>
 
       <section data-print-part="overview" className="pg-section">
-        <h2 className="pg-h2">Pay side by side</h2>
+        <h2 className="pg-h2">Pay Side by Side</h2>
         <p className="pg-note">
           Yearly pay for full-time work in {g.name}, before taxes and overtime. Prices here run{" "}
           {Math.abs(stats.rpp - 100) < 0.5 ? "about even with" : `${Math.abs(stats.rpp - 100).toFixed(1)}% ${stats.rpp > 100 ? "above" : "below"}`} the national average.
@@ -130,7 +130,7 @@ export function StateGuidePrint({ g, trades, stats }: { g: StateGuide; trades: T
           {trades.some((t) => t.usesNational) ? ` * U.S. figures: BLS publishes no ${g.name} estimate for this trade.` : ""}
         </p>
 
-        <h2 className="pg-h2">How licensing works in {g.name}</h2>
+        <h2 className="pg-h2">How Licensing Works in {g.name}</h2>
         <p className="pg-note">{g.licensingOverview}</p>
         <table className="pg-table pg-table-text">
           <thead>
@@ -156,15 +156,15 @@ export function StateGuidePrint({ g, trades, stats }: { g: StateGuide; trades: T
         </p>
 
         <div className="pg-callout print-keep">
-          <h2 className="pg-h3">Safety, honestly</h2>
+          <h2 className="pg-h3">Safety, Honestly</h2>
           <p>{g.safety.note}</p>
         </div>
 
-        <h2 className="pg-h2">Starting your own business</h2>
+        <h2 className="pg-h2">Starting Your Own Business</h2>
         <p className="pg-note">{g.business.lead}</p>
         <div className="pg-two">
           <div className="print-keep">
-            <h3 className="pg-h3">The upside</h3>
+            <h3 className="pg-h3">The Upside</h3>
             <ul className="pg-list">
               {g.business.upside.map((u) => (
                 <li key={u}>{u}</li>
@@ -172,7 +172,7 @@ export function StateGuidePrint({ g, trades, stats }: { g: StateGuide; trades: T
             </ul>
           </div>
           <div className="print-keep">
-            <h3 className="pg-h3">The risk</h3>
+            <h3 className="pg-h3">The Risk</h3>
             <ul className="pg-list">
               {g.business.risks.map((r) => (
                 <li key={r}>{r}</li>
@@ -185,10 +185,10 @@ export function StateGuidePrint({ g, trades, stats }: { g: StateGuide; trades: T
           {g.business.path.slice(g.business.path.indexOf(":") + 1)}
         </p>
 
-        <h2 className="pg-h2">For high school students</h2>
+        <h2 className="pg-h2">For High School Students</h2>
         <FactList items={g.highSchool} />
 
-        <h2 className="pg-h2">For adults and career changers</h2>
+        <h2 className="pg-h2">For Adults and Career Changers</h2>
         <FactList items={g.adults} />
       </section>
 

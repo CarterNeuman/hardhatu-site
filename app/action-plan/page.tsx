@@ -93,7 +93,7 @@ export default async function ActionPlanPage({
           </p>
         </div>
         <h1 className="mt-5 max-w-3xl font-display text-5xl font-bold leading-[1.02] text-paper sm:text-6xl">
-          Stop planning to start. <span className="text-amber-soft">Start.</span>
+          Stop Planning to Start. <span className="text-amber-soft">Start.</span>
         </h1>
         <p className="mt-4 max-w-2xl text-lg leading-relaxed text-paper/85">
           Answer six questions and get a dated, day-by-day plan for getting hired in construction: what to line

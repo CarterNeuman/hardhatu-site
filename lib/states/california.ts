@@ -303,7 +303,7 @@ export const CALIFORNIA: StateGuide = {
   ],
   highSchool: [
     {
-      title: "College and Career Access Pathways (CCAP) dual enrollment",
+      title: "College and Career Access Pathways (CCAP) Dual Enrollment",
       detail: "Lets high schools partner with a local community college to offer college-level courses, including construction CTE pathways, right on the high school campus during the school day. Credits count toward both a high school diploma and a college certificate or degree, at no cost to the student.",
       source: CA_CCAP,
     },

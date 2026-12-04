@@ -28,7 +28,7 @@ export default function CounselorPosterPage() {
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.3em] text-white/80">Career center</p>
             <h1 className="mt-4 font-display text-5xl font-bold leading-[0.95] sm:text-6xl">
-              Not sure college is your path?
+              Not Sure College Is Your Path?
             </h1>
             <p className="mt-5 max-w-[30ch] text-2xl leading-snug text-white/90">
               Find a construction career that fits you, what it pays, and how to get in.

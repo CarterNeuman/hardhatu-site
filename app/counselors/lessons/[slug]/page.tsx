@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const l = getCounselorLesson(slug);
   if (!l) return {};
   return {
-    title: `${l.title} (${l.grades} lesson plan)`,
+    title: `${l.title} (${l.grades} Lesson Plan)`,
     description: `${l.oneLine} A free ${l.minutes}-minute lesson plan for counselors and teachers, with standards, steps and a printable worksheet.`,
   };
 }
@@ -91,7 +91,7 @@ export default async function LessonPlanPage({ params }: { params: Promise<{ slu
       <div className="mt-8 grid gap-6 md:grid-cols-2">
         <section aria-labelledby="goals">
           <h2 id="goals" className="font-display text-2xl font-bold text-ink">
-            Students will be able to say
+            Students Will Be Able to Say
           </h2>
           <ul className="mt-3 space-y-2">
             {l.canStatements.map((c) => (
@@ -141,7 +141,7 @@ export default async function LessonPlanPage({ params }: { params: Promise<{ slu
         </section>
         <section aria-labelledby="prep">
           <h2 id="prep" className="font-display text-xl font-bold text-ink">
-            Before class (about 10 minutes)
+            Before Class (About 10 Minutes)
           </h2>
           <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-ink">
             {l.prep.map((m) => (
@@ -154,7 +154,7 @@ export default async function LessonPlanPage({ params }: { params: Promise<{ slu
       {/* Steps */}
       <section aria-labelledby="steps" className="mt-10">
         <h2 id="steps" className="font-display text-2xl font-bold text-ink">
-          The lesson, step by step
+          The Lesson, Step by Step
         </h2>
         <ol className="mt-4 space-y-3">
           {l.steps.map((s) => (
@@ -183,7 +183,7 @@ export default async function LessonPlanPage({ params }: { params: Promise<{ slu
       <section aria-labelledby="exit" className="mt-10 grid gap-6 md:grid-cols-2">
         <div>
           <h2 id="exit" className="font-display text-xl font-bold text-ink">
-            Exit ticket
+            Exit Ticket
           </h2>
           <ol className="mt-2 list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-ink">
             {l.exitTicket.prompts.map((p) => (
@@ -205,7 +205,7 @@ export default async function LessonPlanPage({ params }: { params: Promise<{ slu
       <div className="mt-10 grid gap-6 md:grid-cols-2">
         <section aria-labelledby="tips">
           <h2 id="tips" className="font-display text-xl font-bold text-ink">
-            Tips and adjustments
+            Tips and Adjustments
           </h2>
           <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-ink">
             {l.tips.map((t) => (
@@ -215,7 +215,7 @@ export default async function LessonPlanPage({ params }: { params: Promise<{ slu
         </section>
         <section aria-labelledby="follow-up">
           <h2 id="follow-up" className="font-display text-xl font-bold text-ink">
-            After the lesson
+            After the Lesson
           </h2>
           <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-ink">
             {l.followUp.map((t) => (
@@ -265,7 +265,7 @@ export default async function LessonPlanPage({ params }: { params: Promise<{ slu
       {/* More lessons */}
       <section aria-labelledby="more" className="mt-12 print:hidden">
         <h2 id="more" className="font-display text-xl font-bold text-ink">
-          More lesson plans
+          More Lesson Plans
         </h2>
         <ul className="mt-3 grid gap-3 sm:grid-cols-2">
           {others.map((o) => (

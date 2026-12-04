@@ -69,7 +69,7 @@ export type CounselorLesson = {
 export const COUNSELOR_LESSONS: CounselorLesson[] = [
   {
     slug: "find-your-fit",
-    title: "Find your fit in construction",
+    title: "Find Your Fit in Construction",
     grades: "Grades 9-10",
     band: "explore",
     minutes: 45,
@@ -146,7 +146,7 @@ export const COUNSELOR_LESSONS: CounselorLesson[] = [
       ],
     },
     worksheet: {
-      title: "Find your fit",
+      title: "Find Your Fit",
       intro: "Use the career quiz, your top match's career page, and our state's field guide.",
       items: [
         { q: "My guesses for first-year pay (electrician, plumber, equipment operator):", lines: 1 },
@@ -166,7 +166,7 @@ export const COUNSELOR_LESSONS: CounselorLesson[] = [
   },
   {
     slug: "the-money-talk",
-    title: "The money talk: college, trades and debt",
+    title: "The Money Talk: College, Trades and Debt",
     grades: "Grades 11-12",
     band: "decide",
     minutes: 50,
@@ -247,7 +247,7 @@ export const COUNSELOR_LESSONS: CounselorLesson[] = [
       ],
     },
     worksheet: {
-      title: "The money talk",
+      title: "The Money Talk",
       intro: "Use College vs. Trades with our state selected.",
       items: [
         { q: "My guess: who is further ahead with money at 25, and why?", lines: 2 },
@@ -267,7 +267,7 @@ export const COUNSELOR_LESSONS: CounselorLesson[] = [
   },
   {
     slug: "plan-your-next-step",
-    title: "Plan your next step",
+    title: "Plan Your Next Step",
     grades: "Grades 11-12",
     band: "decide",
     minutes: 50,
@@ -345,7 +345,7 @@ export const COUNSELOR_LESSONS: CounselorLesson[] = [
       ],
     },
     worksheet: {
-      title: "Plan your next step",
+      title: "Plan Your Next Step",
       intro: "Use our state's field guide and the Action Plan.",
       items: [
         { q: "The career I'm planning for:", lines: 1 },

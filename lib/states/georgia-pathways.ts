@@ -185,7 +185,7 @@ export type MoneyGroup = { id: string; title: string; intro: string; items: Mone
 export const GA_MONEY: MoneyGroup[] = [
   {
     id: "high-school",
-    title: "Still in high school",
+    title: "Still in High School",
     intro: "Free ways to start college-level trade training before graduation.",
     items: [
       {
@@ -216,7 +216,7 @@ export const GA_MONEY: MoneyGroup[] = [
   },
   {
     id: "tech-college",
-    title: "At a Georgia technical college",
+    title: "At a Georgia Technical College",
     intro: "For a certificate or diploma after graduation, at any age.",
     items: [
       {
@@ -235,7 +235,7 @@ export const GA_MONEY: MoneyGroup[] = [
   },
   {
     id: "free-training",
-    title: "Free training and paid apprenticeships",
+    title: "Free Training and Paid Apprenticeships",
     intro: "Mostly for graduates and adults. Several pay from day one.",
     items: [
       {

@@ -12,15 +12,15 @@ export const metadata: Metadata = {
 // /counselors/lessons: every counselor lesson plan, grouped by grade band.
 export default function CounselorLessonsPage() {
   const bands = [
-    { id: "grades-9-10", title: "Grades 9-10: explore", lessons: COUNSELOR_LESSONS.filter((l) => l.band === "explore") },
-    { id: "grades-11-12", title: "Grades 11-12: compare and act", lessons: COUNSELOR_LESSONS.filter((l) => l.band !== "explore") },
+    { id: "grades-9-10", title: "Grades 9-10: Explore", lessons: COUNSELOR_LESSONS.filter((l) => l.band === "explore") },
+    { id: "grades-11-12", title: "Grades 11-12: Compare and Act", lessons: COUNSELOR_LESSONS.filter((l) => l.band !== "explore") },
   ].filter((b) => b.lessons.length > 0);
 
   return (
     <div className="mx-auto max-w-5xl px-6 py-10">
       <CounselorLibraryHeader
         current="/counselors/lessons"
-        title="Lesson plans"
+        title="Lesson Plans"
         intro="No prep beyond a quick look. Each plan has goals, the standards it covers, minute-by-minute steps, tips, an exit ticket with a sample answer, and a printable student worksheet. Works for an advisement period, a CTE class or a career day."
       />
 
@@ -45,7 +45,7 @@ export default function CounselorLessonsPage() {
       </p>
 
       <section className="mt-12 border border-hairline bg-paper p-6">
-        <h2 className="font-display text-2xl font-bold text-ink">Pair a lesson with</h2>
+        <h2 className="font-display text-2xl font-bold text-ink">Pair a Lesson With</h2>
         <div className="mt-4 grid gap-3 sm:grid-cols-3">
           <Link href="/quizzes/find-your-career" className="group block border border-hairline bg-white p-4 hover:border-navy">
             <span className="block font-semibold text-navy group-hover:underline">The career quiz &rarr;</span>

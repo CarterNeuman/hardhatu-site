@@ -317,7 +317,7 @@ export const HAWAII: StateGuide = {
   ],
   adults: [
     {
-      title: "Hawaii registered construction apprenticeships",
+      title: "Hawaii Registered Construction Apprenticeships",
       detail: "Hawaii's Dept. of Labor and Industrial Relations registers and oversees apprenticeship programs across the trades statewide; apprentices earn wages from day one toward a state-registered credential, with no tuition debt.",
       source: HI_APPRENTICE,
     },

@@ -125,7 +125,7 @@ export default function ResourcesIndexPage() {
           <span aria-hidden="true" className="h-px w-5 bg-amber" />
           Resources
         </p>
-        <h1 className="font-display text-4xl font-bold text-ink">Everything outside the lessons</h1>
+        <h1 className="font-display text-4xl font-bold text-ink">Everything Outside the Lessons</h1>
         <p className="mt-3 max-w-2xl text-steel">
           The reference material people reach for once they already know where they're headed:
           how to talk through an interview, which certifications are worth sitting for, the

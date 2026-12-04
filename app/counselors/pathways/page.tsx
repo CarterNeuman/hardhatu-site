@@ -91,13 +91,13 @@ export default function CounselorPathwaysPage() {
     <div className="mx-auto max-w-5xl px-6 py-10">
       <CounselorLibraryHeader
         current="/counselors/pathways"
-        title="Construction pathways"
+        title="Construction Pathways"
         intro="Student in Electrical I? Find their pathway and send them the pages beside it. Then see what your state counts the pathway toward, and how to pay for what comes next."
       />
 
       <section aria-labelledby="state-pathways-h" className="mt-8">
         <h2 id="state-pathways-h" className="font-display text-3xl font-bold text-ink">
-          State pathway guides
+          State Pathway Guides
         </h2>
         <p className="mt-2 max-w-3xl leading-relaxed text-steel">
           One page per state: every construction pathway its high schools offer, what each counts toward for graduation, the jobs on the
@@ -136,7 +136,7 @@ export default function CounselorPathwaysPage() {
       {/* Pathway map */}
       <section id="pathways" aria-labelledby="pathways-h" className="mt-6 scroll-mt-24">
         <h2 id="pathways-h" className="font-display text-3xl font-bold text-ink">
-          Construction CTE pathway map
+          Construction CTE Pathway Map
         </h2>
         <p className="mt-2 max-w-3xl leading-relaxed text-steel">
           Student in Electrical I? Find their pathway and send them the pages beside it. These are the 11 pathways of a typical

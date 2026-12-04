@@ -53,12 +53,12 @@ export default async function SoftwarePage({
       {software.image && <ContentPhoto src={software.image} alt={software.title} />}
 
       <EmailGate source={`software:${software.slug}`} variant="immediate">
-      <SectionLabel>What it does</SectionLabel>
+      <SectionLabel>What It Does</SectionLabel>
       <InlineProse text={software.whatItDoes} className="mt-2 leading-relaxed text-ink" />
 
       {software.keyFeatures.length > 0 && (
         <>
-          <SectionLabel>Key features</SectionLabel>
+          <SectionLabel>Key Features</SectionLabel>
           <ul className="mt-2 list-disc space-y-1 pl-5 text-ink">
             {software.keyFeatures.map((feature) => (
               <li key={feature}>{feature}</li>
@@ -69,7 +69,7 @@ export default async function SoftwarePage({
 
       {software.commonUses.length > 0 && (
         <>
-          <SectionLabel>How it's actually used</SectionLabel>
+          <SectionLabel>How It's Actually Used</SectionLabel>
           <ul className="mt-2 list-disc space-y-1 pl-5 text-ink">
             {software.commonUses.map((use) => (
               <li key={use}>{use}</li>
@@ -120,7 +120,7 @@ export default async function SoftwarePage({
 
       {(software.pricingModel || software.website) && (
         <>
-          <SectionLabel>Good to know</SectionLabel>
+          <SectionLabel>Good to Know</SectionLabel>
           <dl className="mt-2 space-y-1 text-sm text-ink">
             {software.pricingModel && (
               <div>

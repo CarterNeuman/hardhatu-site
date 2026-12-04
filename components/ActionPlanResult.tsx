@@ -479,7 +479,7 @@ export function ActionPlanResult({
             <p className="text-[12px] font-semibold uppercase tracking-[0.16em] text-clay" style={MONO}>
               All {total} steps done
             </p>
-            <h3 className="mt-1 font-display text-2xl font-bold text-ink">You finished the whole Blueprint.</h3>
+            <h3 className="mt-1 font-display text-2xl font-bold text-ink">You Finished the Whole Blueprint.</h3>
             <p className="mt-1.5 max-w-2xl text-sm leading-relaxed text-steel">
               Keep the warm conversations going, and keep learning while you wait on callbacks.
             </p>
@@ -495,7 +495,7 @@ export function ActionPlanResult({
       <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1fr)_300px]">
         <section aria-label="Your schedule" className="min-w-0">
           <div className="flex flex-wrap items-end justify-between gap-3 border-b-2 border-ink pb-2">
-            <h3 className="font-display text-2xl font-bold text-ink">Your schedule</h3>
+            <h3 className="font-display text-2xl font-bold text-ink">Your Schedule</h3>
             <div className="flex items-center gap-3">
               <p className="text-xs text-steel">Checked steps save to your account.</p>
               {weeks.length > 1 && (
@@ -720,7 +720,7 @@ export function ActionPlanResult({
       {/* 5. Reference material */}
       <section aria-label="Reference" className="mt-10">
         <div className="border-b-2 border-ink pb-2">
-          <h3 className="font-display text-2xl font-bold text-ink">The details behind your steps</h3>
+          <h3 className="font-display text-2xl font-bold text-ink">The Details Behind Your Steps</h3>
           <p className="mt-1 text-sm text-steel">
             Pay, credentials, resume bullets, where to look, and what to say. Open what you need.
           </p>

@@ -360,7 +360,7 @@ export const NORTH_DAKOTA: StateGuide = {
       source: CAREER_BUILDERS,
     },
     {
-      title: "ND Apprenticeship resources",
+      title: "ND Apprenticeship Resources",
       detail: "North Dakota's Department of Career and Technical Education and Job Service North Dakota jointly coordinate registered apprenticeships, run as a partnership rather than through one dedicated state apprenticeship agency.",
       source: CTE_APPRENTICESHIP,
     },

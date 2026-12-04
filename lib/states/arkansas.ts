@@ -337,19 +337,19 @@ export const ARKANSAS: StateGuide = {
   ],
   highSchool: [
     {
-      title: "Youth electrical apprenticeships",
+      title: "Youth Electrical Apprenticeships",
       detail:
         "Arkansas electrical apprentices can register at 16, so a high school student hired by an electrical contractor can start logging the 8,000 on-the-job hours that lead to the journeyman exam.",
       source: YOUTH_ELECTRICAL,
     },
     {
-      title: "Certified pre-apprenticeships at career centers",
+      title: "Certified Pre-Apprenticeships at Career Centers",
       detail:
         "Through the Arkansas Certified Pre-Apprenticeship Program, career centers partner with industry. At Arkansas Tech Career Center, students can finish 80 construction credit hours with ABC Arkansas that transfer into electrical, HVAC, plumbing, ironworker and other registered apprenticeships.",
       source: { label: "Arkansas Tech University news, new pre-apprenticeship opportunity for ATCC students", url: "https://www.arkansastechnews.com/?p=93165" },
     },
     {
-      title: "College credit in high school",
+      title: "College Credit in High School",
       detail: "The ACCESS to Acceleration program replaces the Concurrent Challenge Scholarship, letting eligible students use lottery scholarship money for concurrent credit courses.",
       source: { label: "Arkansas Division of Higher Education, scholarship changes", url: "https://adhe.edu/about/scholarships" },
     },
@@ -367,12 +367,12 @@ export const ARKANSAS: StateGuide = {
       source: WORKFORCE_CHALLENGE,
     },
     {
-      title: "Construction apprenticeships",
+      title: "Construction Apprenticeships",
       detail: "ACEF in Little Rock and ABC Arkansas's Construction Trades Academy in North Little Rock run registered apprenticeships in the licensed trades while you work.",
       source: ACEF_SRC,
     },
     {
-      title: "Union electrical apprenticeships",
+      title: "Union Electrical Apprenticeships",
       detail: "IBEW training centers in Little Rock, El Dorado, Fort Smith and Jonesboro run paid electrical apprenticeships.",
       source: { label: "electrical training ALLIANCE (IBEW/NECA), find a training center", url: "https://www.electricaltrainingalliance.org/locateaTrainingCenter/Inside" },
     },

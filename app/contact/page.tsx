@@ -18,7 +18,7 @@ export default function ContactPage() {
 
       <div className="mt-10 space-y-8 leading-relaxed text-ink">
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">What to reach out about</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">What to Reach Out About</h2>
           <p className="mt-3">
             Corrections to a career, concept, or lesson page. A credential, license, or
             certification requirement that's changed. A broken link or a page that isn't

@@ -163,7 +163,7 @@ export default function CareerChangersPage() {
         <span aria-hidden="true" className="h-px w-5 bg-amber" />
         For career changers and college grads
       </p>
-      <h1 className="font-display text-4xl font-bold text-ink sm:text-5xl">Switching into construction</h1>
+      <h1 className="font-display text-4xl font-bold text-ink sm:text-5xl">Switching Into Construction</h1>
       <p className="mt-3 max-w-3xl text-lg leading-relaxed text-steel">
         Whether you&rsquo;re tired of your current job, just out of college, or left school without finishing, construction has two
         doors in: start a trade and get paid to learn it, or bring your degree and experience to the side that runs the project.
@@ -173,7 +173,7 @@ export default function CareerChangersPage() {
       {/* Matcher */}
       <section aria-labelledby="matcher" className="mt-10">
         <h2 id="matcher" className="font-display text-2xl font-bold text-ink">
-          Start from what you do now
+          Start From What You Do Now
         </h2>
         <p className="mt-2 max-w-3xl leading-relaxed text-steel">
           Pick the background closest to yours to see construction careers it carries over to.
@@ -186,7 +186,7 @@ export default function CareerChangersPage() {
       {/* Two doors */}
       <section aria-labelledby="doors" className="mt-12">
         <h2 id="doors" className="font-display text-2xl font-bold text-ink">
-          Two doors in
+          Two Doors In
         </h2>
         <div className="mt-4 grid gap-4 md:grid-cols-2">
           <div className="rounded-lg border border-hairline bg-white p-5">
@@ -219,7 +219,7 @@ export default function CareerChangersPage() {
       <section aria-labelledby="college" className="mt-12 grid gap-4 md:grid-cols-2">
         <div className="rounded-lg bg-[#FBF7EE] p-5">
           <h2 id="college" className="font-display text-xl font-bold text-ink">
-            Just out of college?
+            Just Out of College?
           </h2>
           <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-ink">
             <li>
@@ -233,7 +233,7 @@ export default function CareerChangersPage() {
           </ul>
         </div>
         <div className="rounded-lg bg-[#FBF7EE] p-5">
-          <h2 className="font-display text-xl font-bold text-ink">Left college before finishing?</h2>
+          <h2 className="font-display text-xl font-bold text-ink">Left College Before Finishing?</h2>
           <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-ink">
             <li>Your credits may count toward a technical college certificate. Ask for a transcript review before you enroll.</li>
             <li>A paid apprenticeship needs a high school diploma or GED, not a degree, and adds no new debt.</li>
@@ -246,7 +246,7 @@ export default function CareerChangersPage() {
       {/* Cost of switching */}
       <section aria-labelledby="cost" className="mt-12 rounded-lg border-2 border-ink bg-white p-6 sm:p-8">
         <h2 id="cost" className="font-display text-2xl font-bold text-ink">
-          What switching really costs
+          What Switching Really Costs
         </h2>
         <p className="mt-2 leading-relaxed text-steel">
           College vs. Trades has a career-changer mode. It compares staying in your current job with starting an apprenticeship,
@@ -268,7 +268,7 @@ export default function CareerChangersPage() {
       {/* Questions */}
       <section aria-labelledby="questions" className="mt-12">
         <h2 id="questions" className="font-display text-2xl font-bold text-ink">
-          Honest answers for adults starting over
+          Honest Answers for Adults Starting Over
         </h2>
         <dl className="mt-5 space-y-5">
           {QUESTIONS.map((w) => (
@@ -283,7 +283,7 @@ export default function CareerChangersPage() {
       {/* Paying for it */}
       <section aria-labelledby="paying" className="mt-12">
         <h2 id="paying" className="font-display text-2xl font-bold text-ink">
-          Help paying for training
+          Help Paying for Training
         </h2>
         <div className="mt-4 rounded-lg border border-hairline bg-white p-4 print:hidden">
           <CounselorStatePicker guides={GUIDES} />
@@ -345,7 +345,7 @@ export default function CareerChangersPage() {
       {/* Next steps */}
       <section aria-labelledby="next" className="mt-12 rounded-lg bg-ink p-6 text-paper sm:p-8">
         <h2 id="next" className="font-display text-2xl font-bold">
-          Your next three steps
+          Your Next Three Steps
         </h2>
         <ol className="mt-3 list-decimal space-y-2 pl-5 leading-relaxed text-paper/90">
           <li>

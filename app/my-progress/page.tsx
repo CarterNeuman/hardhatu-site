@@ -127,7 +127,7 @@ export default async function MyProgressPage() {
           Your Progress
         </p>
       </div>
-      <h1 className="mt-3 font-display text-4xl font-bold text-ink">Here&rsquo;s where you stand</h1>
+      <h1 className="mt-3 font-display text-4xl font-bold text-ink">Here&rsquo;s Where You Stand</h1>
       <p className="mt-2 text-sm leading-relaxed text-steel">
         Everything you&rsquo;ve built and finished in one place.
       </p>

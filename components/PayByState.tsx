@@ -184,7 +184,7 @@ export function PayByState({ guides = [] }: { guides?: GuideRef[] }) {
 
       {/* ---------------- Pay table ---------------- */}
       <section className="mt-12">
-        <h2 className="font-display text-3xl font-bold text-ink">What the work pays in {placeName}</h2>
+        <h2 className="font-display text-3xl font-bold text-ink">What the Work Pays in {placeName}</h2>
         <p className="mt-2 max-w-3xl text-base leading-relaxed text-steel">
           Yearly pay for full-time work, before taxes and overtime. Ages assume you start at {startAge}.
           {state && (
@@ -326,17 +326,17 @@ export function PayByState({ guides = [] }: { guides?: GuideRef[] }) {
 
       {/* ---------------- Raises vs inflation ---------------- */}
       <section className="mt-12 border border-hairline bg-paper p-5 sm:p-6">
-        <h2 className="font-display text-2xl font-bold text-ink">Raises vs. inflation, in plain English</h2>
+        <h2 className="font-display text-2xl font-bold text-ink">Raises vs. Inflation, in Plain English</h2>
         <div className="mt-4 grid gap-6 md:grid-cols-3">
           <div>
-            <h3 className="font-semibold text-ink">1. Raises for getting better</h3>
+            <h3 className="font-semibold text-ink">1. Raises for Getting Better</h3>
             <p className="mt-1 text-base leading-relaxed text-steel">
               An electrician in {placeName} starts around {usd(round100(elecStart))}. With 20 years in, it&rsquo;s
               closer to {usd(round100(elec20))}. That climb is the real raise, and it&rsquo;s what the table shows.
             </p>
           </div>
           <div>
-            <h3 className="font-semibold text-ink">2. Raises that just keep up</h3>
+            <h3 className="font-semibold text-ink">2. Raises That Just Keep Up</h3>
             <p className="mt-1 text-base leading-relaxed text-steel">
               Most people also get a yearly raise of a few percent, but prices rise too. Over the past year, pay rose
               3.1% while prices rose 3.7%, so many workers slipped a little behind. Since 1979, typical pay has beaten
@@ -344,7 +344,7 @@ export function PayByState({ guides = [] }: { guides?: GuideRef[] }) {
             </p>
           </div>
           <div>
-            <h3 className="font-semibold text-ink">3. So we use today&rsquo;s dollars</h3>
+            <h3 className="font-semibold text-ink">3. So We Use Today&rsquo;s Dollars</h3>
             <p className="mt-1 text-base leading-relaxed text-steel">
               If prices rise {inflation}% a year, that {usd(round100(elec20))} would read about{" "}
               {usd(round100(elec20Paper))} on a {thisYear + 20} paycheck, but buy the same groceries and rent. Flip to
@@ -375,7 +375,7 @@ export function PayByState({ guides = [] }: { guides?: GuideRef[] }) {
 
       {/* ---------------- Calculator ---------------- */}
       <section className="mt-12">
-        <h2 className="font-display text-3xl font-bold text-ink">Is the student loan worth it?</h2>
+        <h2 className="font-display text-3xl font-bold text-ink">Is the Student Loan Worth It?</h2>
         <p className="mt-2 max-w-3xl text-base leading-relaxed text-steel">
           Five ways to start, side by side, using {state ? `${state.name}` : "U.S."} pay
           {state?.tuition ? ` and ${state.name}’s average in-state tuition` : ""}. The line shows where you&rsquo;d stand at

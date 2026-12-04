@@ -28,13 +28,13 @@ export default function ParentHandoutPage() {
 
       <article className="rounded-lg border-2 border-ink bg-white p-8 print:rounded-none print:border-0 print:p-0 print:break-inside-auto">
         <p className="text-xs font-semibold uppercase tracking-[0.2em] text-clay">For parents and families</p>
-        <h1 className="mt-2 font-display text-4xl font-bold leading-tight text-ink">Is construction a real option for my kid?</h1>
+        <h1 className="mt-2 font-display text-4xl font-bold leading-tight text-ink">Is Construction a Real Option for My Kid?</h1>
         <p className="mt-3 text-lg leading-relaxed text-steel">
           For a lot of students, yes. Construction is short on people, many of its careers start with paid training instead of
           tuition, and it is far wider than most families expect.
         </p>
 
-        <h2 className="mt-7 font-display text-xl font-bold text-ink">Why it is worth a look</h2>
+        <h2 className="mt-7 font-display text-xl font-bold text-ink">Why It Is Worth a Look</h2>
         <ul className="mt-2 list-disc space-y-2 pl-5 leading-relaxed text-ink">
           <li>
             <strong>The work is there.</strong> Associated Builders and Contractors estimates the industry needs to hire about
@@ -54,13 +54,13 @@ export default function ParentHandoutPage() {
           </li>
         </ul>
 
-        <h2 className="mt-7 font-display text-xl font-bold text-ink">The honest part</h2>
+        <h2 className="mt-7 font-display text-xl font-bold text-ink">The Honest Part</h2>
         <p className="mt-2 leading-relaxed text-ink">
           Much of the field work is physical and outdoors, the day often starts early, and apprenticeships take years to finish. Our
           state field guides list the hard parts of each trade beside the pay, so your student can decide with eyes open.
         </p>
 
-        <h2 className="mt-7 font-display text-xl font-bold text-ink">Three things to do together</h2>
+        <h2 className="mt-7 font-display text-xl font-bold text-ink">Three Things to Do Together</h2>
         <ol className="mt-2 list-decimal space-y-2 pl-5 leading-relaxed text-ink">
           <li>
             Take the free career quiz together: <strong>breakgroundu.com/quizzes</strong>

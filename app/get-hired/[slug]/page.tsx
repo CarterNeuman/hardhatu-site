@@ -100,7 +100,7 @@ export default async function GetHiredPage({
           )}
 
           <HomeReveal as="section">
-            <SectionLabel>How hiring actually works</SectionLabel>
+            <SectionLabel>How Hiring Actually Works</SectionLabel>
             <div className="mt-2">
               <Prose text={guide.howHiringWorks} />
             </div>
@@ -111,12 +111,12 @@ export default async function GetHiredPage({
               a step, echoing the I-beam connectors on the main /get-hired
               hub diagram instead of a plain numbered list. */}
           <HomeReveal as="section">
-            <SectionLabel>The checklist</SectionLabel>
+            <SectionLabel>The Checklist</SectionLabel>
             <ChecklistLadder items={guide.checklist} />
           </HomeReveal>
 
           <HomeReveal as="section">
-            <SectionLabel>Where to actually look</SectionLabel>
+            <SectionLabel>Where to Actually Look</SectionLabel>
             <ul className="mt-2 flex flex-col gap-1.5">
               {guide.whereToLook.map((place, i) => (
                 <li key={i} className="text-sm text-ink">
@@ -128,7 +128,7 @@ export default async function GetHiredPage({
 
           {guide.credentialsToHaveReady.length > 0 && (
             <HomeReveal as="section">
-              <SectionLabel>Credentials worth having ready</SectionLabel>
+              <SectionLabel>Credentials Worth Having Ready</SectionLabel>
               {/* Rendered as badge chips, like a tag clipped to a hard hat,
                   rather than a plain bullet list -- these are discrete,
                   nameable things to go get, not a paragraph to read. */}
@@ -146,7 +146,7 @@ export default async function GetHiredPage({
           )}
 
           <HomeReveal as="section">
-            <SectionLabel>Common mistakes</SectionLabel>
+            <SectionLabel>Common Mistakes</SectionLabel>
             {/* A clay left-edge tick per item -- this site's existing
                 warning/caution color (see Callout.tsx) -- instead of a
                 plain bullet, so a page full of "don't do this" reads as
@@ -182,11 +182,11 @@ export default async function GetHiredPage({
           above stays as the quick jump; this is the full handoff once
           someone has actually read the guide. */}
       {!guide.comingSoon && <StateGuideLinks category={guide.category} />}
-      {!guide.comingSoon && <ProgramsBox id={guide.id} heading="Programs that get you in the door" />}
+      {!guide.comingSoon && <ProgramsBox id={guide.id} heading="Programs That Get You in the Door" />}
       <JobHuntRail
         category={guide.id === "gethired-general" ? undefined : guide.category}
         current="gethired"
-        heading="Next: turn this into applications"
+        heading="Next: Turn This Into Applications"
       />
 
       <RelatedLinks items={related} />

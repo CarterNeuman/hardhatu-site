@@ -64,12 +64,12 @@ export default async function CareerPage({
 
       {career.image && <ContentPhoto src={career.image} alt={career.title} />}
 
-      <SectionLabel>What is a {career.title}?</SectionLabel>
+      <SectionLabel>What Is a {career.title}?</SectionLabel>
       <InlineProse text={career.whatIs} className="mt-2 leading-relaxed text-ink" />
 
       {career.whatTheyDo.length > 0 && (
         <>
-          <SectionLabel>What they do</SectionLabel>
+          <SectionLabel>What They Do</SectionLabel>
           <ul className="mt-2 list-disc space-y-1 pl-5 text-ink">
             {career.whatTheyDo.map((item) => (
               <li key={item}>
@@ -82,7 +82,7 @@ export default async function CareerPage({
 
       {career.typicalDay.length > 0 && (
         <>
-          <SectionLabel>A typical day</SectionLabel>
+          <SectionLabel>A Typical Day</SectionLabel>
           <ul className="mt-2 space-y-1 text-ink">
             {career.typicalDay.map((slot) => (
               <li key={slot.time} className="flex gap-3">
@@ -134,7 +134,7 @@ export default async function CareerPage({
 
       {career.payTimeline && (
         <>
-          <SectionLabel>Pay expectations</SectionLabel>
+          <SectionLabel>Pay Expectations</SectionLabel>
           <PayTimeline payTimeline={career.payTimeline} isEntryRole={career.isEntryRole} />
           <Disclaimer
             lastReviewed={career.payTimeline.asOf}
@@ -216,7 +216,7 @@ export default async function CareerPage({
 
       {career.progression.length > 0 && (
         <>
-          <SectionLabel>Career progression</SectionLabel>
+          <SectionLabel>Career Progression</SectionLabel>
           <ol className="mt-2 space-y-1 text-ink">
             {career.progression.map((step, i) => (
               <li key={step} className="flex gap-2">
@@ -232,7 +232,7 @@ export default async function CareerPage({
 
       {career.hirerTypes.length > 0 && (
         <>
-          <SectionLabel>Who hires for this role</SectionLabel>
+          <SectionLabel>Who Hires for This Role</SectionLabel>
           <div className="mt-2 flex flex-wrap gap-1.5">
             {career.hirerTypes.map((hirer) => (
               <Tag key={hirer}>{hirer}</Tag>

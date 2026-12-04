@@ -3,7 +3,7 @@ import { SignIn } from "@clerk/nextjs";
 import { AuthShell, clerkAppearance } from "@/components/AuthShell";
 
 export const metadata: Metadata = {
-  title: "Sign in",
+  title: "Sign In",
   description: "Sign in to save your lesson progress and Action Plan across devices.",
   robots: { index: false, follow: true },
 };

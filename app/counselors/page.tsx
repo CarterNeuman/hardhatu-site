@@ -23,7 +23,7 @@ export default function CounselorsPage() {
     <div className="mx-auto max-w-5xl px-6 py-10">
       <CounselorLibraryHeader
         current="/counselors"
-        title="The counselor library"
+        title="The Counselor Library"
         intro="You have hundreds of students and not enough hours to learn 25 trades. We did that part. Everything here is free, researched from official sources, and ready to use in your office or classroom tomorrow."
       />
 
@@ -34,7 +34,7 @@ export default function CounselorsPage() {
       {/* Start here */}
       <section aria-labelledby="start-here" className="mt-10">
         <h2 id="start-here" className="font-display text-3xl font-bold text-ink">
-          Start here
+          Start Here
         </h2>
         <ol className="mt-4 grid gap-4 sm:grid-cols-3">
           {[
@@ -94,7 +94,7 @@ export default function CounselorsPage() {
         <span id="session" aria-hidden="true" />
         <ShelfHeading
           id="lessons-h"
-          title="Lesson plans"
+          title="Lesson Plans"
           blurb="No prep beyond a quick look: goals, standards, minute-by-minute steps, an exit ticket and a printable worksheet."
           href="/counselors/lessons"
           linkLabel={`All ${COUNSELOR_LESSONS.length} lesson plans`}
@@ -161,7 +161,7 @@ export default function CounselorsPage() {
       {/* Why trust it */}
       <section aria-labelledby="trust-h" className="mt-14 rounded-lg border-2 border-ink bg-white p-6 sm:p-8">
         <h2 id="trust-h" className="font-display text-2xl font-bold text-ink">
-          Why you can hand this to any student
+          Why You Can Hand This to Any Student
         </h2>
         <ul className="mt-4 grid gap-5 sm:grid-cols-2">
           <li>
@@ -200,7 +200,7 @@ export default function CounselorsPage() {
       {/* School link */}
       <section id="school-link" aria-labelledby="school-link-h" className="mt-14 scroll-mt-24 print:hidden">
         <h2 id="school-link-h" className="font-display text-3xl font-bold text-ink">
-          Get your school&rsquo;s own link
+          Get Your School&rsquo;s Own Link
         </h2>
         <p className="mt-2 max-w-3xl leading-relaxed text-steel">
           Share this link instead of the plain address and visits from your school are counted separately. Email us any time and we will

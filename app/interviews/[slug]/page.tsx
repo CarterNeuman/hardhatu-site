@@ -53,7 +53,7 @@ export default async function InterviewPage({
         </div>
       )}
 
-      <SectionLabel>Questions to expect</SectionLabel>
+      <SectionLabel>Questions to Expect</SectionLabel>
       <div className="mt-2 flex flex-col gap-6">
         {interview.questions.map((q, i) => (
           <div key={i} className="border-l-2 border-hairline pl-4">
@@ -78,7 +78,7 @@ export default async function InterviewPage({
         category={interview.category}
         careerId={interview.careerId}
         current="interview"
-        heading="The rest of your job-hunt toolkit"
+        heading="The Rest of Your Job-Hunt Toolkit"
       />
 
       <RelatedLinks items={related} />

@@ -307,7 +307,7 @@ export const MONTANA: StateGuide = {
   ],
   highSchool: [
     {
-      title: "One-Two-Free dual enrollment",
+      title: "One-Two-Free Dual Enrollment",
       detail: "Montana high school juniors and seniors can take their first two dual-enrollment college courses, up to six credits, completely free through the Montana University System; students who use up those free credits pay half price afterward, and students with financial need can apply for a hardship scholarship to cover the rest.",
       source: MT_ONE_TWO_FREE,
     },

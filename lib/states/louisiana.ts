@@ -319,7 +319,7 @@ export const LOUISIANA: StateGuide = {
   ],
   highSchool: [
     {
-      title: "Jump Start construction pathways",
+      title: "Jump Start Construction Pathways",
       detail:
         "Jump Start is Louisiana's high school career program, where students earn industry credentials alongside a diploma. Jump Start graduates who earn a credential and plan to enroll full-time in an LCTCS construction program or ABC training can apply for a $1,000 Jump Start Construction Connect Scholars award (the application deadline moves year to year, typically in the spring).",
       source: JUMP_START,
@@ -333,12 +333,12 @@ export const LOUISIANA: StateGuide = {
       source: MJ_FOSTER,
     },
     {
-      title: "ABC training centers",
+      title: "ABC Training Centers",
       detail: "ABC Pelican (Baton Rouge and Westlake, near Lake Charles) and ABC New Orleans/Bayou (St. Rose) run craft training and registered apprenticeships. ABC Pelican says it has trained more than 30,000 people.",
       source: { label: "ABC Pelican craft training", url: "https://www.abctraining.org/" },
     },
     {
-      title: "Union electrical apprenticeships",
+      title: "Union Electrical Apprenticeships",
       detail: "IBEW training centers in New Orleans, Baton Rouge, Shreveport, Monroe and Lake Charles run paid electrical apprenticeships.",
       source: { label: "electrical training ALLIANCE (IBEW/NECA), find a training center", url: "https://www.electricaltrainingalliance.org/locateaTrainingCenter/Inside" },
     },

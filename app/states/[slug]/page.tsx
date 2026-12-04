@@ -176,7 +176,7 @@ export default async function StateGuidePage({ params }: { params: Promise<{ slu
             </div>
             <span className="rounded-sm bg-[#F2C200] px-2.5 py-1 text-xs font-bold uppercase tracking-wide text-ink">Updated {updated}</span>
           </div>
-          <h1 className="mt-6 font-display text-4xl font-bold leading-tight sm:text-5xl">Construction careers in {g.name}</h1>
+          <h1 className="mt-6 font-display text-4xl font-bold leading-tight sm:text-5xl">Construction Careers in {g.name}</h1>
           <p className="mt-3 max-w-3xl text-lg leading-relaxed text-white/90">{g.intro}</p>
           <div className="mt-6 flex flex-wrap gap-3 print:hidden">
             <StateGuidePrintMenu trades={trades.map((t) => ({ slug: t.slug, name: t.name }))} />
@@ -223,7 +223,7 @@ export default async function StateGuidePage({ params }: { params: Promise<{ slu
 
       {/* The short version */}
       <section id="short-version" data-guide-section className="mt-10 scroll-mt-24 border-l-4 border-[#F2C200] bg-amber-soft/40 px-5 py-5 sm:px-6">
-        <h2 className="font-display text-2xl font-bold text-ink">The short version</h2>
+        <h2 className="font-display text-2xl font-bold text-ink">The Short Version</h2>
         <p className="mt-1 text-sm text-steel">What&rsquo;s worth telling a student about the trades in {g.name}.</p>
         <ol className="mt-4 list-decimal space-y-2 pl-5 text-base leading-relaxed text-ink marker:font-bold marker:text-[#1B5E3B]">
           {g.quickTakeaways.map((t) => (
@@ -235,7 +235,7 @@ export default async function StateGuidePage({ params }: { params: Promise<{ slu
       {/* Trades */}
       <section id="trades" className="mt-12 scroll-mt-24">
         <div data-guide-section>
-          <h2 className="font-display text-3xl font-bold text-ink">The {g.trades.length} trades</h2>
+          <h2 className="font-display text-3xl font-bold text-ink">The {g.trades.length} Trades</h2>
           <p className="mt-2 max-w-3xl text-base leading-relaxed text-steel">
             Every Field &amp; Trades career on BreakGroundU, starting with the eight that employ the most people in {g.name}. Pick one to see its pay ladder, the honest hard parts, the
             route to a license and real local ways in. Every trade has its own link and print button, so you can send a student just the one
@@ -249,7 +249,7 @@ export default async function StateGuidePage({ params }: { params: Promise<{ slu
 
       {/* Pay table */}
       <section id="pay" data-guide-section className="mt-14 scroll-mt-24 print:break-before-page">
-        <h2 className="font-display text-3xl font-bold text-ink">Pay side by side</h2>
+        <h2 className="font-display text-3xl font-bold text-ink">Pay Side by Side</h2>
         <p className="mt-2 max-w-3xl text-base leading-relaxed text-steel">
           Yearly pay for full-time work in {g.name}, before taxes and overtime. Prices in {g.name} run{" "}
           {Math.abs(rpp - 100) < 0.5 ? "about even with" : `${Math.abs(rpp - 100).toFixed(1)}% ${rpp > 100 ? "above" : "below"}`} the
@@ -333,7 +333,7 @@ export default async function StateGuidePage({ params }: { params: Promise<{ slu
 
       {/* Licensing */}
       <section id="licensing" data-guide-section className="mt-14 scroll-mt-24">
-        <h2 className="font-display text-3xl font-bold text-ink">How licensing works in {g.name}</h2>
+        <h2 className="font-display text-3xl font-bold text-ink">How Licensing Works in {g.name}</h2>
         <p className="mt-2 max-w-3xl text-base leading-relaxed text-steel">{g.licensingOverview}</p>
         <div className="mt-5 overflow-x-auto border border-hairline bg-white">
           <table className="w-full min-w-[640px] border-collapse text-sm">
@@ -397,7 +397,7 @@ export default async function StateGuidePage({ params }: { params: Promise<{ slu
             <span className="-rotate-[45deg] font-display text-lg font-bold text-ink">!</span>
           </span>
           <div>
-            <h2 className="font-display text-2xl font-bold text-ink">Safety, honestly</h2>
+            <h2 className="font-display text-2xl font-bold text-ink">Safety, Honestly</h2>
             <p className="mt-2 max-w-3xl text-base leading-relaxed text-ink">{g.safety.note}</p>
             <p className="mt-2 text-xs text-steel">
               Source:{" "}
@@ -411,11 +411,11 @@ export default async function StateGuidePage({ params }: { params: Promise<{ slu
 
       {/* Own business */}
       <section id="own-business" data-guide-section className="mt-14 scroll-mt-24">
-        <h2 className="font-display text-3xl font-bold text-ink">Starting your own business</h2>
+        <h2 className="font-display text-3xl font-bold text-ink">Starting Your Own Business</h2>
         <p className="mt-2 max-w-3xl text-base leading-relaxed text-steel">{g.business.lead}</p>
         <div className="mt-5 grid gap-4 md:grid-cols-2">
           <div className="border border-hairline border-t-4 border-t-[#1B5E3B] bg-white p-5">
-            <h3 className="font-semibold text-ink">The upside</h3>
+            <h3 className="font-semibold text-ink">The Upside</h3>
             <ul className="mt-2 list-disc space-y-1.5 pl-5 text-base leading-relaxed text-ink marker:text-[#1B5E3B]">
               {g.business.upside.map((u) => (
                 <li key={u}>{u}</li>
@@ -423,7 +423,7 @@ export default async function StateGuidePage({ params }: { params: Promise<{ slu
             </ul>
           </div>
           <div className="border border-hairline border-t-4 border-t-clay bg-white p-5">
-            <h3 className="font-semibold text-ink">The risk</h3>
+            <h3 className="font-semibold text-ink">The Risk</h3>
             <ul className="mt-2 list-disc space-y-1.5 pl-5 text-base leading-relaxed text-ink marker:text-clay">
               {g.business.risks.map((r) => (
                 <li key={r}>{r}</li>
@@ -450,7 +450,7 @@ export default async function StateGuidePage({ params }: { params: Promise<{ slu
 
       {/* High school */}
       <section id="high-school" data-guide-section className="mt-14 scroll-mt-24">
-        <h2 className="font-display text-3xl font-bold text-ink">For high school students</h2>
+        <h2 className="font-display text-3xl font-bold text-ink">For High School Students</h2>
         <p className="mt-2 max-w-3xl text-base leading-relaxed text-steel">
           What {g.name} already offers students before graduation. Most of it is free, and much of it counts toward a diploma.
         </p>
@@ -473,7 +473,7 @@ export default async function StateGuidePage({ params }: { params: Promise<{ slu
 
       {/* Adults */}
       <section id="adults" data-guide-section className="mt-14 scroll-mt-24">
-        <h2 className="font-display text-3xl font-bold text-ink">For adults and career changers</h2>
+        <h2 className="font-display text-3xl font-bold text-ink">For Adults and Career Changers</h2>
         <p className="mt-2 max-w-3xl text-base leading-relaxed text-steel">
           It&rsquo;s never too late to start. These options are open to adults in {g.name}, and several cost nothing.
         </p>
@@ -482,7 +482,7 @@ export default async function StateGuidePage({ params }: { params: Promise<{ slu
 
       {/* Next steps */}
       <section className="mt-14 border border-hairline bg-paper p-6 print:hidden">
-        <h2 className="font-display text-2xl font-bold text-ink">Next steps</h2>
+        <h2 className="font-display text-2xl font-bold text-ink">Next Steps</h2>
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           <NextStep href="/quizzes/find-your-career" title="Take the career quiz" body="Find which of these trades fits." />
           <NextStep href="/action-plan" title="Build a Blueprint" body="A day-by-day plan to get started." />
@@ -493,7 +493,7 @@ export default async function StateGuidePage({ params }: { params: Promise<{ slu
 
       {/* Sources */}
       <section id="sources" data-guide-section className="mt-14 scroll-mt-24 border-t border-hairline pt-6">
-        <h2 className="text-xs font-semibold uppercase tracking-wide text-steel">Sources (updated {updated})</h2>
+        <h2 className="text-xs font-semibold uppercase tracking-wide text-steel">Sources (Updated {updated})</h2>
         <ul className="mt-3 space-y-1.5 text-sm leading-relaxed text-steel">
           {g.sources.map((s) => (
             <li key={s.url + s.label}>

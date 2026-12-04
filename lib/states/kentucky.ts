@@ -371,7 +371,7 @@ export const KENTUCKY: StateGuide = {
       source: K4C,
     },
     {
-      title: "Dual-credit construction trades",
+      title: "Dual-Credit Construction Trades",
       detail: "KCTCS runs a dual-credit Construction Trades pathway, letting high schoolers earn college credit toward programs like Welding Technology before graduating.",
       source: { label: "KCTCS, dual credit Construction Trades pathway", url: "https://kctcs.edu/dual-credit/pathways/construction-trades.aspx" },
     },
@@ -384,7 +384,7 @@ export const KENTUCKY: StateGuide = {
       source: WORK_READY,
     },
     {
-      title: "Construction apprenticeships",
+      title: "Construction Apprenticeships",
       detail: "IBEW, UA, Ironworkers, Sheet Metal, Bricklayers and Carpenters locals run paid, registered apprenticeships out of Louisville, with others reaching Paducah, Hebron and western Kentucky.",
       source: BCTC_KY,
     },

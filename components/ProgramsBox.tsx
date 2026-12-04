@@ -17,7 +17,7 @@ export function ProgramsBox({ id, heading }: { id: string; heading?: string }) {
 
   return (
     <section className="print:hidden">
-      <SectionLabel>{heading ?? "Where to train"}</SectionLabel>
+      <SectionLabel>{heading ?? "Where to Train"}</SectionLabel>
       <p className="mt-2 text-sm text-steel">
         Real apprenticeships, trade schools, and certificate programs connected to this page.
       </p>

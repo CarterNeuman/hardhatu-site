@@ -76,7 +76,7 @@ export default async function GeorgiaPathwaysPage({ params }: { params: Promise<
               <span className="rounded-sm bg-[#F2C200] px-2.5 py-1 text-xs font-bold uppercase tracking-wide text-ink">Checked {checked}</span>
             </div>
             <h1 className="mt-6 font-display text-4xl font-bold leading-tight sm:text-5xl">
-              Georgia construction pathways: where they lead and how to pay
+              Georgia Construction Pathways: Where They Lead and How to Pay
             </h1>
             <p className="mt-3 max-w-3xl text-lg leading-relaxed text-white/90">
               Every construction pathway Georgia high schools offer, what it can count toward for graduation, the jobs it leads to, and the
@@ -114,7 +114,7 @@ export default async function GeorgiaPathwaysPage({ params }: { params: Promise<
         </nav>
 
         <section id="pathways" className="mt-12 scroll-mt-24">
-          <h2 className="font-display text-3xl font-bold text-ink">Find a pathway</h2>
+          <h2 className="font-display text-3xl font-bold text-ink">Find a Pathway</h2>
           <p className="mt-2 max-w-3xl text-base leading-relaxed text-steel">
             Each pathway is three courses. Most start with Industry Fundamentals and Occupational Safety. 4th-math credit applies only to
             students going on to a Georgia technical college, and only when all three courses are passed.
@@ -125,7 +125,7 @@ export default async function GeorgiaPathwaysPage({ params }: { params: Promise<
         </section>
 
         <section id="paying" className="mt-14 scroll-mt-24 print:break-before-page">
-          <h2 className="font-display text-3xl font-bold text-ink">How to pay for training in Georgia</h2>
+          <h2 className="font-display text-3xl font-bold text-ink">How to Pay for Training in Georgia</h2>
           <p className="mt-2 max-w-3xl text-base leading-relaxed text-steel">
             Most construction training in Georgia can be free or close to it. Grouped by where the student is now.
           </p>
@@ -152,7 +152,7 @@ export default async function GeorgiaPathwaysPage({ params }: { params: Promise<
 
         {dates.length > 0 && (
           <section id="dates" className="mt-14 scroll-mt-24 rounded-lg bg-ink p-6 text-paper print:break-inside-avoid sm:p-8">
-            <h2 className="font-display text-3xl font-bold">Upcoming dates for the counseling calendar</h2>
+            <h2 className="font-display text-3xl font-bold">Upcoming Dates for the Counseling Calendar</h2>
             <ul className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {dates.map((d) => (
                 <li key={d.start + d.what} className="border-t-[3px] border-[#F2C200] pt-2">
@@ -169,7 +169,7 @@ export default async function GeorgiaPathwaysPage({ params }: { params: Promise<
         )}
 
         <section className="mt-14 border border-hairline bg-paper p-6 print:hidden">
-          <h2 className="font-display text-2xl font-bold text-ink">More for Georgia counselors</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">More for Georgia Counselors</h2>
           <div className="mt-4 grid gap-3 sm:grid-cols-3">
             <NextStep href="/states/georgia" title="Georgia field guide" body="Pay, licensing and ways in for 25 trades." />
             <NextStep href="/counselors" title="For Counselors" body="Lessons, printables and the pathway map." />
@@ -178,7 +178,7 @@ export default async function GeorgiaPathwaysPage({ params }: { params: Promise<
         </section>
 
         <section id="sources" className="mt-14 scroll-mt-24 border-t border-hairline pt-6">
-          <h2 className="text-xs font-semibold uppercase tracking-wide text-steel">Sources (checked {checked})</h2>
+          <h2 className="text-xs font-semibold uppercase tracking-wide text-steel">Sources (Checked {checked})</h2>
           <ul className="mt-3 space-y-1.5 text-sm leading-relaxed text-steel">
             {GA_PATHWAY_SOURCES.map((s) => (
               <li key={s.url}>

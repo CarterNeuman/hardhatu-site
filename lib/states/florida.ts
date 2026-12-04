@@ -1163,7 +1163,7 @@ export const FLORIDA: StateGuide = {
   ],
   highSchool: [
     {
-      title: "Free college courses through career dual enrollment",
+      title: "Free College Courses Through Career Dual Enrollment",
       detail:
         "Florida high school students can take career certificate courses at technical colleges and state colleges while still in high school. Public school students pay no tuition, registration or lab fees, and get their course materials free. Career certificate courses typically require a 2.0 unweighted GPA.",
       source: { label: "Fla. Stat. 1007.271, dual enrollment programs", url: "https://www.flsenate.gov/Laws/Statutes/2025/1007.271" },
@@ -1181,7 +1181,7 @@ export const FLORIDA: StateGuide = {
       source: { label: "Florida Lottery, Bright Futures requirements", url: "https://floridalottery.com/education/bright-futures" },
     },
     {
-      title: "Registered preapprenticeships",
+      title: "Registered Preapprenticeships",
       detail:
         "Florida registers preapprenticeship programs, some of them run with school districts, that lead into a paid apprenticeship. Registered preapprenticeship programs grew 112% over six years.",
       source: {
@@ -1192,13 +1192,13 @@ export const FLORIDA: StateGuide = {
   ],
   adults: [
     {
-      title: "Registered apprenticeships",
+      title: "Registered Apprenticeships",
       detail:
         "The Florida Department of Education registers apprenticeships in the state. Florida had 344 active apprenticeship programs in the 2024-25 report, and construction trades make up most current apprenticeships.",
       source: FL_APPRENTICESHIP,
     },
     {
-      title: "Technical colleges and state colleges",
+      title: "Technical Colleges and State Colleges",
       detail:
         "Career certificate programs in trades like electrical, HVAC, plumbing and welding run at school district technical colleges and Florida College System campuses. Programs and costs differ by campus.",
       source: { label: "Florida Department of Education, Career and Adult Education", url: "https://www.fldoe.org/academics/career-adult-edu/" },

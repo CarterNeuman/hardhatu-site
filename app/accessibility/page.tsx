@@ -19,7 +19,7 @@ export default function AccessibilityPage() {
 
       <div className="mt-8 space-y-8 leading-relaxed text-ink">
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Our commitment</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Our Commitment</h2>
           <p className="mt-3">
             BreakGroundU should work for everyone who wants to learn about construction careers,
             including people who use screen readers, keyboards, magnification or other assistive
@@ -29,7 +29,7 @@ export default function AccessibilityPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">What we do</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">What We Do</h2>
           <ul className="mt-3 list-disc space-y-2 pl-5">
             <li>Every page can be used with a keyboard alone, starting with a &ldquo;Skip to main content&rdquo; link.</li>
             <li>Text colors are checked against their backgrounds to meet WCAG contrast ratios.</li>
@@ -41,7 +41,7 @@ export default function AccessibilityPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Known limitations</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Known Limitations</h2>
           <p className="mt-3">
             Some content comes from other services, such as embedded YouTube videos and the sign-in
             window, and their accessibility depends partly on those providers. If something there
@@ -50,7 +50,7 @@ export default function AccessibilityPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Report a problem</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Report a Problem</h2>
           <p className="mt-3">
             If any part of BreakGroundU is hard to use, email{" "}
             <a href={`mailto:${CONTACT_EMAIL}`} className={linkClass}>

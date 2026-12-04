@@ -1278,7 +1278,7 @@ export const GEORGIA: StateGuide = {
   ],
   highSchool: [
     {
-      title: "Construction pathways in high school",
+      title: "Construction Pathways in High School",
       detail:
         "Georgia's CTAE program offers construction pathways such as carpentry, electrical, masonry and plumbing, plus welding, sheet metal and HVACR. In March 2026 the state reorganized its 150-plus pathways into 14 career clusters, with Construction as its own cluster.",
       source: {
@@ -1287,19 +1287,19 @@ export const GEORGIA: StateGuide = {
       },
     },
     {
-      title: "Carpentry can count as Geometry",
+      title: "Carpentry Can Count as Geometry",
       detail:
         "Starting with the 2025-26 school year, students who complete and pass every course in the Carpentry pathway fulfill the Geometry graduation requirement. The state says this meets admission requirements for Georgia's technical colleges (TCSG).",
       source: { label: "Georgia Department of Education, superintendents' update on Construction for Geometry (July 16, 2025)", url: "https://georgiainsights.gadoe.org/?p=3375" },
     },
     {
-      title: "Trade courses can count as math credit",
+      title: "Trade Courses Can Count as Math Credit",
       detail:
         "Through CTAE+, completing the Architectural Drawing and Design, Electrical, HVACR, HVACR Electrical, Sheet Metal or Welding pathway can satisfy the fourth math requirement for graduation. This option is only for students going on to one of Georgia's technical colleges (TCSG).",
       source: { label: "Georgia Department of Education, CTAE+ construction pathways for 4th-math credit (release, via Valdosta Today)", url: "https://valdostatoday.com/?p=144068" },
     },
     {
-      title: "Free college courses through Dual Enrollment",
+      title: "Free College Courses Through Dual Enrollment",
       detail:
         "Georgia pays tuition, mandatory fees and books for eligible high school students taking approved college courses, up to 30 semester hours. Students apply through GAfutures, and starting summer 2026 they must meet U.S. citizenship and Georgia residency rules.",
       source: {
@@ -1308,7 +1308,7 @@ export const GEORGIA: StateGuide = {
       },
     },
     {
-      title: "Trade students can save their Dual Enrollment hours",
+      title: "Trade Students Can Save Their Dual Enrollment Hours",
       detail:
         "Public high school students in CTAE courses within an eligible HOPE Career Grant program at a technical college can use HOPE Grant and Career Grant money before reaching the 30-hour cap.",
       source: {
@@ -1317,7 +1317,7 @@ export const GEORGIA: StateGuide = {
       },
     },
     {
-      title: "Industry-backed school programs and competitions",
+      title: "Industry-Backed School Programs and Competitions",
       detail:
         "Construction Ready (formerly the Construction Education Foundation of Georgia) supports 233 high school construction programs, 81 of them industry-certified, and hosts the annual CareerEXPO with the SkillsUSA state championships in Atlanta.",
       source: {
@@ -1334,13 +1334,13 @@ export const GEORGIA: StateGuide = {
       source: { label: "Technical College System of Georgia, free tuition", url: "https://www.tcsg.edu/free-tuition/" },
     },
     {
-      title: "Free boot camp with job placement",
+      title: "Free Boot Camp With Job Placement",
       detail:
         "Construction Ready's four-week program is free to eligible Georgia residents and ends with credentials and introductions to hiring contractors.",
       source: { label: "Construction Ready", url: "https://constructionready.org/" },
     },
     {
-      title: "Registered apprenticeships",
+      title: "Registered Apprenticeships",
       detail:
         "Georgia apprenticeships are registered with the U.S. Department of Labor. Apprentice Georgia, part of TCSG, is the state's apprenticeship office, and all 22 technical colleges sponsor registered programs.",
       source: { label: "Apprentice Georgia (TCSG)", url: "https://www.tcsg.edu/apprentice/" },

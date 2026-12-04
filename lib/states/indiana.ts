@@ -313,7 +313,7 @@ export const INDIANA: StateGuide = {
   ],
   highSchool: [
     {
-      title: "Dual credit and CTE pathways",
+      title: "Dual Credit and CTE Pathways",
       detail: "Indiana school corporations run construction-trades CTE programs with Ivy Tech dual-credit arrangements; check with a local career center for the programs available nearby.",
       source: { label: "Indiana Commission for Higher Education, CTE dual-credit guidance", url: "https://www.in.gov/che/cte/" },
     },

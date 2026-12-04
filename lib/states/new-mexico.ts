@@ -363,18 +363,18 @@ export const NEW_MEXICO: StateGuide = {
   ],
   highSchool: [
     {
-      title: "Free dual credit",
+      title: "Free Dual Credit",
       detail:
         "New Mexico's public colleges waive tuition and general fees for dual credit, and the high school provides textbooks. Career and technical courses count when they apply to a college certificate or degree. Special course fees may still apply.",
       source: DUAL_CREDIT,
     },
     {
-      title: "Dual credit is common",
+      title: "Dual Credit Is Common",
       detail: "20,121 New Mexico students took 53,017 dual credit courses in the 2024-25 school year.",
       source: DUAL_CREDIT_REPORT,
     },
     {
-      title: "Youth apprenticeships",
+      title: "Youth Apprenticeships",
       detail: "New Mexico apprenticeships start at age 16, and the state's first youth apprenticeship program is open to ages 16 to 24.",
       source: YOUTH_APPRENTICESHIP,
     },
@@ -387,12 +387,12 @@ export const NEW_MEXICO: StateGuide = {
       source: OPPORTUNITY,
     },
     {
-      title: "Paid pre-apprenticeships",
+      title: "Paid Pre-Apprenticeships",
       detail: "The state Department of Workforce Solutions pays pre-apprentices' wages for up to 10 weeks, and New Mexico had about 2,550 registered apprentices in late 2024.",
       source: DWS_PRESENTATION,
     },
     {
-      title: "Workforce Connection tuition help",
+      title: "Workforce Connection Tuition Help",
       detail: "Eligible adults can get help paying for training through New Mexico Workforce Connection centers; CNM lists up to $9,000 in tuition assistance.",
       source: CNM_WIOA,
     },

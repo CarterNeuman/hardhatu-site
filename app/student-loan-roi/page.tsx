@@ -20,7 +20,7 @@ export default function StudentLoanRoiPage() {
         <span aria-hidden="true" className="h-px w-5 bg-amber" />
         College vs. Trades
       </p>
-      <h1 className="font-display text-4xl font-bold text-ink sm:text-5xl">College or the trades? Run the numbers.</h1>
+      <h1 className="font-display text-4xl font-bold text-ink sm:text-5xl">College or the Trades? Run the Numbers.</h1>
       <p className="mt-3 max-w-3xl text-lg leading-relaxed text-steel">
         Pick your state and the age you&rsquo;d start. See what 21 trades pay at the start and 5, 10 and 20 years in,
         next to common college jobs. Then see who comes out ahead once student loans are counted.
@@ -35,7 +35,7 @@ export default function StudentLoanRoiPage() {
 
       <section className="mt-12 grid gap-10 md:grid-cols-2">
         <div>
-          <h2 className="font-display text-2xl font-bold text-ink">How each path is figured</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">How Each Path Is Figured</h2>
           <dl className="mt-4 space-y-4 text-base leading-relaxed">
             <div>
               <dt className="font-semibold text-ink">Pay by experience</dt>
@@ -88,7 +88,7 @@ export default function StudentLoanRoiPage() {
         </div>
 
         <div>
-          <h2 className="font-display text-2xl font-bold text-ink">What this doesn&rsquo;t show</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">What This Doesn&rsquo;t Show</h2>
           <ul className="mt-4 list-disc space-y-2.5 pl-5 text-base leading-relaxed text-steel">
             <li>
               <span className="text-ink">These are averages for a whole state.</span> Pay in a big city can run well
@@ -121,7 +121,7 @@ export default function StudentLoanRoiPage() {
       </section>
 
       <section className="mt-12 border border-hairline bg-paper p-6">
-        <h2 className="font-display text-2xl font-bold text-ink">Next steps</h2>
+        <h2 className="font-display text-2xl font-bold text-ink">Next Steps</h2>
         <p className="mt-2 max-w-2xl text-base text-steel">
           Numbers help, but the best path is the one you&rsquo;ll stick with. Find out what fits, then find out where to
           start.

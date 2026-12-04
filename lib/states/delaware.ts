@@ -373,7 +373,7 @@ export const DELAWARE: StateGuide = {
   ],
   highSchool: [
     {
-      title: "Delaware vocational-technical high schools",
+      title: "Delaware Vocational-Technical High Schools",
       detail: "Six vocational-technical high schools (Delcastle, POLYTECH, Sussex Tech, Hodgson Vo-Tech, St. Georges Technical, and Howard High School of Technology) run Board-approved electrician apprenticeship tracks, though completing one doesn't by itself qualify a graduate for certificate-based journeyperson licensure without further DOL or IBEW sponsorship.",
       source: DE_ELECTRICIAN,
     },

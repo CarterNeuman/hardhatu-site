@@ -18,7 +18,7 @@ export default function AboutPage() {
 
       <div className="mt-10 space-y-8 leading-relaxed text-ink">
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Why this exists</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Why This Exists</h2>
           <p className="mt-3">
             Construction offers real, well-paying careers that don't require a four-year
             degree, but the industry is hard to see from the outside. A high schooler
@@ -30,7 +30,7 @@ export default function AboutPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">How to use it</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">How to Use It</h2>
           <p className="mt-3">
             The site is built Wikipedia-style: every career, concept, lesson, and exam guide
             links to the others, so you can start anywhere and follow what's actually
@@ -41,7 +41,7 @@ export default function AboutPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Always free</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Always Free</h2>
           <p className="mt-3">
             BreakGroundU is an independent, still-growing project, and everything on it is free
             to use: careers, concepts, lessons, interview and certification prep, state guides,
@@ -53,7 +53,7 @@ export default function AboutPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Who built this</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Who Built This</h2>
           <div className="mt-5 flex flex-col gap-5 sm:flex-row sm:items-start">
             <div className="flex shrink-0 flex-col items-center text-center sm:w-32">
               <Image
@@ -96,7 +96,7 @@ export default function AboutPage() {
         </section>
 
         <section>
-          <h2 className="font-display text-2xl font-bold text-ink">Spot something wrong?</h2>
+          <h2 className="font-display text-2xl font-bold text-ink">Spot Something Wrong?</h2>
           <p className="mt-3">
             Licensing rules, certifications, and industry practices change, and this site
             covers a lot of ground. If something looks outdated or incorrect, reach out on

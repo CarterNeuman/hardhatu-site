@@ -209,7 +209,7 @@ export function TradeExplorer({ trades, stateName }: { trades: TradeView[]; stat
                   {t.overtime}
                 </p>
 
-                <h4 className="mt-6 text-xs font-semibold uppercase tracking-wide text-steel">Jobs outlook</h4>
+                <h4 className="mt-6 text-xs font-semibold uppercase tracking-wide text-steel">Jobs Outlook</h4>
                 {t.outlook ? (
                   <dl className="mt-2 grid grid-cols-3 gap-3 text-center">
                     <Stat label="Jobs in 2024" value={t.outlook.base.toLocaleString("en-US")} />
@@ -227,7 +227,7 @@ export function TradeExplorer({ trades, stateName }: { trades: TradeView[]; stat
                 )}
 
                 <div className="mt-6 border border-l-4 border-clay/40 border-l-clay bg-[#8A4A31]/5 px-4 py-3">
-                  <h4 className="text-sm font-semibold text-ink">The hard parts</h4>
+                  <h4 className="text-sm font-semibold text-ink">The Hard Parts</h4>
                   <ul className="mt-1.5 list-disc space-y-1 pl-5 text-sm leading-snug text-ink marker:text-clay">
                     {t.hardParts.map((h) => (
                       <li key={h}>{h}</li>
@@ -241,7 +241,7 @@ export function TradeExplorer({ trades, stateName }: { trades: TradeView[]; stat
 
               {/* License route + owning a business */}
               <div>
-                <h4 className="text-xs font-semibold uppercase tracking-wide text-steel">The route to a license</h4>
+                <h4 className="text-xs font-semibold uppercase tracking-wide text-steel">The Route to a License</h4>
                 <p className="mt-2 text-base leading-relaxed text-ink">{t.licenseSummary}</p>
                 <ol className="relative mt-4 space-y-4 pl-10">
                   <span aria-hidden="true" className="absolute bottom-2 left-[15px] top-2 w-1 rounded bg-ink/80" />
@@ -282,7 +282,7 @@ export function TradeExplorer({ trades, stateName }: { trades: TradeView[]; stat
 
             {/* Ways in */}
             <div className="border-t border-hairline px-5 py-6 sm:px-6">
-              <h4 className="text-xs font-semibold uppercase tracking-wide text-steel">Ways in, in {stateName}</h4>
+              <h4 className="text-xs font-semibold uppercase tracking-wide text-steel">Ways In, in {stateName}</h4>
               <ul className="mt-3 grid gap-3 md:grid-cols-2">
                 {t.training.map((o) => (
                   <li key={o.name} className="border border-hairline bg-paper/60 p-4 print:break-inside-avoid">
@@ -343,7 +343,7 @@ function KeepGoing({ t }: { t: TradeView }) {
   ];
   return (
     <div className="border-t border-hairline bg-paper/50 px-5 py-6 sm:px-6 print:hidden">
-      <h4 className="text-xs font-semibold uppercase tracking-wide text-steel">Keep going on BreakGroundU</h4>
+      <h4 className="text-xs font-semibold uppercase tracking-wide text-steel">Keep Going on BreakGroundU</h4>
       <div className="mt-3 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {cols.map((c) => (
           <div key={c.title}>

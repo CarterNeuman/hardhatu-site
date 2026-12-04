@@ -115,7 +115,7 @@ export default function ForParentsPage() {
         <span aria-hidden="true" className="h-px w-5 bg-amber" />
         For parents of high schoolers
       </p>
-      <h1 className="font-display text-4xl font-bold text-ink sm:text-5xl">Is construction a real option for my teenager?</h1>
+      <h1 className="font-display text-4xl font-bold text-ink sm:text-5xl">Is Construction a Real Option for My Teenager?</h1>
       <p className="mt-3 max-w-3xl text-lg leading-relaxed text-steel">
         You&rsquo;ve probably been told college is the safe path. For a lot of students it is. Here is what the other path actually
         looks like, good and bad, so you can help your teen decide with real numbers instead of rumors.
@@ -124,7 +124,7 @@ export default function ForParentsPage() {
       {/* Numbers */}
       <section aria-labelledby="numbers" className="mt-10">
         <h2 id="numbers" className="font-display text-2xl font-bold text-ink">
-          The numbers where you live
+          The Numbers Where You Live
         </h2>
         <div className="mt-4 rounded-lg border border-hairline bg-white p-4">
           <CounselorStatePicker guides={GUIDES} />
@@ -135,7 +135,7 @@ export default function ForParentsPage() {
       {/* Ways in */}
       <section aria-labelledby="ways-in" className="mt-12">
         <h2 id="ways-in" className="font-display text-2xl font-bold text-ink">
-          How teens actually get in
+          How Teens Actually Get In
         </h2>
         <p className="mt-2 max-w-3xl leading-relaxed text-steel">
           There&rsquo;s no single route. Most people use one or two of these.
@@ -196,7 +196,7 @@ export default function ForParentsPage() {
       {/* Worries */}
       <section aria-labelledby="worries" className="mt-12">
         <h2 id="worries" className="font-display text-2xl font-bold text-ink">
-          The questions parents ask most
+          The Questions Parents Ask Most
         </h2>
         <dl className="mt-5 space-y-5">
           {WORRIES.map((w) => (
@@ -211,7 +211,7 @@ export default function ForParentsPage() {
       {/* Red flags */}
       <section aria-labelledby="red-flags" className="mt-12 rounded-lg border-2 border-ink bg-white p-6 sm:p-8">
         <h2 id="red-flags" className="font-display text-2xl font-bold text-ink">
-          Before you sign anything
+          Before You Sign Anything
         </h2>
         <p className="mt-2 leading-relaxed text-steel">
           Most programs are honest. A few are expensive and oversell. These are the warning signs the Federal Trade Commission tells
@@ -247,7 +247,7 @@ export default function ForParentsPage() {
       {/* Costs */}
       <section aria-labelledby="costs" className="mt-12">
         <h2 id="costs" className="font-display text-2xl font-bold text-ink">
-          Costs nobody mentions
+          Costs Nobody Mentions
         </h2>
         <p className="mt-2 max-w-3xl leading-relaxed text-steel">
           Cheaper than college doesn&rsquo;t mean free. Plan for these in the first year:
@@ -270,7 +270,7 @@ export default function ForParentsPage() {
       {/* Together */}
       <section aria-labelledby="together" className="mt-12">
         <h2 id="together" className="font-display text-2xl font-bold text-ink">
-          Do this together, in about 30 minutes
+          Do This Together, in About 30 Minutes
         </h2>
         <ol className="mt-4 space-y-3">
           {[
@@ -304,7 +304,7 @@ export default function ForParentsPage() {
       {/* Share */}
       <section aria-labelledby="share" className="mt-12 rounded-lg bg-ink p-6 text-paper sm:p-8">
         <h2 id="share" className="font-display text-2xl font-bold">
-          Take it with you
+          Take It With You
         </h2>
         <p className="mt-2 max-w-3xl leading-relaxed text-paper/85">
           Print the one-page version for the fridge, or send your teen&rsquo;s school counselor our free tools for students.

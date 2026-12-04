@@ -331,13 +331,13 @@ export const SOUTH_CAROLINA: StateGuide = {
   ],
   highSchool: [
     {
-      title: "Dual enrollment at a technical college",
+      title: "Dual Enrollment at a Technical College",
       detail:
         "High school students can take technical college courses for high school and college credit. Some colleges, like Midlands Tech, offer dual enrollment tuition-free, and SC WINS help is built into dual enrollment pricing at others. Ask your school counselor what your local college offers.",
       source: { label: "Midlands Technical College, dual enrollment and apprenticeships", url: "https://www.midlandstech.edu/node/13866" },
     },
     {
-      title: "Youth apprenticeships",
+      title: "Youth Apprenticeships",
       detail:
         "Through Apprenticeship Carolina, high school students can work part-time for a local employer for pay while taking career and technical dual enrollment courses. At Central Carolina Technical College, youth apprentices commit to two years with the employer and the program.",
       source: { label: "Central Carolina Technical College, youth apprenticeships", url: "https://www.cctech.edu/training-continuing-ed/youth-apprenticeships/" },
@@ -349,7 +349,7 @@ export const SOUTH_CAROLINA: StateGuide = {
       source: { label: "Carolinas AGC, Be Pro Be Proud SC launch", url: "https://groundbreakcarolinas.com/be-pro-be-proud-sc-skilled-trades-mobile-workshop-launched/" },
     },
     {
-      title: "Work-based learning that counts",
+      title: "Work-Based Learning That Counts",
       detail:
         "The SC Department of Education counts youth apprenticeships, open to students 16 and older who earn while they learn, as a work-based learning experience.",
       source: {
@@ -360,19 +360,19 @@ export const SOUTH_CAROLINA: StateGuide = {
   ],
   adults: [
     {
-      title: "SC WINS at the technical colleges",
+      title: "SC WINS at the Technical Colleges",
       detail:
         "Covers up to $5,000 a year in tuition, fees and course costs for South Carolina residents in construction and other critical workforce programs, after other scholarships and grants. Many short workforce training programs qualify too.",
       source: WINS,
     },
     {
-      title: "Registered apprenticeships",
+      title: "Registered Apprenticeships",
       detail:
         "Apprenticeship Carolina, part of the technical college system, helps employers register apprenticeships, and electrical contractors run programs in Greenville, Columbia and Charleston.",
       source: { label: "GroundBreak Carolinas, SC electrical apprenticeships", url: "https://groundbreakcarolinas.com/electrical-apprenticeships-a-best-kept-secret-career-option/" },
     },
     {
-      title: "ABC Carolinas craft training",
+      title: "ABC Carolinas Craft Training",
       detail: "ABC Carolinas connects workers at member contractors to registered apprenticeships and NCCER training, a path in for adults who get hired first.",
       source: { label: "ABC Carolinas, construction training", url: "https://abccarolinas.org/construction-training/" },
     },

@@ -364,18 +364,18 @@ export const KANSAS: StateGuide = {
   ],
   highSchool: [
     {
-      title: "Excel in CTE: free technical college courses",
+      title: "Excel in CTE: Free Technical College Courses",
       detail:
         "Kansas high school students can take approved technical courses at any of the 26 technical and community colleges with no tuition. Colleges can charge fees for books, tools and safety gear. In the 2025 school year, 17,638 students used it and earned 1,917 industry credentials.",
       source: EXCEL_CTE,
     },
     {
-      title: "Youth apprenticeships",
+      title: "Youth Apprenticeships",
       detail: "Students can start registered apprenticeships as early as age 16, and in May 2026 the state got new funding to expand youth apprenticeships tied to CTE.",
       source: YOUTH_APPRENTICESHIP,
     },
     {
-      title: "Employers get a tax credit for hiring you",
+      title: "Employers Get a Tax Credit for Hiring You",
       detail: "Kansas gives employers a tax credit of up to $2,750 for each registered apprentice, plus $500 more for some apprentices under 18 who are in CTE.",
       source: TAX_CREDIT,
     },

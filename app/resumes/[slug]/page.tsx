@@ -88,7 +88,7 @@ export default async function ResumeGuidePage({
 
       {resume.exampleBullets.length > 0 && (
         <>
-          <SectionLabel>Bullets worth adapting</SectionLabel>
+          <SectionLabel>Bullets Worth Adapting</SectionLabel>
           <ul className="mt-2 flex flex-col gap-2">
             {resume.exampleBullets.map((bullet, i) => (
               <li
@@ -106,7 +106,7 @@ export default async function ResumeGuidePage({
         category={resume.category}
         careerId={resume.careerId}
         current="resume"
-        heading="Resume done? Keep the momentum"
+        heading="Resume Done? Keep the Momentum"
       />
 
       <RelatedLinks items={related} />

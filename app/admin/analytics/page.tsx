@@ -74,7 +74,7 @@ export default async function AdminAnalyticsPage() {
       </section>
 
       <section className="mt-10">
-        <h2 className="font-display text-2xl font-bold text-ink">Most-completed content</h2>
+        <h2 className="font-display text-2xl font-bold text-ink">Most-Completed Content</h2>
         <p className="mt-1 text-sm text-steel">
           Distinct users who marked each item done. This is the "actually used," not "viewed," number.
         </p>
@@ -106,7 +106,7 @@ export default async function AdminAnalyticsPage() {
       </section>
 
       <section className="mt-10">
-        <h2 className="font-display text-2xl font-bold text-ink">Career quiz results, by category</h2>
+        <h2 className="font-display text-2xl font-bold text-ink">Career Quiz Results, by Category</h2>
         <p className="mt-1 text-sm text-steel">
           {totalQuizAttempts} saved attempt{totalQuizAttempts === 1 ? "" : "s"} from signed-in users (quiz
           takers who weren't signed in aren't captured here).
@@ -142,7 +142,7 @@ export default async function AdminAnalyticsPage() {
       </section>
 
       <section className="mt-10">
-        <h2 className="font-display text-2xl font-bold text-ink">Program click-throughs</h2>
+        <h2 className="font-display text-2xl font-bold text-ink">Program Click-Throughs</h2>
         <p className="mt-1 text-sm text-steel">
           Outbound clicks to a program's own website, by program id. This is the "how many did you send
           me" number for a program/referral conversation.
@@ -173,7 +173,7 @@ export default async function AdminAnalyticsPage() {
       </section>
 
       <section className="mt-10">
-        <h2 className="font-display text-2xl font-bold text-ink">Live job search clicks, by trade</h2>
+        <h2 className="font-display text-2xl font-bold text-ink">Live Job Search Clicks, by Trade</h2>
         <p className="mt-1 text-sm text-steel">
           Outbound clicks on a live job listing shown in the Action Plan, grouped by the trade searched.
         </p>
@@ -203,7 +203,7 @@ export default async function AdminAnalyticsPage() {
       </section>
 
       <section className="mt-10">
-        <h2 className="font-display text-2xl font-bold text-ink">State guide views</h2>
+        <h2 className="font-display text-2xl font-bold text-ink">State Guide Views</h2>
         <p className="mt-1 text-sm text-steel">
           Which state field guides are actually getting read, most-viewed first. Useful both for a
           district/sponsor pitch and for deciding which state to court next.
@@ -234,7 +234,7 @@ export default async function AdminAnalyticsPage() {
       </section>
 
       <section className="mt-10">
-        <h2 className="font-display text-2xl font-bold text-ink">Tagged school/counselor visits</h2>
+        <h2 className="font-display text-2xl font-bold text-ink">Tagged School/Counselor Visits</h2>
         <p className="mt-1 text-sm text-steel">
           Visits that arrived via a link built with the School Link tool (/counselors), grouped by school.
         </p>

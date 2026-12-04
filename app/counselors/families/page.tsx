@@ -43,7 +43,7 @@ export default function CounselorFamiliesPage() {
 
       <section id="message" aria-labelledby="message-h" className="mt-12 scroll-mt-24">
         <h2 id="message-h" className="font-display text-3xl font-bold text-ink">
-          A message for your newsletter
+          A Message for Your Newsletter
         </h2>
         <p className="mt-2 max-w-3xl leading-relaxed text-steel">Paste it into a family email, a newsletter or a school social post.</p>
         <div className="mt-4 max-w-3xl">

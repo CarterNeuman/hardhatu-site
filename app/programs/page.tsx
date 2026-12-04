@@ -44,7 +44,7 @@ export default function ProgramsIndexPage() {
         <span aria-hidden="true" className="h-px w-5 bg-amber" />
         Training Directory
       </p>
-      <h1 className="font-display text-4xl font-bold text-ink">Find an apprenticeship or training program</h1>
+      <h1 className="font-display text-4xl font-bold text-ink">Find an Apprenticeship or Training Program</h1>
       <p className="mt-3 max-w-2xl text-steel">
         {programs.length} national programs, plus the local apprenticeships, technical colleges and free training
         programs in every state. Pick your state to see what&rsquo;s near you.

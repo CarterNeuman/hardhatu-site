@@ -77,7 +77,7 @@ export default async function ProgramPage({
           <EmailGate source={`program:${program.slug}`} allowGuest>
             {program.whatToExpect && (
               <>
-                <SectionLabel>What to expect</SectionLabel>
+                <SectionLabel>What to Expect</SectionLabel>
                 <Prose text={program.whatToExpect} />
               </>
             )}
@@ -123,7 +123,7 @@ export default async function ProgramPage({
             <JobHuntRail
               category={railCategory}
               careerId={railCareerId}
-              heading="Applying? Line these up first"
+              heading="Applying? Line These Up First"
             />
 
             <RelatedLinks items={rest} />

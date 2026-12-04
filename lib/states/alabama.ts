@@ -1033,19 +1033,19 @@ export const ALABAMA: StateGuide = {
   ],
   highSchool: [
     {
-      title: "Career tech dual enrollment",
+      title: "Career Tech Dual Enrollment",
       detail:
         "High school students can take career and technical courses at Alabama's community colleges for both high school and college credit. The state's CTE Dual Enrollment Scholarship pays tuition and fees, and at many colleges books, when funding allows. Ask your school's career tech director or counselor.",
       source: AL_DUAL,
     },
     {
-      title: "Registered youth apprenticeships",
+      title: "Registered Youth Apprenticeships",
       detail:
         "Alabama law created registered youth apprenticeships for students ages 16 to 18, and gives employers a tax credit for hiring in-school youth apprentices.",
       source: AL_AOA,
     },
     {
-      title: "Pre-apprenticeships in high school",
+      title: "Pre-Apprenticeships in High School",
       detail:
         "The Alabama Office of Apprenticeship certifies high school pre-apprenticeships. In 2025, Deshler High School in Tuscumbia launched north Alabama's first youth pre-apprenticeship in HVAC.",
       source: {
@@ -1068,13 +1068,13 @@ export const ALABAMA: StateGuide = {
       source: { label: "Alabama Department of Workforce, Alabama Office of Apprenticeship as the registration agency (March 2026)", url: "https://workforce.alabama.gov/news/2026/03/alabama-office-of-apprenticeship-partners-with-vectorply-corporation-to-expand-youth-pathways-into-registered-apprenticeship/" },
     },
     {
-      title: "Community and technical colleges",
+      title: "Community and Technical Colleges",
       detail:
         "Alabama's community colleges offer certificates and short workforce courses in the building trades and welding. Programs differ by campus.",
       source: { label: "Alabama Community College System, find a college", url: "https://www.accs.edu/community-college/find-college/" },
     },
     {
-      title: "Tuition-free and discounted training",
+      title: "Tuition-Free and Discounted Training",
       detail:
         "The South Alabama Homebuilding Academy in Mobile began tuition-free trades classes in January 2026, and the state's craft training board funds discounted training listed through Go Build Alabama.",
       source: {

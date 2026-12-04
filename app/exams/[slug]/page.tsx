@@ -69,7 +69,7 @@ export default async function ExamPage({
         officialUrl={exam.officialUrl}
       />
 
-      <SectionLabel>Practice questions</SectionLabel>
+      <SectionLabel>Practice Questions</SectionLabel>
       {exam.comingSoon || exam.questions.length === 0 ? (
         <p className="mt-2 text-sm italic text-steel">
           A full practice question bank for the {exam.examName} is coming soon. Check
@@ -83,8 +83,8 @@ export default async function ExamPage({
 
       {(exam.lastReviewed || exam.category) && <Disclaimer lastReviewed={exam.lastReviewed} />}
 
-      <ProgramsBox id={exam.id} heading="Programs that include or build on this" />
-      <JobHuntRail category={exam.category} careerId={exam.careerId} heading="Credential in hand? Put it to work" />
+      <ProgramsBox id={exam.id} heading="Programs That Include or Build on This" />
+      <JobHuntRail category={exam.category} careerId={exam.careerId} heading="Credential in Hand? Put It to Work" />
 
       <RelatedLinks items={related} />
       </EmailGate>

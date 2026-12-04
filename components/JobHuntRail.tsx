@@ -89,7 +89,7 @@ export function JobHuntRail({
   return (
     <section aria-label="Job-hunt toolkit" className="mt-10 border border-ink/15 bg-white/50 print:hidden">
       <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-b border-hairline px-5 py-3">
-        <h2 className="font-display text-xl font-bold text-ink">{heading ?? "Your job-hunt toolkit"}</h2>
+        <h2 className="font-display text-xl font-bold text-ink">{heading ?? "Your Job-Hunt Toolkit"}</h2>
         <p className="text-[12px] font-semibold uppercase tracking-[0.14em] text-steel">
           {category ?? "Construction-wide"}
         </p>

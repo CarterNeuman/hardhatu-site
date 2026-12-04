@@ -376,7 +376,7 @@ export const MINNESOTA: StateGuide = {
       source: SCHOLARSHIP_3M,
     },
     {
-      title: "Minnesota DLI registered apprenticeship",
+      title: "Minnesota DLI Registered Apprenticeship",
       detail: "Minnesota's registered apprenticeship programs are registered and supported directly by the Department of Labor and Industry, though each program is actually run day-to-day by an employer or third-party sponsor.",
       source: DLI_APPRENTICESHIP,
     },
