@@ -17,8 +17,8 @@ export default function CounselorPosterPage() {
   return (
     <div className="mx-auto max-w-3xl px-6 py-10 print:max-w-none print:px-0 print:py-0">
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3 print:hidden">
-        <Link href="/counselors" className="text-sm font-semibold text-navy hover:underline">
-          &larr; For counselors and teachers
+        <Link href="/counselors/printables" className="text-sm font-semibold text-navy hover:underline">
+          &larr; Counselor library: printables
         </Link>
         <PrintButton label="Print the poster" />
       </div>

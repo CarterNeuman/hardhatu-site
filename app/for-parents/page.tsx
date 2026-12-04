@@ -314,7 +314,7 @@ export default function ForParentsPage() {
             Printable parent handout
           </Link>
           <Link href="/counselors" className="rounded-sm border-2 border-paper/70 px-4 py-2 text-sm font-bold text-paper hover:bg-paper/10">
-            For counselors and teachers
+            For Counselors
           </Link>
         </div>
       </section>

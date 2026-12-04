@@ -92,9 +92,9 @@ export default function ResourcesIndexPage() {
     {
       href: "/counselors",
       kind: "lesson",
-      title: "For Counselors & Teachers",
-      description: "A construction CTE pathway map for any state, ready-to-teach lesson plans, and printable handouts.",
-      count: "Classroom-ready",
+      title: "For Counselors",
+      description: "The counselor library: construction pathway guides, ready-to-teach lesson plans, printable handouts and resources for families.",
+      count: "Counselor library",
       pin: "clay",
       rotate: "-1.4deg",
     },

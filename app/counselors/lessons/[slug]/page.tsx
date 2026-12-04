@@ -56,7 +56,7 @@ export default async function LessonPlanPage({ params }: { params: Promise<{ slu
   return (
     <div className="mx-auto max-w-4xl px-6 py-10">
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3 print:hidden">
-        <Link href="/counselors#lessons" className="text-sm font-semibold text-navy hover:underline">
+        <Link href="/counselors/lessons" className="text-sm font-semibold text-navy hover:underline">
           &larr; All lesson plans
         </Link>
         <PrintButton label="Print plan and worksheet" />

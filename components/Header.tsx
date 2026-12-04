@@ -319,7 +319,7 @@ function buildColumns({
       links: [
         { href: "/my-progress", label: "My Progress", signedIn: true },
         { href: "/action-plan/my-plans", label: "Your Saved Plans", signedIn: true },
-        { href: "/counselors", label: "For Counselors", note: "Classroom-ready tools" },
+        { href: "/counselors", label: "For Counselors", note: "Lessons, pathways and printables" },
         { href: "/for-parents", label: "For Parents", note: "Is construction right for my teen?" },
         { href: "/career-changers", label: "Switching Careers", note: "Changing jobs or just out of college" },
         { href: "/resources", label: "All Resources", note: "Everything on one board" },
