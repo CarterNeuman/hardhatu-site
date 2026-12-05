@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 const CONTACT_EMAIL = "contact@breakgroundu.com";
-const LAST_UPDATED = "December 1, 2026";
+const LAST_UPDATED = "December 5, 2026";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -129,6 +129,27 @@ export default function PrivacyPage() {
             If you look for live job openings from an Action Plan, the trade and location you
             searched for are sent from our server to our job-listing provider (Adzuna) to fetch
             results. Your name, email and account are not sent with that search.
+          </p>
+        </section>
+
+        <section id="feedback" className="scroll-mt-24">
+          <h2 className="font-display text-2xl font-bold text-ink">Feedback You Send Us</h2>
+          <p className="mt-3">
+            The counselor library has a feedback form. It doesn&apos;t need an account. We store
+            what you choose to fill in: your role (for example, school counselor), your state,
+            which parts of the library you&apos;ve used, how useful it has been, your written
+            comments, and which library page you sent it from. The email field is optional, and
+            if you fill it in we use it only to reply to you. We don&apos;t add it to a mailing
+            list or share it with anyone. Please leave student names and details out of your
+            comments.
+          </p>
+          <p className="mt-3">
+            We keep feedback to decide what to build next. To have something you sent deleted,
+            email{" "}
+            <a href={`mailto:${CONTACT_EMAIL}`} className={linkClass}>
+              {CONTACT_EMAIL}
+            </a>{" "}
+            and tell us roughly when you sent it.
           </p>
         </section>
 

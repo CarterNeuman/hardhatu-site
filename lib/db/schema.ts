@@ -197,3 +197,24 @@ export const accountStates = pgTable("account_states", {
 });
 
 export type AccountStateRow = typeof accountStates.$inferSelect;
+
+// One row per counselor feedback form submission (components/
+// CounselorFeedbackForm.tsx -> POST /api/counselor-feedback). Not tied to
+// an account and not analytics: it's a message to the site owner, read on
+// /admin/analytics. replyEmail is optional and only there so we can answer;
+// the privacy policy's "Feedback You Send Us" section describes it. Free
+// text is length-capped by the API route.
+export const counselorFeedback = pgTable("counselor_feedback", {
+  id: serial("id").primaryKey(),
+  role: text("role"), // "counselor" | "cte_teacher" | "career_specialist" | "administrator" | "other"
+  state: text("state"), // two-letter code, or null
+  used: jsonb("used"), // string[] of library sections they've used
+  usefulness: text("usefulness"), // "very" | "somewhat" | "not_yet" | "just_found"
+  missing: text("missing"),
+  comments: text("comments"),
+  replyEmail: text("reply_email"),
+  page: text("page"), // which library page the form was sent from
+  createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+});
+
+export type CounselorFeedbackRow = typeof counselorFeedback.$inferSelect;

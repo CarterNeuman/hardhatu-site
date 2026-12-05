@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { COUNSELOR_LESSONS } from "@/lib/counselor-lessons";
 import { COUNSELOR_GUIDES, PRINTABLES, STATE_PATHWAY_PAGES } from "@/lib/counselor-library";
-import { CounselorLibraryHeader, LessonCard, ResourceCard, ShelfHeading, TellUsBox } from "@/components/CounselorLibrary";
+import { CounselorLibraryHeader, FeedbackSection, LessonCard, ResourceCard, ShelfHeading } from "@/components/CounselorLibrary";
+import { COUNSELOR_FAQ } from "@/lib/counselor-faq";
 import { MyStatePathwaysCard } from "@/components/CounselorStatePathways";
 import { SchoolLinkMaker } from "@/components/SchoolLinkMaker";
 import { CounselorStatePicker, MyStateGuideLink } from "@/components/CounselorStateTools";
@@ -17,6 +18,9 @@ export const metadata: Metadata = {
 // items and links to its own page (pathways, lessons, printables, families).
 // Shelf ids keep the old section anchors (#pathways, #lessons, #session,
 // #printables, #families, #school-link) landing somewhere sensible.
+
+// The FAQ questions an administrator asks first, shown on the home page.
+const TOP_FAQ = ["free", "accounts", "student-data"];
 
 export default function CounselorsPage() {
   return (
@@ -158,6 +162,30 @@ export default function CounselorsPage() {
         </ul>
       </section>
 
+      {/* Common questions */}
+      <section id="faq" aria-labelledby="faq-h" className="mt-14 scroll-mt-24">
+        <ShelfHeading
+          id="faq-h"
+          title="Common Questions"
+          blurb="What administrators and families usually ask before a site goes in front of students."
+          href="/counselors/faq"
+          linkLabel="All questions"
+        />
+        <ul className="mt-5 grid gap-4 md:grid-cols-3">
+          {COUNSELOR_FAQ.flatMap((g) => g.items)
+            .filter((item) => TOP_FAQ.includes(item.id))
+            .sort((a, b) => TOP_FAQ.indexOf(a.id) - TOP_FAQ.indexOf(b.id))
+            .map((item) => (
+              <li key={item.id}>
+                <Link href={`/counselors/faq#${item.id}`} className="group flex h-full flex-col rounded-lg border border-hairline bg-white p-5 hover:border-navy">
+                  <span className="font-semibold text-ink group-hover:text-navy group-hover:underline">{item.q}</span>
+                  <span className="mt-2 text-sm leading-relaxed text-steel">{item.a[0]}</span>
+                </Link>
+              </li>
+            ))}
+        </ul>
+      </section>
+
       {/* Why trust it */}
       <section aria-labelledby="trust-h" className="mt-14 rounded-lg border-2 border-ink bg-white p-6 sm:p-8">
         <h2 id="trust-h" className="font-display text-2xl font-bold text-ink">
@@ -209,7 +237,7 @@ export default function CounselorsPage() {
         <SchoolLinkMaker />
       </section>
 
-      <TellUsBox />
+      <FeedbackSection page="/counselors" />
     </div>
   );
 }

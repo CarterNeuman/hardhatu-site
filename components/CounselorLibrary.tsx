@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { LIBRARY_NAV, type LibraryItem } from "@/lib/counselor-library";
+import { COUNSELOR_GUIDES, LIBRARY_NAV, type LibraryItem } from "@/lib/counselor-library";
+import { CounselorFeedbackForm } from "@/components/CounselorFeedbackForm";
 import type { CounselorLesson } from "@/lib/counselor-lessons";
 
 // Shared pieces of the counselor library pages (server components).
@@ -101,6 +102,8 @@ export function LessonCard({ l }: { l: CounselorLesson }) {
   );
 }
 
+// A short pointer to the feedback form, for library pages that don't carry
+// the form itself.
 export function TellUsBox() {
   return (
     <section className="mt-14 rounded-lg bg-ink p-6 text-paper sm:p-8 print:hidden">
@@ -109,9 +112,33 @@ export function TellUsBox() {
         This library is built for school counselors, and we would like to hear what is missing: your state&rsquo;s own pathway names, a
         different handout, a lesson you wish you had.
       </p>
-      <a href="mailto:contact@breakgroundu.com" className="mt-4 inline-block rounded-sm bg-[#F2C200] px-4 py-2 text-sm font-bold text-ink hover:brightness-95">
-        contact@breakgroundu.com
-      </a>
+      <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-3">
+        <Link href="/counselors#feedback" className="inline-block rounded-sm bg-[#F2C200] px-4 py-2 text-sm font-bold text-ink hover:brightness-95">
+          Send feedback
+        </Link>
+        <a href="mailto:contact@breakgroundu.com" className="text-sm font-semibold text-paper underline underline-offset-2 hover:text-[#F2C200]">
+          or email contact@breakgroundu.com
+        </a>
+      </div>
+    </section>
+  );
+}
+
+// The feedback form with its heading, for /counselors and /counselors/faq.
+export function FeedbackSection({ page }: { page: string }) {
+  const states = COUNSELOR_GUIDES.map((g) => ({ code: g.code, name: g.name })).sort((a, b) => a.name.localeCompare(b.name));
+  return (
+    <section id="feedback" aria-labelledby="feedback-h" className="mt-14 scroll-mt-24 print:hidden">
+      <h2 id="feedback-h" className="font-display text-3xl font-bold text-ink">
+        Tell Us What Would Help
+      </h2>
+      <p className="mt-2 max-w-3xl leading-relaxed text-steel">
+        This library is built for counselors, so you decide what comes next. Two minutes, no account needed, and every question is optional:
+        just tell us one thing.
+      </p>
+      <div className="mt-5">
+        <CounselorFeedbackForm states={states} page={page} />
+      </div>
     </section>
   );
 }

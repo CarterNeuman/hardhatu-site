@@ -7,7 +7,9 @@ import {
   getEventCounts,
   getEventTotal,
   getStateGuessAccuracy,
+  getRecentCounselorFeedback,
 } from "@/lib/db";
+import { FEEDBACK_LABEL } from "@/lib/counselor-feedback";
 
 // Internal-only dashboard, not linked from anywhere on the site. Gated to
 // a single admin email (ADMIN_EMAIL in .env.local / Vercel env vars), not
@@ -42,6 +44,7 @@ export default async function AdminAnalyticsPage() {
     stateGuideViews,
     schoolTagVisits,
     guessAccuracy,
+    feedback,
   ] = await Promise.all([
     getActiveUserCount(),
     getCompletionCounts(),
@@ -52,6 +55,7 @@ export default async function AdminAnalyticsPage() {
     getEventCounts("state_guide_view", "state"),
     getEventCounts("school_tag_visit", "source"),
     getStateGuessAccuracy(),
+    getRecentCounselorFeedback(50).catch(() => []),
   ]);
 
   const totalQuizAttempts = quizCounts.reduce((sum, row) => sum + row.count, 0);
@@ -274,6 +278,48 @@ export default async function AdminAnalyticsPage() {
           Share of visitors who picked a state that matched Vercel's own guess, out of {guessAccuracy.total}{" "}
           pick{guessAccuracy.total === 1 ? "" : "s"} where a guess existed first.
         </p>
+      </section>
+      <section className="mt-10">
+        <h2 className="font-display text-2xl font-bold text-ink">Counselor Feedback</h2>
+        <p className="mt-1 text-sm text-steel">
+          The latest {feedback.length} message{feedback.length === 1 ? "" : "s"} from the counselor library&apos;s feedback form, newest first.
+        </p>
+        <div className="mt-4 space-y-4">
+          {feedback.map((f) => (
+            <article key={f.id} className="border border-hairline bg-white px-4 py-3 text-sm">
+              <p className="text-steel">
+                {f.createdAt.toLocaleDateString("en-US", { timeZone: "America/New_York" })}
+                {f.role ? ` · ${FEEDBACK_LABEL[f.role] ?? f.role}` : ""}
+                {f.state ? ` · ${f.state}` : ""}
+                {f.usefulness ? ` · ${FEEDBACK_LABEL[f.usefulness] ?? f.usefulness}` : ""}
+                {f.page ? ` · from ${f.page}` : ""}
+              </p>
+              {Array.isArray(f.used) && f.used.length > 0 && (
+                <p className="mt-1 text-steel">Used: {(f.used as string[]).map((u) => FEEDBACK_LABEL[u] ?? u).join(", ")}</p>
+              )}
+              {f.missing && (
+                <p className="mt-2 whitespace-pre-wrap text-ink">
+                  <span className="font-semibold">Missing: </span>
+                  {f.missing}
+                </p>
+              )}
+              {f.comments && (
+                <p className="mt-2 whitespace-pre-wrap text-ink">
+                  <span className="font-semibold">Comments: </span>
+                  {f.comments}
+                </p>
+              )}
+              {f.replyEmail && (
+                <p className="mt-2">
+                  <a href={`mailto:${f.replyEmail}`} className="font-semibold text-navy hover:underline">
+                    Reply to {f.replyEmail}
+                  </a>
+                </p>
+              )}
+            </article>
+          ))}
+          {feedback.length === 0 && <p className="text-sm text-steel">No feedback yet.</p>}
+        </div>
       </section>
     </div>
   );

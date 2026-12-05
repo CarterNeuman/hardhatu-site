@@ -9,6 +9,7 @@ import {
   accountSignups,
   accountVisits,
   accountStates,
+  counselorFeedback,
 } from "@/lib/db/schema";
 
 // Neon's HTTP driver (not a persistent TCP connection) -- the right choice
@@ -362,4 +363,25 @@ export async function setAccountState(userId: string, state: string) {
     .insert(accountStates)
     .values({ userId, state })
     .onConflictDoUpdate({ target: accountStates.userId, set: { state, updatedAt: new Date() } });
+}
+
+// --- Counselor feedback (see counselorFeedback in lib/db/schema.ts) ---
+
+export type CounselorFeedbackInput = {
+  role: string | null;
+  state: string | null;
+  used: string[];
+  usefulness: string | null;
+  missing: string | null;
+  comments: string | null;
+  replyEmail: string | null;
+  page: string | null;
+};
+
+export async function saveCounselorFeedback(input: CounselorFeedbackInput) {
+  await db.insert(counselorFeedback).values(input);
+}
+
+export async function getRecentCounselorFeedback(limit = 50) {
+  return db.select().from(counselorFeedback).orderBy(desc(counselorFeedback.createdAt)).limit(limit);
 }

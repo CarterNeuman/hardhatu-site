@@ -28,6 +28,7 @@ export const LIBRARY_NAV: { href: string; label: string }[] = [
   { href: "/counselors/lessons", label: "Lesson Plans" },
   { href: "/counselors/printables", label: "Printables" },
   { href: "/counselors/families", label: "Families" },
+  { href: "/counselors/faq", label: "FAQ" },
 ];
 
 export type LibraryItem = { href: string; title: string; body: string; tag?: string };
