@@ -12,14 +12,14 @@ relatedIds:
 questions:
   - question: "Three trades show up to the same spot on the same day. What's your move?"
     options:
-      - label: "Get out there right now and sort out who goes first"
-        pointsToCareerIds: ["career-superintendent"]
       - label: "Pull up the schedule and figure out where the sequencing broke down"
         pointsToCareerIds: ["career-scheduler"]
-      - label: "Call the client and reset expectations before it becomes their problem"
-        pointsToCareerIds: ["career-project-manager"]
       - label: "Check the submittals, make sure nobody double-booked that space on paper"
         pointsToCareerIds: ["career-project-engineer"]
+      - label: "Get out there right now and sort out who goes first"
+        pointsToCareerIds: ["career-superintendent"]
+      - label: "Call the client and reset expectations before it becomes their problem"
+        pointsToCareerIds: ["career-project-manager"]
   - question: "Someone almost got hurt today. What's your instinct?"
     options:
       - label: "Stop the work, find out exactly what happened, fix it before anyone goes back"
@@ -32,12 +32,12 @@ questions:
         pointsToCareerIds: ["career-project-engineer"]
   - question: "Which of these is actually your idea of a good day?"
     options:
-      - label: "Walking the whole site, solving problems trade by trade"
-        pointsToCareerIds: ["career-superintendent"]
       - label: "Running the budget and schedule that keep a job on track"
         pointsToCareerIds: ["career-project-manager"]
       - label: "Building a schedule detailed enough nobody can say they didn't know a date"
         pointsToCareerIds: ["career-scheduler"]
+      - label: "Walking the whole site, solving problems trade by trade"
+        pointsToCareerIds: ["career-superintendent"]
       - label: "Learning the field by shadowing whoever's running the job that day"
         pointsToCareerIds: ["career-assistant-project-manager"]
   - question: "Which starting point sounds right for you?"
@@ -52,12 +52,12 @@ questions:
         pointsToCareerIds: ["career-scheduler"]
   - question: "Which long-term track appeals to you?"
     options:
-      - label: "General superintendent, running multiple job sites"
-        pointsToCareerIds: ["career-superintendent"]
       - label: "Senior project manager, owning the client relationship end to end"
         pointsToCareerIds: ["career-project-manager"]
       - label: "The scheduler every PM on the team wants assigned to their job"
         pointsToCareerIds: ["career-scheduler"]
+      - label: "General superintendent, running multiple job sites"
+        pointsToCareerIds: ["career-superintendent"]
       - label: "Safety manager for the whole company, not just one job"
         pointsToCareerIds: ["career-safety-manager"]
 ---

@@ -12,14 +12,14 @@ relatedIds:
 questions:
   - question: "A breaker keeps tripping in a half-wired building. Where do you want to be?"
     options:
-      - label: "Tracing the circuit until I find exactly where it's shorting"
-        pointsToCareerIds: ["career-electrician"]
-      - label: "Not touching the electrical, but curious why that HVAC unit is drawing so much"
-        pointsToCareerIds: ["career-hvac-technician"]
       - label: "Framing the wall next to it and staying out of the way"
         pointsToCareerIds: ["career-carpenter"]
+      - label: "Tracing the circuit until I find exactly where it's shorting"
+        pointsToCareerIds: ["career-electrician"]
       - label: "Outside running the lift, not worried about what's happening inside"
         pointsToCareerIds: ["career-equipment-operator"]
+      - label: "Not touching the electrical, but curious why that HVAC unit is drawing so much"
+        pointsToCareerIds: ["career-hvac-technician"]
   - question: "Which of these would you actually enjoy getting good at?"
     options:
       - label: "Reading pipe isometrics and making every joint watertight"
@@ -52,12 +52,12 @@ questions:
         pointsToCareerIds: ["career-equipment-operator"]
   - question: "Which future sounds like the right one?"
     options:
-      - label: "Being the electrician everyone calls for the job nobody else can figure out"
-        pointsToCareerIds: ["career-electrician"]
       - label: "Running your own plumbing crew"
         pointsToCareerIds: ["career-plumber"]
       - label: "Certified for structural welds that actually hold a building up"
         pointsToCareerIds: ["career-welder"]
+      - label: "Being the electrician everyone calls for the job nobody else can figure out"
+        pointsToCareerIds: ["career-electrician"]
       - label: "Foreman on a masonry crew, or running your own equipment business"
         pointsToCareerIds: ["career-mason", "career-equipment-operator"]
 ---

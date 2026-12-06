@@ -22,20 +22,20 @@ questions:
         pointsToCareerIds: ["career-cost-engineer"]
   - question: "Which part of estimating sounds the most satisfying?"
     options:
-      - label: "Getting a number so accurate the job finishes within a few percent of your bid"
-        pointsToCareerIds: ["career-estimator"]
       - label: "Catching a cost overrun before it happens, not after"
         pointsToCareerIds: ["career-cost-engineer"]
-      - label: "Measuring a job down to the exact unit, no guesswork"
-        pointsToCareerIds: ["career-quantity-surveyor"]
       - label: "Being the one person on the team who actually understands what the MEP systems cost"
         pointsToCareerIds: ["career-mep-estimator"]
+      - label: "Getting a number so accurate the job finishes within a few percent of your bid"
+        pointsToCareerIds: ["career-estimator"]
+      - label: "Measuring a job down to the exact unit, no guesswork"
+        pointsToCareerIds: ["career-quantity-surveyor"]
   - question: "A bid comes in way under everyone else's. What's your reaction?"
     options:
-      - label: "Recheck my own numbers first, something's probably missing"
-        pointsToCareerIds: ["career-estimator"]
       - label: "Dig into whether the MEP scope got priced right"
         pointsToCareerIds: ["career-mep-estimator"]
+      - label: "Recheck my own numbers first, something's probably missing"
+        pointsToCareerIds: ["career-estimator"]
       - label: "Model out what happens to the budget if that number's wrong"
         pointsToCareerIds: ["career-cost-engineer"]
       - label: "Pull the quantities again and compare line by line"
