@@ -17,6 +17,15 @@ import { CareerEntryBadge } from "@/components/CareerEntryBadge";
 import { EmailGate } from "@/components/EmailGate";
 import { StateGuideLinks } from "@/components/StateGuideLinks";
 
+// "a" or "an" by sound: vowels take "an", and so do acronyms that start with
+// a letter said with a vowel sound (HVAC, MEP), while "a BIM", "a QA/QC" stay "a".
+function withArticle(title: string): string {
+  const first = title.split(/[\s/]/)[0];
+  const acronym = first.length > 1 && first === first.toUpperCase() && /^[A-Z]/.test(first);
+  const an = acronym ? /^[AEFHILMNORSX]/.test(first) : /^[AEIO]/i.test(title);
+  return `${an ? "an" : "a"} ${title}`;
+}
+
 export function generateStaticParams() {
   const { careers } = getAllContent();
   return careers.map((c) => ({ slug: c.slug }));
@@ -64,7 +73,7 @@ export default async function CareerPage({
 
       {career.image && <ContentPhoto src={career.image} alt={career.title} />}
 
-      <SectionLabel>What Is a {career.title}?</SectionLabel>
+      <SectionLabel>What Is {withArticle(career.title)}?</SectionLabel>
       <InlineProse text={career.whatIs} className="mt-2 leading-relaxed text-ink" />
 
       {career.whatTheyDo.length > 0 && (
